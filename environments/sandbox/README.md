@@ -15,3 +15,7 @@ SandboxURLs,gp3storage,sizing,namespacepeers,principal-specific metrics and OIDC
 Do not apply this directory as a second owner. Adopt the component source paths using the existing Argo Applications under the [source-adoption procedure](../../docs/installation.md), with no prune/force/replace. The aggregate Kustomization is a service inventory/reference, not a new app-of-apps.
 
 The source reference's own limits remain: historical render/catalogPASS is not an installation result, runtime checks qualify only their recorded cases, and a future operational source sync requires a narrow current diff/ownership check. No repeated behavioral campaign is required for unchanged service specifications.
+
+## Recorded source adoption
+
+The seven existing component owners now use this repository at `328468f2ba7f7a41dfa61985d88e2362517a57f8`; all were observed Synced/Healthy in the [December3 adoption closeout](../../docs/source-adoption.md). No service specifications changed. Six historical smoke/evidence objects were retained without pruning. This is a saved observation, not a new health check. Documentation publication does not move those pins.

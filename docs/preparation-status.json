@@ -14,5 +14,12 @@
   "deletion_enabled": false,
   "external_notifications_enabled": false,
   "remaining": "Publish/review source-only adoption and current ownership/diff check; no repeat qualification campaign for unchanged specifications",
-  "record_scope": "Saved reuse-preparation stage; commit/push and adoption results are later operations, not represented by false flags in this historical record."
+  "record_scope": "Saved reuse-preparation stage; commit/push and adoption results are later operations, not represented by false flags in this historical record.",
+  "subsequent_source_adoption": {
+    "status": "PASS_EXISTING_ARGO_SOURCE_ADOPTION",
+    "pin": "328468f2ba7f7a41dfa61985d88e2362517a57f8",
+    "record": "source-adoption.json",
+    "observed_utc": "2026-12-03T15:02:18.149460+00:00",
+    "historical_preparation_fields_above_are_not_current_adoption_status": true
+  }
 }

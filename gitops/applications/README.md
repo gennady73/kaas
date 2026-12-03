@@ -1,6 +1,8 @@
 # Existing-Application source adoption
 
-The `*.source-patch.json.template` files are future merge-patch inputs for the existing named Applications in `openshift-gitops`. They are not Application registrations and are outside every Kustomization. They have no usable published commit pin.
+**Completed in the existing sandbox:** all seven named Applications were observed Synced/Healthy at `328468f`; see the [adoption record](../../docs/source-adoption.md). No second Applications were created.
+
+The `*.source-patch.json.template` files are reusable merge-patch inputs for later explicitly reviewed changes for the existing named Applications in `openshift-gitops`. They are not Application registrations and are outside every Kustomization. They have no usable published commit pin.
 
 After publication, replace `REQUIRED_PUBLISHED_FULL_COMMIT_SHA` with the reviewed full commit. Preserve Application identity, project, destination, human/controller authority and manual-sync policy. `kustomize:null` removes old inline source transformations only because their resulting service values are already in the copied files; review the actual rendered diff before any later sync. Allowlist the new repository in the existing AppProject first.
 

@@ -1,0 +1,342 @@
+{
+  "record_type": "COMPLETED_SOURCE_ADOPTION_SAVED_OBSERVATION",
+  "result": {
+    "status": "PASS_EXISTING_ARGO_SOURCE_ADOPTION",
+    "source_repository": "https://github.com/gennady73/kaas.git",
+    "pinned_commit": "328468f2ba7f7a41dfa61985d88e2362517a57f8",
+    "existing_applications_switched": 7,
+    "applications_synced_healthy": 7,
+    "new_applications_created": 0,
+    "service_objects_unchanged": 26,
+    "legacy_objects_retained_no_prune": 6,
+    "all_32_prior_object_UIDs_specs_tracking_preserved": true,
+    "projects_allowlists_additive_only": 6,
+    "jobs_preserved": 55,
+    "suspended_jobs": 39,
+    "active_jobs": 0,
+    "broker_UID_container_restart_counts_unchanged": true,
+    "manual_resource_sync_operations_submitted": 0,
+    "automatic_sync_enabled": false,
+    "R3_08": "SUSPENDED_BY_OWNER",
+    "tests_run": false,
+    "resource_deletions": 0,
+    "external_notifications_enabled": false,
+    "no_follow_on_run_armed": true,
+    "observed_utc": "2026-12-03T15:02:18.149460+00:00"
+  },
+  "application_sources": {
+    "kaas-c5-postgres": {
+      "uid": "714863d4-5fbb-4e50-af8c-409963524764",
+      "source": {
+        "path": "environments/sandbox/registry/postgres",
+        "repoURL": "https://github.com/gennady73/kaas.git",
+        "targetRevision": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+      },
+      "project": "kaas-c5-registry",
+      "destination": {
+        "namespace": "kaas-c5-registry",
+        "server": "https://kubernetes.default.svc"
+      },
+      "syncPolicy": {
+        "syncOptions": [
+          "FailOnSharedResource=true",
+          "RespectIgnoreDifferences=true"
+        ]
+      },
+      "observed_sync": "Synced",
+      "observed_health": "Healthy",
+      "observed_revision": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+    },
+    "kaas-c5-registry": {
+      "uid": "5fb6c6e7-9479-455a-9e9c-9dd43560b334",
+      "source": {
+        "path": "environments/sandbox/registry/application",
+        "repoURL": "https://github.com/gennady73/kaas.git",
+        "targetRevision": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+      },
+      "project": "kaas-c5-registry",
+      "destination": {
+        "namespace": "kaas-c5-registry",
+        "server": "https://kubernetes.default.svc"
+      },
+      "syncPolicy": {
+        "syncOptions": [
+          "FailOnSharedResource=true"
+        ]
+      },
+      "observed_sync": "Synced",
+      "observed_health": "Healthy",
+      "observed_revision": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+    },
+    "kaas-dashboard-recordings": {
+      "uid": "542c6dac-4e5f-4a6c-9549-909a36e787eb",
+      "source": {
+        "path": "environments/sandbox/monitoring/recording-rules",
+        "repoURL": "https://github.com/gennady73/kaas.git",
+        "targetRevision": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+      },
+      "project": "kaas-dashboard-recordings",
+      "destination": {
+        "namespace": "kaas-kafka",
+        "server": "https://kubernetes.default.svc"
+      },
+      "syncPolicy": {
+        "syncOptions": [
+          "FailOnSharedResource=true"
+        ]
+      },
+      "observed_sync": "Synced",
+      "observed_health": "Healthy",
+      "observed_revision": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+    },
+    "kaas-demo-kafka": {
+      "uid": "39a56327-62fd-4830-8e79-b4d8a1abc0fa",
+      "source": {
+        "path": "environments/sandbox/kafka",
+        "repoURL": "https://github.com/gennady73/kaas.git",
+        "targetRevision": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+      },
+      "project": "kaas-demo-kafka",
+      "destination": {
+        "namespace": "kaas-kafka",
+        "server": "https://kubernetes.default.svc"
+      },
+      "syncPolicy": {
+        "syncOptions": [
+          "FailOnSharedResource=true"
+        ]
+      },
+      "observed_sync": "Synced",
+      "observed_health": "Healthy",
+      "observed_revision": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+    },
+    "kaas-demo-observability": {
+      "uid": "c5f21950-e9db-493b-bf2a-4aede6fb53da",
+      "source": {
+        "path": "environments/sandbox/monitoring/collection",
+        "repoURL": "https://github.com/gennady73/kaas.git",
+        "targetRevision": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+      },
+      "project": "kaas-demo-observability",
+      "destination": {
+        "namespace": "kaas-kafka",
+        "server": "https://kubernetes.default.svc"
+      },
+      "syncPolicy": {
+        "syncOptions": [
+          "FailOnSharedResource=true"
+        ]
+      },
+      "observed_sync": "Synced",
+      "observed_health": "Healthy",
+      "observed_revision": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+    },
+    "kaas-sbx-tenants-a": {
+      "uid": "f5a20367-b587-4071-90f0-b2b8d8f5fb20",
+      "source": {
+        "path": "environments/sandbox/tenants/a",
+        "repoURL": "https://github.com/gennady73/kaas.git",
+        "targetRevision": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+      },
+      "project": "kaas-sbx-tenants-a",
+      "destination": {
+        "namespace": "kaas-kafka",
+        "server": "https://kubernetes.default.svc"
+      },
+      "syncPolicy": {
+        "syncOptions": [
+          "FailOnSharedResource=true"
+        ]
+      },
+      "observed_sync": "Synced",
+      "observed_health": "Healthy",
+      "observed_revision": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+    },
+    "kaas-sbx-tenants-b": {
+      "uid": "42bff491-c1a9-4076-a748-be7246bdf7b2",
+      "source": {
+        "path": "environments/sandbox/tenants/b",
+        "repoURL": "https://github.com/gennady73/kaas.git",
+        "targetRevision": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+      },
+      "project": "kaas-sbx-tenants-b",
+      "destination": {
+        "namespace": "kaas-kafka",
+        "server": "https://kubernetes.default.svc"
+      },
+      "syncPolicy": {
+        "syncOptions": [
+          "FailOnSharedResource=true"
+        ]
+      },
+      "observed_sync": "Synced",
+      "observed_health": "Healthy",
+      "observed_revision": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+    }
+  },
+  "desired_source_comparison": {
+    "kaas-c5-postgres": {
+      "old_count": 8,
+      "new_count": 8,
+      "unchanged_common": 8,
+      "changed": {},
+      "omitted": [],
+      "added": []
+    },
+    "kaas-c5-registry": {
+      "old_count": 5,
+      "new_count": 5,
+      "unchanged_common": 5,
+      "changed": {},
+      "omitted": [],
+      "added": []
+    },
+    "kaas-dashboard-recordings": {
+      "old_count": 2,
+      "new_count": 1,
+      "unchanged_common": 1,
+      "changed": {},
+      "omitted": [
+        "monitoring.coreos.com/v1/PrometheusRule/kaas-demo/kaas-dashboard-evidence-platform"
+      ],
+      "added": []
+    },
+    "kaas-demo-kafka": {
+      "old_count": 7,
+      "new_count": 2,
+      "unchanged_common": 2,
+      "changed": {},
+      "omitted": [
+        "kafka.strimzi.io/v1/KafkaTopic/kaas-kafka/kaas-dev-smoke-01",
+        "kafka.strimzi.io/v1/KafkaTopic/kaas-kafka/kaas-dev-smoke-02",
+        "kafka.strimzi.io/v1/KafkaTopic/kaas-kafka/kaas-dev-smoke-03",
+        "kafka.strimzi.io/v1/KafkaTopic/kaas-kafka/kaas-dev-smoke-04",
+        "kafka.strimzi.io/v1/KafkaUser/kaas-kafka/kaas-smoke-client"
+      ],
+      "added": []
+    },
+    "kaas-demo-observability": {
+      "old_count": 2,
+      "new_count": 2,
+      "unchanged_common": 2,
+      "changed": {},
+      "omitted": [],
+      "added": []
+    },
+    "kaas-sbx-tenants-a": {
+      "old_count": 4,
+      "new_count": 4,
+      "unchanged_common": 4,
+      "changed": {},
+      "omitted": [],
+      "added": []
+    },
+    "kaas-sbx-tenants-b": {
+      "old_count": 4,
+      "new_count": 4,
+      "unchanged_common": 4,
+      "changed": {},
+      "omitted": [],
+      "added": []
+    }
+  },
+  "retained_legacy_resources": [
+    {
+      "key": "monitoring.coreos.com/v1|PrometheusRule|kaas-demo|kaas-dashboard-evidence-platform",
+      "owner": "kaas-dashboard-recordings",
+      "kind": "PrometheusRule",
+      "resource": "prometheusrules.monitoring.coreos.com",
+      "namespace": "kaas-demo",
+      "name": "kaas-dashboard-evidence-platform",
+      "uid": "19d8a6a9-4123-4049-a739-5a5b7d002594",
+      "spec_unchanged": true,
+      "annotations_added": {
+        "argocd.argoproj.io/compare-options": "IgnoreExtraneous",
+        "argocd.argoproj.io/sync-options": "Prune=false,Delete=false"
+      }
+    },
+    {
+      "key": "kafka.strimzi.io/v1|KafkaTopic|kaas-kafka|kaas-dev-smoke-01",
+      "owner": "kaas-demo-kafka",
+      "kind": "KafkaTopic",
+      "resource": "kafkatopics.kafka.strimzi.io",
+      "namespace": "kaas-kafka",
+      "name": "kaas-dev-smoke-01",
+      "uid": "9fd0fb71-e8c7-4bbd-be40-f6a9d610a717",
+      "spec_unchanged": true,
+      "annotations_added": {
+        "argocd.argoproj.io/compare-options": "IgnoreExtraneous",
+        "argocd.argoproj.io/sync-options": "Prune=false,Delete=false"
+      }
+    },
+    {
+      "key": "kafka.strimzi.io/v1|KafkaTopic|kaas-kafka|kaas-dev-smoke-02",
+      "owner": "kaas-demo-kafka",
+      "kind": "KafkaTopic",
+      "resource": "kafkatopics.kafka.strimzi.io",
+      "namespace": "kaas-kafka",
+      "name": "kaas-dev-smoke-02",
+      "uid": "a83ce5f8-edd8-4365-bddb-7aac4904ea66",
+      "spec_unchanged": true,
+      "annotations_added": {
+        "argocd.argoproj.io/compare-options": "IgnoreExtraneous",
+        "argocd.argoproj.io/sync-options": "Prune=false,Delete=false"
+      }
+    },
+    {
+      "key": "kafka.strimzi.io/v1|KafkaTopic|kaas-kafka|kaas-dev-smoke-03",
+      "owner": "kaas-demo-kafka",
+      "kind": "KafkaTopic",
+      "resource": "kafkatopics.kafka.strimzi.io",
+      "namespace": "kaas-kafka",
+      "name": "kaas-dev-smoke-03",
+      "uid": "df73f53d-cf01-4c21-a10e-b0501fca5b31",
+      "spec_unchanged": true,
+      "annotations_added": {
+        "argocd.argoproj.io/compare-options": "IgnoreExtraneous",
+        "argocd.argoproj.io/sync-options": "Prune=false,Delete=false"
+      }
+    },
+    {
+      "key": "kafka.strimzi.io/v1|KafkaTopic|kaas-kafka|kaas-dev-smoke-04",
+      "owner": "kaas-demo-kafka",
+      "kind": "KafkaTopic",
+      "resource": "kafkatopics.kafka.strimzi.io",
+      "namespace": "kaas-kafka",
+      "name": "kaas-dev-smoke-04",
+      "uid": "307d3e16-1456-4ba3-adb4-ed7f989961bf",
+      "spec_unchanged": true,
+      "annotations_added": {
+        "argocd.argoproj.io/compare-options": "IgnoreExtraneous",
+        "argocd.argoproj.io/sync-options": "Prune=false,Delete=false"
+      }
+    },
+    {
+      "key": "kafka.strimzi.io/v1|KafkaUser|kaas-kafka|kaas-smoke-client",
+      "owner": "kaas-demo-kafka",
+      "kind": "KafkaUser",
+      "resource": "kafkausers.kafka.strimzi.io",
+      "namespace": "kaas-kafka",
+      "name": "kaas-smoke-client",
+      "uid": "2f972dc2-83c5-43f4-8148-b5386b6a5817",
+      "spec_unchanged": true,
+      "annotations_added": {
+        "argocd.argoproj.io/compare-options": "IgnoreExtraneous",
+        "argocd.argoproj.io/sync-options": "Prune=false,Delete=false"
+      }
+    }
+  ],
+  "receipt_sha256": {
+    "result.json": "2d164c3bf0eb48e65358f171bdd108ca846e36fc9e498e196f9114aef80b0895",
+    "source-diff.json": "587ada158ca893712851ec536d326f4ada9ede4871ecdd436f94948ec6161cec",
+    "resource-ownership-before.json": "fd3edcf342a697ac091c0c3b73e50c4e3b1264d5294af98770235eefdd9ca1db",
+    "resource-preservation-after.json": "55486564524d3ac417abd99575457a4535abe128df89302c38c861417dd6409e",
+    "jobs-before.json": "6f7960a242a610ea7894eddc46d84eafe42f942a5864a5879d8a5653753245c1",
+    "jobs-after.json": "6f7960a242a610ea7894eddc46d84eafe42f942a5864a5879d8a5653753245c1",
+    "brokers-before.json": "380e5804bb052aa688ae2cbfbb71ab6a53a072f1f542719b44bd449b4155c8a2",
+    "brokers-after.json": "380e5804bb052aa688ae2cbfbb71ab6a53a072f1f542719b44bd449b4155c8a2",
+    "session-closeout.json": "274490bfe928b4990a2ece98e0879fdc8d29e4d2e88058bbfa7b484f63d616ea"
+  },
+  "evidence_boundary": "Saved December 3 adoption observations; publication performs no new sandbox checks or tests. Full sanitized receipts remain in the shared coordinator workspace. No credentials or runtime Secret values included.",
+  "live_source_pin_policy": "The service Applications remain pinned to328468f2ba7f7a41dfa61985d88e2362517a57f8. Publishing this documentation does not repin or sync them."
+}

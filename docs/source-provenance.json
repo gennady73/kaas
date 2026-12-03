@@ -236,5 +236,7 @@
         }
       ]
     }
-  ]
+  ],
+  "source_adoption_record": "source-adoption.json",
+  "source_adoption_pin": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
 }

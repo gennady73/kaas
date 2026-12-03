@@ -8,7 +8,11 @@ The service is already deployed and its selected sandbox scope accepted. No fres
 - Scoped client/security/schema/payload/quota results and one controlled follower restart. R3-05's raw audit remains INCONCLUSIVE; its combined review supplies the scoped PASS. R3-07 qualifies only that restart case. A1–A7 remain accepted sandbox limits; production acceptance and inherited target-storage claims remain open.
 - The26serviceobjects in this repository are semantically identical to the existing reference. Kafka/pool/topic/user specifications also match the last saved R3-07 runtime configuration. No behavioral result was rerun or newly inferred by comparing files.
 
-## Remaining source-adoption steps
+## Source adoption completed
+
+The seven existing Applications were switched to `kaas` at full pin `328468f2ba7f7a41dfa61985d88e2362517a57f8` and observed Synced/Healthy on December 3. [Completion record and preservation checks](source-adoption.md). No service reinstall, resource-sync operation or repeated behavioral test was needed.
+
+## Procedure for a later reviewed source change
 
 1. Review/publish this unchanged service packaging. Select its immutable full commit SHA.
 2. Reuse the existing sandbox and existing Argo Applications. Ensure the existing projects allow the new Git source; preserve their current destinations, identities, authority and manual-sync policy.
@@ -28,7 +32,7 @@ The service is already deployed and its selected sandbox scope accepted. No fres
 
 The Kafka Application historically included smoke fixtures; the new source omits them. No-prune retention matters. Existing observability inline quota-rule patches are already materialized in the copied metrics configuration; source adoption removes duplicate transformations only after a current diff check. Do not point a second tenant Application at the same topics/users.
 
-No source switch, sync, deployment or test was performed by this local-copy step. R3-08 and all existing client Jobs remain held; deletion and external notifications remain disabled. There is no request to renew sandbox credentials merely to copy files.
+The original local-copy preparation performed no source switch. The subsequent authorized source adoption is complete as recorded above. R3-08 and all existing client Job suspension controls remain unchanged; deletion and external notifications remain disabled. Publishing these results does not require another sandbox login or source switch.
 
 ## A different cluster later
 
