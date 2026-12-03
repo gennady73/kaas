@@ -1,0 +1,2122 @@
+{
+  "status": "CLEANUP_PLAN_ONLY_NOT_AUTHORIZED",
+  "observed_utc": "2026-12-03T15:46:52.379924+00:00",
+  "observed_israel": "2026-12-03T17:46:52.379924+02:00",
+  "execution_enabled": false,
+  "deletion_enabled": false,
+  "tests_enabled": false,
+  "R3_08": "SUSPENDED_BY_OWNER",
+  "external_notifications_enabled": false,
+  "required_service_source_pin": "328468f2ba7f7a41dfa61985d88e2362517a57f8",
+  "protected_applications": [
+    {
+      "name": "kaas-c5-operator",
+      "uid": "a8b2c0e9-855b-45a5-a02c-a5341857bef2",
+      "project": "kaas-c5-registry",
+      "source": {
+        "repoURL": "https://github.com/gennady73/kaas-demo.git",
+        "path": "governance/c5-registry/rendered/operator",
+        "targetRevision": "d8dac192d30a98c1ad7c3a1e9c077b8dea85c248"
+      },
+      "purpose": "Existing service or operator/monitoring dependency; keep even if its name/path contains demo or qualification."
+    },
+    {
+      "name": "kaas-c5-postgres",
+      "uid": "714863d4-5fbb-4e50-af8c-409963524764",
+      "project": "kaas-c5-registry",
+      "source": {
+        "repoURL": "https://github.com/gennady73/kaas.git",
+        "path": "environments/sandbox/registry/postgres",
+        "targetRevision": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+      },
+      "purpose": "Existing service or operator/monitoring dependency; keep even if its name/path contains demo or qualification."
+    },
+    {
+      "name": "kaas-c5-registry",
+      "uid": "5fb6c6e7-9479-455a-9e9c-9dd43560b334",
+      "project": "kaas-c5-registry",
+      "source": {
+        "repoURL": "https://github.com/gennady73/kaas.git",
+        "path": "environments/sandbox/registry/application",
+        "targetRevision": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+      },
+      "purpose": "Existing service or operator/monitoring dependency; keep even if its name/path contains demo or qualification."
+    },
+    {
+      "name": "kaas-dashboard-recordings",
+      "uid": "542c6dac-4e5f-4a6c-9549-909a36e787eb",
+      "project": "kaas-dashboard-recordings",
+      "source": {
+        "repoURL": "https://github.com/gennady73/kaas.git",
+        "path": "environments/sandbox/monitoring/recording-rules",
+        "targetRevision": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+      },
+      "purpose": "Existing service or operator/monitoring dependency; keep even if its name/path contains demo or qualification."
+    },
+    {
+      "name": "kaas-demo-kafka",
+      "uid": "39a56327-62fd-4830-8e79-b4d8a1abc0fa",
+      "project": "kaas-demo-kafka",
+      "source": {
+        "repoURL": "https://github.com/gennady73/kaas.git",
+        "path": "environments/sandbox/kafka",
+        "targetRevision": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+      },
+      "purpose": "Existing service or operator/monitoring dependency; keep even if its name/path contains demo or qualification."
+    },
+    {
+      "name": "kaas-demo-monitoring-platform",
+      "uid": "e18685c2-3c4e-44f4-bce1-5b7791564d7d",
+      "project": "kaas-demo-monitoring-platform",
+      "source": {
+        "repoURL": "https://github.com/gennady73/kaas-demo.git",
+        "path": "qualification/r3/r3-03/activation-execution/candidate/platform",
+        "targetRevision": "5610bfa484b13599e3218b1bcdb366769deba13d"
+      },
+      "purpose": "Existing service or operator/monitoring dependency; keep even if its name/path contains demo or qualification."
+    },
+    {
+      "name": "kaas-demo-observability",
+      "uid": "c5f21950-e9db-493b-bf2a-4aede6fb53da",
+      "project": "kaas-demo-observability",
+      "source": {
+        "repoURL": "https://github.com/gennady73/kaas.git",
+        "path": "environments/sandbox/monitoring/collection",
+        "targetRevision": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+      },
+      "purpose": "Existing service or operator/monitoring dependency; keep even if its name/path contains demo or qualification."
+    },
+    {
+      "name": "kaas-demo-operator",
+      "uid": "067ec853-6bff-4c33-a854-2884b19f8045",
+      "project": "kaas-demo",
+      "source": {
+        "repoURL": "https://github.com/gennady73/kaas-demo.git",
+        "path": "environments/dev/operator",
+        "targetRevision": "7542a93c5aee9aad281c62ba074e1de7db7b7624"
+      },
+      "purpose": "Existing service or operator/monitoring dependency; keep even if its name/path contains demo or qualification."
+    },
+    {
+      "name": "kaas-sbx-tenants-a",
+      "uid": "f5a20367-b587-4071-90f0-b2b8d8f5fb20",
+      "project": "kaas-sbx-tenants-a",
+      "source": {
+        "repoURL": "https://github.com/gennady73/kaas.git",
+        "path": "environments/sandbox/tenants/a",
+        "targetRevision": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+      },
+      "purpose": "Existing service or operator/monitoring dependency; keep even if its name/path contains demo or qualification."
+    },
+    {
+      "name": "kaas-sbx-tenants-b",
+      "uid": "42bff491-c1a9-4076-a748-be7246bdf7b2",
+      "project": "kaas-sbx-tenants-b",
+      "source": {
+        "repoURL": "https://github.com/gennady73/kaas.git",
+        "path": "environments/sandbox/tenants/b",
+        "targetRevision": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+      },
+      "purpose": "Existing service or operator/monitoring dependency; keep even if its name/path contains demo or qualification."
+    }
+  ],
+  "protected_resource_policy": [
+    "All26active service source objects, broker/entity-operator/CruiseControl/operator/Registry/Postgres generated resources, their Secrets/trust, namespaces and storage",
+    "Existing Keycloak/realm/clients/users/credentials and OpenShift/GitOps/monitoring infrastructure remain outside cleanup",
+    "All Kafka/Registry/platform-monitoring PVCs/PVs; retain default/platform RBAC, namespace CAs and pull credentials",
+    "Keep active broker metrics/rules and Kafka/Registry GitOps grants, including R3-named broker-monitor-writer and kaas-kafka/dashboard-recordings-writer"
+  ],
+  "job_candidates": [
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-continuity-15m-20261125074735-d966",
+      "uid": "ad9228d5-95fe-45f2-8073-9a6a3162279f",
+      "resourceVersion_at_inventory": "843828",
+      "family": "continuity",
+      "suspend": false,
+      "active": 0,
+      "startTime": "2026-11-25T07:47:42Z",
+      "completionTime": null,
+      "succeeded": 0,
+      "failed": 1,
+      "pod_names": [],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-continuity-15m-20261125074735-d966-watch",
+      "uid": "0b9a7c36-5755-4edd-b2d7-c44310e01bab",
+      "resourceVersion_at_inventory": "843858",
+      "family": "continuity",
+      "suspend": false,
+      "active": 0,
+      "startTime": "2026-11-25T07:48:00Z",
+      "completionTime": null,
+      "succeeded": 0,
+      "failed": 1,
+      "pod_names": [],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-continuity-15m-20261125081237-5917",
+      "uid": "495fbe57-0671-4861-a631-fc4cb4bb1108",
+      "resourceVersion_at_inventory": "852229",
+      "family": "continuity",
+      "suspend": false,
+      "active": 0,
+      "startTime": "2026-11-25T08:12:44Z",
+      "completionTime": "2026-11-25T08:34:11Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-continuity-15m-20261125081237-5917-watch",
+      "uid": "e4d1eebe-a958-4cc4-8227-d6e488793a26",
+      "resourceVersion_at_inventory": "852335",
+      "family": "continuity",
+      "suspend": false,
+      "active": 0,
+      "startTime": "2026-11-25T08:12:54Z",
+      "completionTime": "2026-11-25T08:34:29Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-continuity-24h-20261124170112-1a83",
+      "uid": "9f877733-2a34-4005-bb52-bc6c9faa1128",
+      "resourceVersion_at_inventory": "783235",
+      "family": "continuity",
+      "suspend": false,
+      "active": 0,
+      "startTime": "2026-11-24T17:01:21Z",
+      "completionTime": null,
+      "succeeded": 0,
+      "failed": 1,
+      "pod_names": [],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-continuity-24h-20261124170112-1a83-watch",
+      "uid": "acb39c10-4d8d-434c-bb92-d1997aa0bee0",
+      "resourceVersion_at_inventory": "783226",
+      "family": "continuity",
+      "suspend": false,
+      "active": 0,
+      "startTime": "2026-11-24T17:09:36Z",
+      "completionTime": null,
+      "succeeded": 0,
+      "failed": 1,
+      "pod_names": [],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-continuity-24h-20261125083551-5d08",
+      "uid": "5b2d4498-75b6-43cf-8db2-81322dc2f1af",
+      "resourceVersion_at_inventory": "923764",
+      "family": "continuity",
+      "suspend": false,
+      "active": 0,
+      "startTime": "2026-11-25T08:35:58Z",
+      "completionTime": null,
+      "succeeded": 0,
+      "failed": 1,
+      "pod_names": [],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-continuity-24h-20261125083551-5d08-watch",
+      "uid": "e0c9e354-e604-443a-a709-a9b78c93451a",
+      "resourceVersion_at_inventory": "923750",
+      "family": "continuity",
+      "suspend": false,
+      "active": 0,
+      "startTime": "2026-11-25T08:36:05Z",
+      "completionTime": null,
+      "succeeded": 0,
+      "failed": 1,
+      "pod_names": [],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r2-native-client",
+      "uid": "a9deb28d-74be-436a-83e3-f4e0995069eb",
+      "resourceVersion_at_inventory": "1077808",
+      "family": "R2",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-11-26T13:08:54Z",
+      "completionTime": "2026-11-26T13:09:06Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r2-native-client-02e2e2f-r2",
+      "uid": "21fa27ff-9fa4-45f5-b157-b1bd89a394e6",
+      "resourceVersion_at_inventory": "1090643",
+      "family": "R2",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-11-26T13:49:04Z",
+      "completionTime": null,
+      "succeeded": 0,
+      "failed": 1,
+      "pod_names": [],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r2-native-client-05a3f2d-r2",
+      "uid": "54651f9e-ed87-40f9-bcd6-a010ac49f5f7",
+      "resourceVersion_at_inventory": "1116406",
+      "family": "R2",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-11-26T15:11:40Z",
+      "completionTime": "2026-11-26T15:12:07Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r2-native-client-351528d-r2",
+      "uid": "ad6736b3-8df4-41f8-bc94-2adb6a7d4a0e",
+      "resourceVersion_at_inventory": "1104106",
+      "family": "R2",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-11-26T14:31:53Z",
+      "completionTime": null,
+      "succeeded": 0,
+      "failed": 1,
+      "pod_names": [],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r3-admin-v1-r1",
+      "uid": "573ad171-66e9-4ecb-963c-f7a735a0d819",
+      "resourceVersion_at_inventory": "1621420",
+      "family": "R3 security",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-12-01T08:06:59Z",
+      "completionTime": "2026-12-01T08:07:42Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r3-auth-96b046d-r1",
+      "uid": "a8f345a7-3f41-485a-9636-0294f6b3f922",
+      "resourceVersion_at_inventory": "1516470",
+      "family": "R3 security",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-11-30T10:11:21Z",
+      "completionTime": "2026-11-30T10:12:02Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r3-hca-v1-r1",
+      "uid": "8193f840-7517-43d4-9b1b-6c9f04cc60b5",
+      "resourceVersion_at_inventory": "1629069",
+      "family": "R3 security",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-12-01T08:29:52Z",
+      "completionTime": "2026-12-01T08:29:56Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r3-hhost-v1-r1",
+      "uid": "d8a08210-befa-4dba-8156-0ad07de52b92",
+      "resourceVersion_at_inventory": "1632881",
+      "family": "R3 security",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-12-01T08:41:18Z",
+      "completionTime": "2026-12-01T08:41:22Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r3-kca-v1-r1",
+      "uid": "b962eab9-c310-442a-aaaa-3059ce12730f",
+      "resourceVersion_at_inventory": "1586194",
+      "family": "R3 security",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-11-30T13:37:01Z",
+      "completionTime": null,
+      "succeeded": 0,
+      "failed": 1,
+      "pod_names": [],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r3-kca-v2-r1",
+      "uid": "86943e8e-9098-497d-b1a9-d2ae3b17643f",
+      "resourceVersion_at_inventory": "1597062",
+      "family": "R3 security",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-11-30T14:10:02Z",
+      "completionTime": "2026-11-30T14:10:25Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r3-khost-v2-r1",
+      "uid": "b5bfebd2-de5c-4c5e-8464-8a425975d4fe",
+      "resourceVersion_at_inventory": "1597894",
+      "family": "R3 security",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-11-30T14:12:28Z",
+      "completionTime": "2026-11-30T14:12:51Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r3-meta-v1-r1",
+      "uid": "36276077-f96a-4feb-8e5d-a3665705edc3",
+      "resourceVersion_at_inventory": "1616304",
+      "family": "R3 security",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-12-01T07:51:50Z",
+      "completionTime": "2026-12-01T07:52:32Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r3-net-h-negative-v1",
+      "uid": "092f23b9-0a3a-4e5d-be6c-22933cacc44b",
+      "resourceVersion_at_inventory": "1638480",
+      "family": "R3 security",
+      "suspend": true,
+      "active": 0,
+      "startTime": null,
+      "completionTime": null,
+      "succeeded": 0,
+      "failed": 0,
+      "pod_names": [],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r3-net-h-negative-v2",
+      "uid": "19edf525-8772-4122-a55d-370fe326ff59",
+      "resourceVersion_at_inventory": "1667664",
+      "family": "R3 security",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-12-01T10:22:57Z",
+      "completionTime": "2026-12-01T10:23:14Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r3-net-h-positive-after-v1",
+      "uid": "34a69aad-9f4b-404d-aefa-09a89c3d8468",
+      "resourceVersion_at_inventory": "1638520",
+      "family": "R3 security",
+      "suspend": true,
+      "active": 0,
+      "startTime": null,
+      "completionTime": null,
+      "succeeded": 0,
+      "failed": 0,
+      "pod_names": [],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r3-net-h-positive-after-v2",
+      "uid": "bbf9adfd-3936-4822-8f15-47e424503ce8",
+      "resourceVersion_at_inventory": "1667849",
+      "family": "R3 security",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-12-01T10:23:32Z",
+      "completionTime": "2026-12-01T10:23:44Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r3-net-h-positive-before-v1",
+      "uid": "3217b929-46bb-4138-b840-adf40b1127a2",
+      "resourceVersion_at_inventory": "1638801",
+      "family": "R3 security",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-12-01T08:58:13Z",
+      "completionTime": null,
+      "succeeded": 0,
+      "failed": 0,
+      "pod_names": [],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r3-net-h-positive-before-v2",
+      "uid": "f46a8601-8e75-461f-959e-fb0354147160",
+      "resourceVersion_at_inventory": "1667451",
+      "family": "R3 security",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-12-01T10:22:24Z",
+      "completionTime": "2026-12-01T10:22:36Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r3-net-k-positive-after-v1",
+      "uid": "474f9120-3aa4-4ca1-a482-776b73b5545e",
+      "resourceVersion_at_inventory": "1644011",
+      "family": "R3 security",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-12-01T09:13:40Z",
+      "completionTime": "2026-12-01T09:13:52Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [
+        "kaas-r3-net-k-positive-after-v1-w9jd6"
+      ],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r3-net-k-positive-before-v1",
+      "uid": "f15fdaab-3f23-4e77-9f12-3109da5eed2f",
+      "resourceVersion_at_inventory": "1642969",
+      "family": "R3 security",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-12-01T09:10:33Z",
+      "completionTime": "2026-12-01T09:10:48Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [
+        "kaas-r3-net-k-positive-before-v1-tms5t"
+      ],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r304-drain-20261201-1924",
+      "uid": "554d65a6-1ebf-4c31-88da-8c659b1b089a",
+      "resourceVersion_at_inventory": "1849614",
+      "family": "R3-04",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-12-01T19:24:30Z",
+      "completionTime": "2026-12-01T19:24:37Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [
+        "kaas-r304-drain-20261201-1924-ckb6r"
+      ],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r304-drain-offset-after-20261201",
+      "uid": "c1036fc4-8f26-4624-a27f-0101230c843a",
+      "resourceVersion_at_inventory": "1850185",
+      "family": "R3-04",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-12-01T19:25:58Z",
+      "completionTime": "2026-12-01T19:26:02Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [
+        "kaas-r304-drain-offset-after-20261201-2vf9c"
+      ],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r304-fresh-offset-after-20261201",
+      "uid": "92d0d9bd-0014-4992-9e9a-da6c2c6c00b4",
+      "resourceVersion_at_inventory": "1854190",
+      "family": "R3-04",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-12-01T19:30:08Z",
+      "completionTime": "2026-12-01T19:30:12Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [
+        "kaas-r304-fresh-offset-after-20261201-dl2tn"
+      ],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r304-offset-after-20261201",
+      "uid": "7bf5debf-c0d2-4d6e-967e-cbe7eb3db8d9",
+      "resourceVersion_at_inventory": "1797198",
+      "family": "R3-04",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-12-01T16:50:22Z",
+      "completionTime": "2026-12-01T16:50:26Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [
+        "kaas-r304-offset-after-20261201-h5mx7"
+      ],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r304-offset-before-20261201",
+      "uid": "1b33a101-7cf6-458d-8ee9-6ec7d677d3ca",
+      "resourceVersion_at_inventory": "1797178",
+      "family": "R3-04",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-12-01T16:43:09Z",
+      "completionTime": "2026-12-01T16:43:15Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [
+        "kaas-r304-offset-before-20261201-c9t2w"
+      ],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r304-payload-20261201-1646",
+      "uid": "8d87e084-df26-4a96-be12-4e5aca6f30c8",
+      "resourceVersion_at_inventory": "1797188",
+      "family": "R3-04",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-12-01T16:44:23Z",
+      "completionTime": null,
+      "succeeded": 0,
+      "failed": 1,
+      "pod_names": [
+        "kaas-r304-payload-20261201-1646-llw7r"
+      ],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r304-payload-20261201-1928",
+      "uid": "56a79c58-e61a-48ed-a7a7-08a73bebfbc6",
+      "resourceVersion_at_inventory": "1851108",
+      "family": "R3-04",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-12-01T19:28:33Z",
+      "completionTime": "2026-12-01T19:29:09Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [
+        "kaas-r304-payload-20261201-1928-nhnhx"
+      ],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r305-meta-after-20261202q1",
+      "uid": "a5447449-7b42-48eb-a366-a97066cc3592",
+      "resourceVersion_at_inventory": "2041416",
+      "family": "R3-05",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-12-02T14:15:22Z",
+      "completionTime": "2026-12-02T14:15:35Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [
+        "kaas-r305-meta-after-20261202q1-sn6xz"
+      ],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r305-meta-before-20261202q1",
+      "uid": "fe91a33a-752e-469c-b1cc-a27ea87b7fcc",
+      "resourceVersion_at_inventory": "2041390",
+      "family": "R3-05",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-12-02T14:08:30Z",
+      "completionTime": "2026-12-02T14:08:43Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [
+        "kaas-r305-meta-before-20261202q1-htjs2"
+      ],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r305-metadata-after-20261201",
+      "uid": "9c1254e3-06b8-4732-a245-1fa77cb654d1",
+      "resourceVersion_at_inventory": "1894385",
+      "family": "R3-05",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-12-01T21:30:45Z",
+      "completionTime": "2026-12-01T21:30:58Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [
+        "kaas-r305-metadata-after-20261201-mlrzh"
+      ],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r305-metadata-after-v2-20261201",
+      "uid": "b62c42f8-5d6f-45b1-8ae9-040b95bd9565",
+      "resourceVersion_at_inventory": "1894396",
+      "family": "R3-05",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-12-01T21:35:18Z",
+      "completionTime": "2026-12-01T21:35:31Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [
+        "kaas-r305-metadata-after-v2-20261201-m9qgr"
+      ],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r305-offset-before-20261201",
+      "uid": "7ec3eb98-0c30-46d0-a55d-4ceac24c582e",
+      "resourceVersion_at_inventory": "1894359",
+      "family": "R3-05",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-12-01T21:10:53Z",
+      "completionTime": "2026-12-01T21:10:56Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [
+        "kaas-r305-offset-before-20261201-bc56s"
+      ],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r305-quota-20261201a",
+      "uid": "5ef2ec9c-434a-42b5-9721-d1352e238214",
+      "resourceVersion_at_inventory": "1894376",
+      "family": "R3-05",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-12-01T21:24:26Z",
+      "completionTime": "2026-12-01T21:28:33Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [
+        "kaas-r305-quota-20261201a-kpvps"
+      ],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r305-quota-20261202q1",
+      "uid": "5968f4d7-cbd1-4617-bafc-7e4fa10f22e9",
+      "resourceVersion_at_inventory": "2041408",
+      "family": "R3-05",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-12-02T14:10:46Z",
+      "completionTime": "2026-12-02T14:14:53Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [
+        "kaas-r305-quota-20261202q1-l5bgc"
+      ],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r305-topology-before-20261201",
+      "uid": "c1569d40-d267-4581-8b49-9400b64a3b26",
+      "resourceVersion_at_inventory": "1894353",
+      "family": "R3-05",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-12-01T20:57:10Z",
+      "completionTime": "2026-12-01T20:57:23Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [
+        "kaas-r305-topology-before-20261201-td8cw"
+      ],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r307-r307-20261203a-inspect-after",
+      "uid": "95e12b86-43b7-4c79-b85e-8fb23b33dcbf",
+      "resourceVersion_at_inventory": "2139840",
+      "family": "R3-07",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-12-03T09:45:35Z",
+      "completionTime": "2026-12-03T09:45:43Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [
+        "kaas-r307-r307-20261203a-inspect-after-95rwr"
+      ],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r307-r307-20261203a-inspect-before",
+      "uid": "5120a571-01c4-4387-92f4-8ee83f1b4b7e",
+      "resourceVersion_at_inventory": "2139112",
+      "family": "R3-07",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-12-03T09:43:34Z",
+      "completionTime": "2026-12-03T09:43:42Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [
+        "kaas-r307-r307-20261203a-inspect-before-sfdx8"
+      ],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r307-r307-20261203a-recover",
+      "uid": "5e58ac05-9242-4ba6-959a-1fcccffe2e30",
+      "resourceVersion_at_inventory": "2139716",
+      "family": "R3-07",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-12-03T09:45:13Z",
+      "completionTime": "2026-12-03T09:45:24Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [
+        "kaas-r307-r307-20261203a-recover-rjdkn"
+      ],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r307-r307-20261203a-seed",
+      "uid": "588a43bb-4a27-4b70-b19c-f2a3def15881",
+      "resourceVersion_at_inventory": "2139208",
+      "family": "R3-07",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-12-03T09:43:49Z",
+      "completionTime": "2026-12-03T09:43:57Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [
+        "kaas-r307-r307-20261203a-seed-n7xkf"
+      ],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-smoke-20261123-a",
+      "uid": "1c873953-7a37-48ae-bad0-f3b77df1237d",
+      "resourceVersion_at_inventory": "466015",
+      "family": "smoke/build-probe",
+      "suspend": false,
+      "active": 0,
+      "startTime": "2026-11-23T13:55:55Z",
+      "completionTime": null,
+      "succeeded": 0,
+      "failed": 1,
+      "pod_names": [],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-smoke-20261123-b",
+      "uid": "5e2edc1a-2407-4f13-ae06-5dfe4b9c9db1",
+      "resourceVersion_at_inventory": "471157",
+      "family": "smoke/build-probe",
+      "suspend": false,
+      "active": 0,
+      "startTime": "2026-11-23T14:07:16Z",
+      "completionTime": "2026-11-23T14:11:46Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-smoke-20261124-c",
+      "uid": "09402267-32d0-4883-b994-a77860598c8c",
+      "resourceVersion_at_inventory": "514104",
+      "family": "smoke/build-probe",
+      "suspend": false,
+      "active": 0,
+      "startTime": "2026-11-24T14:11:32Z",
+      "completionTime": "2026-11-24T14:16:02Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-smoke-image-20261123",
+      "uid": "5dc31eae-52aa-46a9-8719-119d171a2f32",
+      "resourceVersion_at_inventory": "465208",
+      "family": "smoke/build-probe",
+      "suspend": false,
+      "active": 0,
+      "startTime": "2026-11-23T13:53:20Z",
+      "completionTime": null,
+      "succeeded": 0,
+      "failed": 1,
+      "pod_names": [],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-smoke-image-20261123-b",
+      "uid": "ebf04ba5-baca-4a27-adad-d68a705a4f0c",
+      "resourceVersion_at_inventory": "465465",
+      "family": "smoke/build-probe",
+      "suspend": false,
+      "active": 0,
+      "startTime": "2026-11-23T13:54:12Z",
+      "completionTime": "2026-11-23T13:54:15Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-smoke-java-tools-20261123",
+      "uid": "301a43ce-9435-4bfb-8c89-de6043e5911b",
+      "resourceVersion_at_inventory": "469154",
+      "family": "smoke/build-probe",
+      "suspend": false,
+      "active": 0,
+      "startTime": "2026-11-23T14:05:00Z",
+      "completionTime": "2026-11-23T14:05:04Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-smoke-kafka-tools-20261123",
+      "uid": "a17e38ea-ae69-45e7-a1b8-becdfd2a2ee1",
+      "resourceVersion_at_inventory": "467097",
+      "family": "smoke/build-probe",
+      "suspend": false,
+      "active": 0,
+      "startTime": "2026-11-23T13:58:08Z",
+      "completionTime": "2026-11-23T13:58:12Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-xk6-config-probe-20261124",
+      "uid": "6005ee6b-5ab5-4ec5-aa7f-32c9afd87491",
+      "resourceVersion_at_inventory": "512420",
+      "family": "smoke/build-probe",
+      "suspend": false,
+      "active": 0,
+      "startTime": "2026-11-24T14:10:15Z",
+      "completionTime": "2026-11-24T14:10:22Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    },
+    {
+      "namespace": "kaas-r3-negative-peer",
+      "name": "kaas-r3-net-k-negative-v1",
+      "uid": "71a03fd7-09d6-4f21-822c-afcc663be5eb",
+      "resourceVersion_at_inventory": "1643704",
+      "family": "R3 security",
+      "suspend": true,
+      "active": 0,
+      "startTime": "2026-12-01T09:12:42Z",
+      "completionTime": "2026-12-01T09:12:58Z",
+      "succeeded": 1,
+      "failed": 0,
+      "pod_names": [
+        "kaas-r3-net-k-negative-v1-bv2h5"
+      ],
+      "disposition": "CANDIDATE_AFTER_ARCHIVE_AND_EXPLICIT_APPROVAL",
+      "gate": "Confirm no active Pod/Job and retain required journals/manifests/sanitized unique logs; do not mark never-started or incomplete attempts PASS."
+    }
+  ],
+  "evidence_compute_candidates": [
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-continuity-collector",
+      "uid": "03b0e229-7733-4d6f-93c8-dbf234842afb",
+      "replicas": 1,
+      "serviceAccountName": "default",
+      "requests": [
+        {
+          "cpu": "250m",
+          "memory": "128Mi"
+        }
+      ],
+      "limits": [
+        {
+          "cpu": "1",
+          "memory": "512Mi"
+        }
+      ],
+      "PVCs": [
+        "kaas-continuity-collector-data"
+      ],
+      "ConfigMaps": [
+        "kaas-continuity-collector-code"
+      ],
+      "Secrets": [
+        "kaas-continuity-collector-tls",
+        "kaas-continuity-collector-auth"
+      ],
+      "disposition": "REVERSIBLE_STOP_AFTER_EXPORT_REVIEW_AND_APPROVAL_KEEP_PVCS"
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r2-evidence",
+      "uid": "83db3eda-9250-404b-8283-36762b151c56",
+      "replicas": 1,
+      "serviceAccountName": "kaas-r2-evidence",
+      "requests": [
+        {
+          "cpu": "100m",
+          "memory": "128Mi"
+        }
+      ],
+      "limits": [
+        {
+          "cpu": "500m",
+          "memory": "256Mi"
+        }
+      ],
+      "PVCs": [
+        "kaas-r2-native-evidence"
+      ],
+      "ConfigMaps": [
+        "kaas-r2-sink-arming",
+        "kaas-r2-sink-config-05a3f2d-retest"
+      ],
+      "Secrets": [
+        "kaas-r2-evidence-writer",
+        "kaas-r2-evidence-owner",
+        "kaas-r2-sink-tls"
+      ],
+      "disposition": "REVERSIBLE_STOP_AFTER_EXPORT_REVIEW_AND_APPROVAL_KEEP_PVCS"
+    }
+  ],
+  "evidence_PVC_holds": [
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-continuity-collector-data",
+      "uid": "6885cc99-edd2-4a16-a0cf-f8e6bbd7c955",
+      "storage": "2Gi",
+      "boundPV": "pvc-6885cc99-edd2-4a16-a0cf-f8e6bbd7c955",
+      "PV_uid": "87a56cf9-eaed-434a-b7f9-063fed7cea8f",
+      "reclaimPolicy": "Delete",
+      "disposition": "KEEP_EXCLUDED_FROM_FIRST_CLEANUP",
+      "release_gates": [
+        "Complete live file/run index and compare to required verified exports",
+        "Respect per-run seven-day minimum sandbox custody; newest known R3-07 material extends into 2026-12-10",
+        "No mounted consumer or planned restore/access need",
+        "Explicit separate storage/data-destruction approval; expiry alone does not authorize deletion"
+      ]
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r2-native-evidence",
+      "uid": "d2cd40eb-6e4b-48d2-a2af-d4b5d10879a2",
+      "storage": "1Gi",
+      "boundPV": "pvc-d2cd40eb-6e4b-48d2-a2af-d4b5d10879a2",
+      "PV_uid": "3d2161d2-0b91-4d9a-88d9-02f31b645d31",
+      "reclaimPolicy": "Delete",
+      "disposition": "KEEP_EXCLUDED_FROM_FIRST_CLEANUP",
+      "release_gates": [
+        "Complete live file/run index and compare to required verified exports",
+        "Respect per-run seven-day minimum sandbox custody; newest known R3-07 material extends into 2026-12-10",
+        "No mounted consumer or planned restore/access need",
+        "Explicit separate storage/data-destruction approval; expiry alone does not authorize deletion"
+      ]
+    }
+  ],
+  "argo_review_candidate": {
+    "name": "kaas-r3-config-observer",
+    "namespace": "openshift-gitops",
+    "uid": "e64408a5-bafa-4a9d-81bf-1415e293c231",
+    "project": "kaas-r3-security-observer",
+    "finalizers_at_inventory": [],
+    "resources": [
+      {
+        "group": "kafka.strimzi.io",
+        "health": {
+          "status": "Healthy"
+        },
+        "kind": "KafkaUser",
+        "name": "kaas-r3-config-observer",
+        "namespace": "kaas-kafka",
+        "status": "Synced",
+        "version": "v1"
+      }
+    ],
+    "disposition": "TEST_ONLY_OWNER_REVIEW; noncascading App retirement and separate KafkaUser/credential decision, never cascade-delete resources implicitly"
+  },
+  "project_review_candidates": [
+    {
+      "name": "kaas-c5-realm",
+      "uid": "48e5ca00-210b-444d-a450-75e15736ea94",
+      "currently_using_apps": [],
+      "gate": "Remove only if fresh checks show no remaining Application/user-role dependency and owner approves."
+    },
+    {
+      "name": "kaas-r3-security-observer",
+      "uid": "c5b0045e-8735-4ba7-a2c5-8dee0b2ecc10",
+      "currently_using_apps": [
+        "kaas-r3-config-observer"
+      ],
+      "gate": "Remove only if fresh checks show no remaining Application/user-role dependency and owner approves."
+    }
+  ],
+  "support_objects_review_only": {
+    "kaas-demo": {
+      "ConfigMap": [
+        {
+          "name": "kaas-continuity-15m-20261125074735-d966",
+          "uid": "5eeb1ad6-ac52-4525-928f-2e93ea5df3b4",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-continuity-15m-20261125074735-d966-watch",
+          "uid": "b64bc54e-f40a-4b75-952c-cd2ca52133bf",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-continuity-15m-20261125081237-5917",
+          "uid": "46c6df68-4232-449b-935e-a1daa5748964",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-continuity-15m-20261125081237-5917-watch",
+          "uid": "39fb6e79-c0b2-468f-aaf0-6ebce3fad204",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-continuity-24h-20261124170112-1a83",
+          "uid": "b8996680-ed5e-4311-8418-77b0775822bc",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-continuity-24h-20261124170112-1a83-watch",
+          "uid": "d2a83c9a-fb0b-475c-b00a-bd6d8c08739e",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-continuity-24h-20261125083551-5d08",
+          "uid": "7a0666e0-5cd7-49e4-9118-49ee490945d1",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-continuity-24h-20261125083551-5d08-watch",
+          "uid": "6806ae6b-8704-4fc6-8ce1-5aa0aed0688d",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-continuity-collector-ca",
+          "uid": "3441ca86-c952-4660-9b32-3f5c7f4854b8",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-continuity-collector-code",
+          "uid": "defc6dc2-6beb-42a4-b9c5-92dcac968a44",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r2-arming-disabled",
+          "uid": "0e6736fd-577a-4bed-b379-fb661f35f612",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r2-client-arming-02e2e2f-r2",
+          "uid": "90126cca-4a93-4247-b89e-adacb896feb4",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r2-client-arming-05a3f2d-r2",
+          "uid": "5d3c227f-9310-4c8a-a0a8-93681c463375",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r2-client-arming-351528d-r2",
+          "uid": "4356d57c-f927-49ee-8fa6-b4114fb1a801",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r2-client-bounded-arming-20261126",
+          "uid": "393df751-c7fc-4332-a72c-754cbdf27257",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r2-cluster-ca",
+          "uid": "d85ef665-9527-4b73-b692-5bd92134a962",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r2-execution-02e2e2f-r2",
+          "uid": "d4833803-8732-4880-a1de-8a8a3551e8e7",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r2-execution-05a3f2d-r2",
+          "uid": "43cc90ab-ad79-4899-bd2e-482b5715d9a9",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r2-execution-351528d-r2",
+          "uid": "7e810f9d-50fd-4434-8afd-0dc75cdd891d",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r2-execution-bounded-20261126",
+          "uid": "1ea3c0c7-c028-4f18-975e-162ddf298bbd",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r2-execution-disabled",
+          "uid": "3b72cc43-8558-4ce6-8801-5951543bbf86",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r2-sink-arming",
+          "uid": "c3e16e94-d67b-4cd7-ab0a-308884854053",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r2-sink-config",
+          "uid": "96783959-4856-4824-abc6-47ac4ba2d54b",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r2-sink-config-02e-retest",
+          "uid": "f7b7d972-5355-4f05-9175-121d806d6606",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r2-sink-config-05a3f2d-retest",
+          "uid": "5d8565b7-533d-4033-b483-1aff97fe2b87",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r2-sink-config-351528d-retest",
+          "uid": "2bf1683d-5021-42ef-83ac-e054078b4241",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r2-sink-trust",
+          "uid": "0e1748e8-7f3f-4407-badb-0cf7f78cac59",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-admin-v1-r1-armed-20261201",
+          "uid": "b3e7357f-0415-4b1c-8f60-f8deb682963b",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-auth-96b046d-r1-armed-20261130",
+          "uid": "335a6d80-dff0-4ea2-b7af-89be1440b004",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-hca-v1-r1-armed-20261201",
+          "uid": "a9ab3b59-4c0b-4708-919f-73a5ccd517ac",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-hhost-v1-r1-armed-20261201",
+          "uid": "ec214ff6-8902-494f-92ef-ebd1a8f3621b",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-kca-v1-r1-armed-20261130",
+          "uid": "78ddb048-f265-483e-a827-3f3c1fbc7fcb",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-kca-v2-r1-armed-20261130",
+          "uid": "1614ae8f-0725-4f43-886d-987f23bb9cca",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-khost-v2-r1-armed-20261130",
+          "uid": "d9965e83-f38d-4354-a84b-93a5d9c9de17",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-meta-v1-r1-armed-20261201",
+          "uid": "387fd1ea-a69d-48ff-850f-048f774be24d",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-net-h-negative-v1-armed-20261201",
+          "uid": "a92c3938-62d5-4911-a67a-92ea113ffb04",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-net-h-negative-v2-armed-20261201",
+          "uid": "3108fceb-2869-40b7-9014-b557e3b49b54",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-net-h-positive-after-v1-armed-20261201",
+          "uid": "0f8d587e-2813-45d1-b163-8fb89f5b4c04",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-net-h-positive-after-v2-armed-20261201",
+          "uid": "30a8d5cc-dca1-4d29-b5ab-d23ff2db3357",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-net-h-positive-before-v1-armed-20261201",
+          "uid": "68f81eb8-d0b8-43cc-8892-ee3271a5601f",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-net-h-positive-before-v2-armed-20261201",
+          "uid": "77d46b02-c413-4f5d-ac32-619c94f86394",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-net-k-positive-after-v1-armed-20261201",
+          "uid": "15ae6139-4c6d-4816-904b-54bfe8655a8b",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-net-k-positive-before-v1-armed-20261201",
+          "uid": "4e61c1f3-97cc-484c-874e-54bf3894cef0",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r304-arm-20261201-1928",
+          "uid": "789e2e50-6ef0-4dc9-8ed7-eb055b0937b2",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r304-arming-20261201-1646",
+          "uid": "4ce7bb1e-997d-4476-83f9-d9aec02de9fa",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r304-drain-20261201-1924",
+          "uid": "2647dfe2-dc0a-4775-af33-57c944c485ed",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r304-drain-arm-20261201-1924",
+          "uid": "d973a405-a079-4273-ac8f-ffddca6efbb8",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r304-metadata-20261201",
+          "uid": "22460ced-0fd5-4e5d-863d-0d8035f1ecc4",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r304-runner-20261201-1-ca",
+          "uid": "f30fc337-816e-4e62-93b2-d87801a156b0",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r304-runner-20261201-1-global-ca",
+          "uid": "e234dd1e-15d6-4ca2-9a25-4d82c5232fdd",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r304-runner-20261201-1-sys-config",
+          "uid": "6ba7a4d8-737a-47fc-a807-4f895eff97f4",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r304-runner-20261201-2-ca",
+          "uid": "464230f1-3b02-4450-a374-f70d75dcf1a1",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r304-runner-20261201-2-global-ca",
+          "uid": "afa40411-0efb-437f-b189-4745ee331763",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r304-runner-20261201-2-sys-config",
+          "uid": "fb31bd90-3e67-48cb-81ed-662f29358708",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r304-runtime-20261201-1646",
+          "uid": "b03f8a5c-7974-4bb3-bf10-0f3d82eb85f1",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r304-runtime-20261201-1928",
+          "uid": "dc5155ec-4576-4f18-8bf5-913ace06380b",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r305-arm-20261201a",
+          "uid": "c3a28eff-4ecb-45f9-8ba0-2e8165ecac16",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r305-arm-20261202q1",
+          "uid": "6fc83bad-5799-40e0-967f-9033e5bc64ea",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r305-run-20261201a",
+          "uid": "8e94047a-56e1-4d70-be41-a74d5639c308",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r305-run-20261202q1",
+          "uid": "7c829752-3b10-4fde-b47d-a187f4e67d8e",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r305-topology-20261201",
+          "uid": "970ff1c8-5ae5-42dc-890f-1ef8721f8973",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r307-r307-20261203a-inspect-after",
+          "uid": "d514869d-bc25-4074-b927-f2fb1ce47e14",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r307-r307-20261203a-inspect-before",
+          "uid": "202b10fb-c8fb-4854-aa0b-de4b29c7f8ca",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r307-r307-20261203a-recover",
+          "uid": "6555daa7-4993-492b-babc-f38cd03cde52",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r307-r307-20261203a-seed",
+          "uid": "46e5455a-6e02-41c6-871b-03a5f9c402ba",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-smoke-20261123-a",
+          "uid": "bec84bf7-81b2-48b5-8c1a-938aa339505d",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-smoke-20261123-b",
+          "uid": "140ba8ba-1d40-411e-a7a4-f035db6b78aa",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-smoke-20261124-c",
+          "uid": "ed09f25c-ae18-4562-b288-b91434671905",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        }
+      ],
+      "Secret": [
+        {
+          "name": "kaas-continuity-15m-20261125074735-d966",
+          "uid": "e6e68915-6db5-4157-a5d3-e722c59cf316",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-continuity-15m-20261125081237-5917",
+          "uid": "9c60c78a-8e6e-4323-b096-1db7090b6bd9",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-continuity-24h-20261124170112-1a83",
+          "uid": "beafc90f-79d0-45d2-a509-87ad16a0bada",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-continuity-24h-20261125083551-5d08",
+          "uid": "9e9e7279-deab-423a-90f8-b295f79fe1b5",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-continuity-collector-auth",
+          "uid": "3299fa50-ee9f-4fb8-8d9d-ab85dbdffa09",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-continuity-collector-tls",
+          "uid": "7e755458-c199-4900-bd22-dc4ccf503a3b",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r2-evidence-dockercfg-wr9kg",
+          "uid": "f05da8a2-d3df-4edc-92a7-ed0e7a997b5d",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r2-evidence-owner",
+          "uid": "4d7a3c06-db97-46a4-a7cc-d33d420f665c",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r2-evidence-writer",
+          "uid": "9fae3942-00e7-40ae-8082-f9dd677aa936",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r2-harness-dockercfg-prhj2",
+          "uid": "8cd2e8d4-bf8d-4c28-8fb6-552372bd4503",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r2-sink-tls",
+          "uid": "19765673-d00d-41d9-aaa2-a71558435a57",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-admin-v1-r1-dockercfg-f7d5h",
+          "uid": "b81dc8f8-9379-4d09-afa1-db2597de6345",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-auth-96b046d-r1-dockercfg-gv5hb",
+          "uid": "52ed17e1-5d73-4398-802f-6f44a0f68ccd",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-config-observer",
+          "uid": "74c6e4ac-652f-43b2-9927-5c6ad2a09d8a",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-hca-v1-r1-dockercfg-bp48k",
+          "uid": "eaf88320-fc47-469f-889b-2d65555b2f74",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-hhost-v1-r1-dockercfg-7x6s5",
+          "uid": "52b2fff2-a50f-48e0-877d-5cf4188f962d",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-kca-v1-r1-dockercfg-7lrfk",
+          "uid": "cb063006-7a84-4956-a73e-e2c7f5ca6e7d",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-kca-v2-r1-dockercfg-62gk9",
+          "uid": "60e41d29-80d8-4a5d-a443-886a93fb639c",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-khost-v2-r1-dockercfg-hmt7k",
+          "uid": "06ba0321-d570-4987-95b9-86fc600a5f1b",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-meta-v1-r1-dockercfg-prtq6",
+          "uid": "3a35a849-57c0-495b-a98a-1a58debe532b",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-net-h-negative-v1-dockercfg-z46x4",
+          "uid": "7d213d72-4c6a-4957-8e59-5d888ed62018",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-net-h-negative-v2-dockercfg-rr5mp",
+          "uid": "53ad5f48-3bd4-49f5-af61-2a7e6df921e4",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-net-h-positive-after-v1-dockercfg-dlpk7",
+          "uid": "3a73ab2e-c964-4b03-a229-85453e272b88",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-net-h-positive-after-v2-dockercfg-zhcgr",
+          "uid": "7327374a-b36f-4935-b24a-b1c95024f0be",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-net-h-positive-before-v1-dockercfg-m2wvt",
+          "uid": "43a5004e-376b-41ae-894d-7beb86b8875e",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-net-h-positive-before-v2-dockercfg-g7fw8",
+          "uid": "b8499913-417d-4e8c-980b-8096b58fa137",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-net-k-positive-after-v1-dockercfg-9ktpt",
+          "uid": "f3d48c01-250c-4dba-b8d5-7bf630aea85e",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-net-k-positive-before-v1-dockercfg-mfs5g",
+          "uid": "bfaa4ed9-28ef-40d7-aa1e-032db8c11431",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-sbx-a-consumer",
+          "uid": "5b1d95f1-f933-429d-91cc-b9ed0e82bca4",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-sbx-a-producer",
+          "uid": "bb83820a-1ed9-41c7-9cb3-8db3a20f723f",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-sbx-b-consumer",
+          "uid": "ee349874-a90e-4cc2-87e0-5c6ea7165477",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-sbx-b-producer",
+          "uid": "49d6410a-cf6c-4390-842a-1b65825c85fb",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        }
+      ],
+      "ServiceAccount": [
+        {
+          "name": "kaas-r2-evidence",
+          "uid": "ed7a85d1-9c59-49e2-b0a7-7d4ba59c3a99",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r2-harness",
+          "uid": "1b71a9ed-4480-4388-9d11-fc6518a53506",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-admin-v1-r1",
+          "uid": "17178b63-2c43-43e7-8850-77c19bb8ea13",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-auth-96b046d-r1",
+          "uid": "236ed3b3-74a8-4c20-b4c3-d5a6df43003f",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-hca-v1-r1",
+          "uid": "cdc4f278-31a5-4629-b6da-950e1a5cf38f",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-hhost-v1-r1",
+          "uid": "a785d021-9f17-4d22-a842-3818ed7a2233",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-kca-v1-r1",
+          "uid": "b49e438c-eb3f-4b59-8276-810c6f55f09b",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-kca-v2-r1",
+          "uid": "6c0b6998-2a7a-4754-bcb8-24b1681bd4ec",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-khost-v2-r1",
+          "uid": "5e77cad5-b63d-4334-8779-5620df8755c3",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-meta-v1-r1",
+          "uid": "ebf3575d-3119-4884-9195-3c4520051416",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-net-h-negative-v1",
+          "uid": "ba898c3f-31f1-49c0-a719-8f8dfa43ba1a",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-net-h-negative-v2",
+          "uid": "3dd36c7d-2ca3-4d48-83d8-561d5fa5f302",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-net-h-positive-after-v1",
+          "uid": "5b76c03a-28f7-4522-bd20-468f47a731df",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-net-h-positive-after-v2",
+          "uid": "b83a6f1e-74f0-4c28-b988-7599f03d3f3b",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-net-h-positive-before-v1",
+          "uid": "cad69cc7-ed89-435e-aa4a-5b7a4c212127",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-net-h-positive-before-v2",
+          "uid": "9fcb6089-e5e5-4163-9813-d83493d1b7e8",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-net-k-positive-after-v1",
+          "uid": "4e29c9b4-fb3d-4679-b2f7-637121b8549e",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-net-k-positive-before-v1",
+          "uid": "7be77ef4-25e6-4c16-a952-6f678fcfa1c4",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        }
+      ],
+      "Role": [
+        {
+          "name": "kaas-dashboard-recordings-writer",
+          "uid": "d2658ab7-d035-45b9-9e94-022bab45a432",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-negative-peer-image-pull",
+          "uid": "2d7027ba-a1fd-4e78-bdac-82e67855bfd7",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        }
+      ],
+      "RoleBinding": [
+        {
+          "name": "kaas-dashboard-recordings-writer",
+          "uid": "c6f87ecc-db65-4dab-b98a-22d31af497da",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-negative-peer-image-pull",
+          "uid": "632df749-ca7d-4070-ba2c-08e4d3830d22",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        }
+      ],
+      "NetworkPolicy": [
+        {
+          "name": "kaas-continuity-collector-ingress",
+          "uid": "528b9667-7be1-448f-8ff0-b12a141aa2ee",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r2-evidence",
+          "uid": "9e681840-1cca-44ef-9161-debac8b375ec",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r2-native-client",
+          "uid": "c64acb7f-16d7-4381-b41d-2e1f7f7359da",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-admin-v1-r1",
+          "uid": "05ffa2da-f7eb-43a8-b861-e50adab19539",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-auth-96b046d-r1",
+          "uid": "bf08d93c-fa5f-4f40-9290-4e9cf2ef5ded",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-hca-v1-r1",
+          "uid": "a197ae4f-667b-4f44-a9cc-101882a0b7ea",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-hhost-v1-r1",
+          "uid": "73350386-c8c6-49f2-b3da-2c2ee86e2342",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-kca-v1-r1",
+          "uid": "5df4d1e5-5e81-4bde-b3fb-4e4b6f4cf610",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-kca-v2-r1",
+          "uid": "5460cfea-2b10-47f6-b0d6-4d5a020b8d32",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-khost-v2-r1",
+          "uid": "8137080b-d29a-4142-9f26-6a4fb6462604",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-meta-v1-r1",
+          "uid": "87c40b83-528f-4c02-aa0d-986f272b2880",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-net-h-negative-v1",
+          "uid": "0a74e37c-66f9-4210-907b-5e785cf2878f",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-net-h-negative-v2",
+          "uid": "035595fb-ff44-424a-b198-8006f83c0ada",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-net-h-positive-after-v1",
+          "uid": "db1b6712-969e-48b7-a5d9-1945f52db483",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-net-h-positive-after-v2",
+          "uid": "bb36d9b9-9743-4ff4-a0b5-9b3268b906e3",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-net-h-positive-before-v1",
+          "uid": "cafa9bf1-1f73-486f-8ac2-cf393b41cfc2",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-net-h-positive-before-v2",
+          "uid": "58efe4e3-af70-4057-a783-f6d97a71cd4c",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-net-k-positive-after-v1",
+          "uid": "0879fb48-8f7b-4ffe-8009-432948da7928",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        },
+        {
+          "name": "kaas-r3-net-k-positive-before-v1",
+          "uid": "fa545302-440c-40f4-8129-92d4dada22c5",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        }
+      ]
+    },
+    "kaas-r3-negative-peer": {
+      "ConfigMap": [
+        {
+          "name": "kaas-r3-net-k-negative-v1-armed-20261201",
+          "uid": "bc13576c-e470-441f-b9c7-d3ef29c8dc5c",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        }
+      ],
+      "Secret": [
+        {
+          "name": "kaas-r3-net-k-negative-v1-dockercfg-8sq7s",
+          "uid": "e2d94a73-56a7-4d9f-99f4-708833e25b51",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        }
+      ],
+      "ServiceAccount": [
+        {
+          "name": "kaas-r3-net-k-negative-v1",
+          "uid": "152a517f-5c91-4e7a-b545-a63922318215",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        }
+      ],
+      "Role": [],
+      "RoleBinding": [],
+      "NetworkPolicy": [
+        {
+          "name": "kaas-r3-net-k-negative-v1",
+          "uid": "9bde344d-d949-412c-9726-3afc6626dee7",
+          "disposition": "DEPENDENCY_REVIEW_ONLY_NOT_AN_APPROVED_DELETE_LIST"
+        }
+      ]
+    }
+  },
+  "legacy_topics_and_accounts": "Four smoke topics, smoke client, config-observer KafkaUser and delivered credentials remain deferred data/access decisions; do not delete as part of Job cleanup. Current A/Btenantobjects alwaysprotected.",
+  "build_artifacts_review_only": {
+    "Build": [
+      {
+        "name": "kaas-r2-runner-02e2e2f-1",
+        "uid": "f9fbaf51-28b5-4eb2-96ce-128f201dc754",
+        "phase": "Complete"
+      },
+      {
+        "name": "kaas-r2-runner-05a3f2d-1",
+        "uid": "d3c29012-4687-4276-bfc6-6416ee5caa7f",
+        "phase": "Complete"
+      },
+      {
+        "name": "kaas-r2-runner-1",
+        "uid": "c3eddab4-1695-420e-958f-4b4f2f46a64c",
+        "phase": "Complete"
+      },
+      {
+        "name": "kaas-r2-runner-351528d-1",
+        "uid": "b2222b31-5d9d-4b22-b615-597d4a41055d",
+        "phase": "Complete"
+      },
+      {
+        "name": "kaas-r2-sink-1",
+        "uid": "ce232eb6-0034-4603-bf0b-18ce3467892a",
+        "phase": "Complete"
+      },
+      {
+        "name": "kaas-r304-runner-20261201-1",
+        "uid": "f5b30919-3bd6-4c9f-84d2-100d137bec37",
+        "phase": "Failed"
+      },
+      {
+        "name": "kaas-r304-runner-20261201-2",
+        "uid": "9767166d-cd75-4764-b077-89fb8978db50",
+        "phase": "Complete"
+      },
+      {
+        "name": "kaas-xk6-verified-20261124-1",
+        "uid": "f5f74e37-9497-43f7-9f26-13a1d1187e05",
+        "phase": "Complete"
+      }
+    ],
+    "BuildConfig": [
+      {
+        "name": "kaas-r2-runner",
+        "uid": "bcdd7454-8a03-4e0c-b67f-7237f9ccac21",
+        "phase": null
+      },
+      {
+        "name": "kaas-r2-runner-02e2e2f",
+        "uid": "1ba80dee-96ad-467a-9545-3667c41c427f",
+        "phase": null
+      },
+      {
+        "name": "kaas-r2-runner-05a3f2d",
+        "uid": "1e1558d0-21d5-4b47-94ee-33554300430a",
+        "phase": null
+      },
+      {
+        "name": "kaas-r2-runner-351528d",
+        "uid": "448e8164-fd26-4885-82ff-eb9c91f391dc",
+        "phase": null
+      },
+      {
+        "name": "kaas-r2-sink",
+        "uid": "90de2a02-1388-4bc0-8afa-6ce8fde941d1",
+        "phase": null
+      },
+      {
+        "name": "kaas-r304-runner-20261201",
+        "uid": "93698a02-ae96-4274-80a3-82e8fa532f24",
+        "phase": null
+      },
+      {
+        "name": "kaas-xk6-verified-20261124",
+        "uid": "1ad5a431-d546-46b1-8238-e4283def0102",
+        "phase": null
+      }
+    ],
+    "ImageStream": [
+      {
+        "name": "kaas-r2-runner",
+        "uid": "34da0244-fafd-4f98-aba3-4c23901c475e",
+        "phase": null
+      },
+      {
+        "name": "kaas-r2-runner-02e2e2f",
+        "uid": "36a2ec01-79a9-4c85-91ed-5f319ed65d44",
+        "phase": null
+      },
+      {
+        "name": "kaas-r2-runner-05a3f2d",
+        "uid": "ee03e270-920c-4937-a84d-21b2313de978",
+        "phase": null
+      },
+      {
+        "name": "kaas-r2-runner-351528d",
+        "uid": "cfd3aedd-a4f8-484b-bfa8-eab28e569d18",
+        "phase": null
+      },
+      {
+        "name": "kaas-r2-sink",
+        "uid": "18343abd-c166-43fe-96a4-e54e0d5fe652",
+        "phase": null
+      },
+      {
+        "name": "kaas-r304-runner",
+        "uid": "5427ef91-08f0-4f89-861f-e92b33b0fcf6",
+        "phase": null
+      },
+      {
+        "name": "kaas-xk6-verified-20261124",
+        "uid": "93516753-8540-4f4a-9b54-d4105baa2071",
+        "phase": null
+      }
+    ]
+  },
+  "evidence_checks": [
+    {
+      "area": "R2 successful bounded run",
+      "status": "LOCAL_EXPORT_HASH_MATCH",
+      "path": "docs/testing/runs/r2-native-05a3f2d-retest-20261126",
+      "event_export_sha256": "18ba064608624da60e80101aaea81af9f0e8bfe9f4edbed126cc5903dd66c96e",
+      "source_reference": "kaas-demo/docs/r2-05a3f2d-retest-2026-11-26/custody.json",
+      "coverage_limit": "Other attempts/log-only artifacts remain part of per-run archive inventory before removal."
+    },
+    {
+      "area": "R3-04 payload retest",
+      "status": "LOCAL_SEALED_FILES_HASH_MATCH",
+      "source": "kaas-demo/qualification/r3/r3-04/retest-2026-12-01",
+      "second_copy": "docs/reviews/r3-04-2026-12-01/retest-2026-12-01",
+      "source_files_verified": 33,
+      "second_copy_missing_files": [],
+      "live_PVC_content_completeness_verified": false
+    },
+    {
+      "area": "R3-05 quota follow-up",
+      "status": "LOCAL_SEALED_FILES_HASH_MATCH",
+      "source": "kaas-demo/qualification/r3/r3-05/followup-2026-12-02",
+      "second_copy": "docs/reviews/r3-05-quota-followup-2026-12-02/sanitized-evidence",
+      "source_files_verified": 74,
+      "second_copy_missing_files": [],
+      "live_PVC_content_completeness_verified": false
+    },
+    {
+      "area": "R3-07 recovery",
+      "status": "LOCAL_SEALED_FILES_HASH_MATCH",
+      "source": "kaas-demo/qualification/r3/r3-07/run-r307-20261203a",
+      "second_copy": "docs/reviews/r3-07-controlled-recovery-2026-12-03/run-r307-20261203a",
+      "source_files_verified": 28,
+      "second_copy_missing_files": [],
+      "live_PVC_content_completeness_verified": false
+    }
+  ],
+  "known_limitations": [
+    "No pod logs, exec, Kafka consumer/group probes or runtime tests were run",
+    "Secret/ConfigMap metadata only; no secret values or ConfigMap payloads requested",
+    "No complete live evidence-PVC file index or per-Job archive ledger yet; hold affected items until accounted for",
+    "No whole namespace or registry/image pruning is proposed; no removal based only on name or age",
+    "Shared workspace copy is not a separate failure-domain backup; existing accepted sandbox limitation retained"
+  ]
+}
