@@ -1,7 +1,9 @@
-# Manual GitOps registration templates
+# Existing-Application source adoption
 
-Two AppProjects: platform services and tenant definitions. Four separate Applications: monitoring, Kafka, Registry and the opt-in tenant catalog. Templates deliberately contain unresolved environment/namespace/controller-source inputs and `REQUIRED_REVIEWED_FULL_COMMIT_SHA`. They are outside active resource roots.
+The `*.source-patch.json.template` files are future merge-patch inputs for the existing named Applications in `openshift-gitops`. They are not Application registrations and are outside every Kustomization. They have no usable published commit pin.
 
-There is no app-of-apps, automatic sync, automatic prune, cleanup finalizer or automatic retry policy. Human authority and no-prune/no-force/no-replace operation controls must be reviewed on the existing Argo instance; omission of automated sync does not revoke administrator privileges.
+After publication, replace `REQUIRED_PUBLISHED_FULL_COMMIT_SHA` with the reviewed full commit. Preserve Application identity, project, destination, human/controller authority and manual-sync policy. `kustomize:null` removes old inline source transformations only because their resulting service values are already in the copied files; review the actual rendered diff before any later sync. Allowlist the new repository in the existing AppProject first.
 
-Select the permitted Git URL (internal mirror when disconnected), full reviewed immutable revision and correct environment path. Prepare copies of templates, review AppProject destinations/kinds and controller grants, and register only after explicit authorization. Then follow the dependency sequence in [installation](../../docs/installation.md). Separate Application registration does not create cross-Application ordering.
+No second Application should manage these objects. No auto-sync, pruning, force/replace, new operator/IdP or workload is introduced. Old smoke/test objects omitted from the distilled service are retained without prune; cleanup is a separate data/ownership decision. Existing operator/platform-monitoring Applications may continue pointing at the old repository until separately moved; they are prerequisites, not a reason to reinstall.
+
+The aggregate sandbox directory is an inventory, not a replacement single Application. Follow the component paths in [installation](../../docs/installation.md).

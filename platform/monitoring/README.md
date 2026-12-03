@@ -1,5 +1,5 @@
-# Broker monitoring base
+# Monitoring service component
 
-Exporter ConfigMap, PodMonitor and recording-only PrometheusRule. No test collector/evidence sink, alert receiver, email configuration or external notifications. Existing OpenShift user-workload monitoring/discovery and effective permissions are prerequisites.
+Existing exporter ConfigMap, PodMonitor and broker recording rules; no external alert routing.
 
-Environment patches supply namespace/expected broker count for expressions. Exporter quota matching was generalized from source sandbox principals to user-only principals, with anchored attribute forms and no client-ID entity. This is a source adaptation, not a tested new exporter configuration. Review cardinality, installed exporter mappings and reload/rollout impact before activation. Sync configuration before Kafka; do not trigger a live broker rollout during preparation.
+The actual existing profile is in [environments/sandbox/monitoring/](../../environments/sandbox/monitoring/). Names/specifications are preserved; there is no separate newly transformed base. Reuse the current operators and prerequisite infrastructure. Sandbox-specific settings stay in that environment. Future environment changes should be targeted and explicit, not a reconstruction of the whole service.

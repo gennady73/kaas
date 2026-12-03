@@ -1,5 +1,5 @@
-# Registry service base
+# Registry service component
 
-Apicurio Registry/API/UI, PostgreSQL persistence, Service serving-cert/JDBC CA references, Route TLS and namespace network policies. OIDC targets an existing approved IdP. No Keycloak operator/realm import, test users, raw Secrets, test-client network exception or Registry fixture is installed.
+Apicurio/API/UI, PostgreSQL, TLS/CA references, OIDC and service network policies.
 
-Environment settings supply namespace, image/resource/storage values, FQDNs and OIDC endpoints/client IDs. Preserve the source UI writable-assets init-container workaround and JDBC/IdP verification when adapting. Single-instance database, edge Route TLS and restore/HA limits are explicit in the installation/operations guides. Confirm deletion feature flags remain disabled before any later qualification.
+The actual existing profile is in [environments/sandbox/registry/](../../environments/sandbox/registry/). Names/specifications are preserved; there is no separate newly transformed base. Reuse the current operators and prerequisite infrastructure. Sandbox-specific settings stay in that environment. Future environment changes should be targeted and explicit, not a reconstruction of the whole service.

@@ -25,10 +25,10 @@ Keycloak supplies Registry identities and roles (`sr-admin`, `sr-developer`, `sr
 
 ## Service boundaries
 
-The reusable bases use stable names (`streaming`, `registry`) and omit deployment namespaces. Required image/version/storage/URL values are supplied by reviewed environment patches. Namespace labels admit Kafka clients: only trusted owners may label eligible namespaces or create workloads/Secret mounts. NetworkPolicy plus Kafka ACLs is not full hostile Kubernetes tenant isolation.
+The actual existing service objects retain their names/namespaces/images/URLs in `environments/sandbox/`. No generic renaming or speculative base transformations are required to reuse them. The existing listener admits the named Kafka and application namespaces through namespace selectors; trusted owners control application workloads and credential delivery. NetworkPolicy plus Kafka ACLs is not full hostile Kubernetes tenant isolation.
 
 Registry uses PostgreSQL with serving-certificate TLS and JDBC hostname/CA verification. Its public API/UI Routes use edge TLS in this source profile. Route-to-service traffic remains inside the cluster in plaintext; a policy requiring end-to-end HTTPS needs a reviewed reencrypt/backend-TLS adaptation. OIDC verification remains required. No realm recreation/import, default users or credential values are included.
 
 The bundled database is a single-instance starting profile. Storage protection, database backup/restore, supported HA and broader recovery need an environment operating plan. Three dual-role Kafka pods and RF2 are a sandbox starting topology, not production sizing or a blanket no-loss guarantee.
 
-See [installation](installation.md), [operating contract](operating-contract.md) and [developer guide](tenant-onboarding.md). All new adaptations remain untested.
+See [installation](installation.md), [operating contract](operating-contract.md) and [developer guide](tenant-onboarding.md). Unchanged service behavior reuses its scoped recorded evidence; this copy adds no new qualification claim.

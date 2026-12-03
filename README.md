@@ -1,30 +1,24 @@
 # Kafka as a Service on OpenShift
 
-An application team requests an approved stream and receives a supported way to publish and consume events. The platform owns Kafka operations, access and limits; application teams own event meaning and reliable business processing.
+The existing shared sandbox service, distilled into a service-only repository. **Reuse the working service; do not reinstall it or restart its qualification from zero.**
 
-**Source candidate only. Nothing in this repository has been deployed or tested as a new installation. Publishing these files does not activate GitOps or authorize deployment.** Adapted manifests do not inherit qualification from the source sandbox.
-
-## Start with your role
-
-| Reader | Guide |
+| Reader | Start here |
 |---|---|
-| Developer / tenant | **[User guide: tenant onboarding](docs/tenant-onboarding.md)** — request, schema agreement, connection handoff and use |
-| Platform installer | [Installation](docs/installation.md) — prerequisites and controlled sequence |
-| Service owner / architect | [Architecture](docs/architecture.md) and [operating contract](docs/operating-contract.md) |
-| Operator / responder | [Operations](docs/operations.md) |
+| Application developer / tenant | **[User guide](docs/tenant-onboarding.md)** |
+| Platform owner | [Existing-sandbox adoption](docs/installation.md) |
+| Architect / service owner | [Whole-system view](docs/architecture.md) and [operating contract](docs/operating-contract.md) |
+| Operations | [Operations guide](docs/operations.md) |
 
-## What this repository contains
+## Actual implementation
 
-- `platform/kafka/`: shared Kafka/KRaft, TLS/SCRAM and Cruise Control configuration.
-- `platform/registry/`: Apicurio Registry, PostgreSQL persistence/TLS and OIDC integration with an existing identity provider.
-- `platform/monitoring/`: broker metrics collection and dashboard recording rules; no external notification configuration.
-- `tenants/`: request/CR templates and one opt-in example stream with producer/consumer identities.
-- `gitops/`: namespace-scoped permission and manual Application registration templates.
-- `environments/`: incomplete new-environment template and isolated sandbox settings; each service has its own overlay.
-- `examples/orders-warehouse/`: illustrative schema and application integration design, not runnable client workloads.
+`environments/sandbox/` contains the existing 26 service objects, grouped into Kafka, Registry/PostgreSQL, broker monitoring and the two tenant examples. Original names, namespaces, endpoints, image pins and specifications are preserved. Its small Kustomizations only group those objects; there are no new transformation patches or renamed resources.
 
-There is deliberately no root Kustomization or automatic installation command. Operators, IdP, trust/Secret delivery and monitoring infrastructure are prerequisites. Read the installation sequence before registering individual Applications. Template registration files contain no usable commit pin and are outside every resource root.
+`platform/` describes the service components; the implemented profile is the existing sandbox. `environments/template/` records future environment adaptation inputs. Sandbox-specific configuration stays in the sandbox directory. `tenants/template/` reuses existing request/CR patterns. The Orders/Warehouse material remains illustrative application guidance, not a running application.
 
-The first implementation scope is a shared cluster. Dedicated-per-tenant mode, outside-cluster Kafka access, target-scale sizing/capacity, VSAN/ODF adaptation and disconnected qualification remain target work. Six-hour retention and RF2 are retained; no claim-check/offloading service is selected. Gravitino is cancelled; Helm is deferred.
+`gitops/` prepares source-only adoption by the **existing** Applications after publication/review. It registers no new owner and enables no automated sync/pruning. Current operators, IdP, namespaces, Secret/CA delivery and monitoring infrastructure are reused. No new namespaces or parallel deployment are proposed for this sandbox.
 
-Historical qualification, test Jobs, collectors, builds and evidence remain in [kaas-demo](https://github.com/gennady73/kaas-demo). They are not installation dependencies. See [source provenance and adaptation limits](docs/source-provenance.json).
+## Qualification and current state
+
+The source sandbox handover was accepted with A1–A7. Its scoped client/security/schema/payload/quota/recovery results are reused with their original limits; no claim is upgraded by this copy. R3-08 remains suspended for the real environment; production acceptance remains open. See [source equivalence and provenance](docs/source-provenance.json).
+
+The service definitions are copied without changing their specifications. Publishing them does not by itself change the running sandbox; adopting their source is a separately recorded operation. No workload test or cleanup is part of this source move. Historical tests, probes, collectors and evidence remain in [kaas-demo](https://github.com/gennady73/kaas-demo). That repository and the running service were left unchanged.

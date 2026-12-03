@@ -1,17 +1,240 @@
 {
+  "mode": "REUSE_EXISTING_SERVICE_CONFIGURATION",
   "source_repository": "https://github.com/gennady73/kaas-demo",
-  "source_checkout_commit": "a13f240bb9bc04b0b4ba18b460350082dec5a140",
+  "source_commit": "a13f240bb9bc04b0b4ba18b460350082dec5a140",
   "source_asset": "blueprint/sandbox-service/resources.yaml",
   "source_sha256": "3e8719fe2b51aac6bf06b5531af9354f982e6f22b2f8eeecfd4027fd696cf82e",
-  "historical_qualification": "Scoped sandbox handover accepted with A1\u2013A7 at a13f240; no qualification transfer to these adapted assets",
-  "adaptations": [
-    "Stable generic names; no sandbox identifiers in reusable bases",
-    "Namespace/storage/sizing/image/endpoint patches separated into environment overlays",
-    "Quota-exporter regex generalized from four sandbox principals to user-only principal entities; untested adaptation",
-    "Removed test namespace peers and Registry test-client network exception",
-    "Only one opt-in example stream and two identities",
-    "Existing Keycloak is a prerequisite; no realm import or identity replacement",
-    "Recording rules only; no alert routing, Job, collector, evidence sink or build"
-  ],
-  "current_state": "Source candidate; not rendered, schema-validated, deployed or tested. Source publication is recorded by Git history and does not activate any resources."
+  "resources_semantically_identical": 26,
+  "kafka_pool_topic_user_specs_match_last_saved_runtime": true,
+  "qualification_reference": "https://github.com/gennady73/kaas-demo/blob/a13f240bb9bc04b0b4ba18b460350082dec5a140/docs/r3-09-sandbox-handover-2026-12-03.md",
+  "qualification_scope": "Reuse historical selected results and owner-accepted A1\u2013A7; R3-05 combined review differs from raw audit; R3-07 follower case only; broader/production claims remain open",
+  "changed_service_specifications": 0,
+  "changes": "File grouping and Kustomization paths only; original namespaces/names/labels/images/URLs/rates/ACLs/metrics preserved",
+  "excluded": "Test workloads, evidence services, builds, probes, realm import, credential values and archived experiment packages",
+  "assets": [
+    {
+      "path": "environments/sandbox/kafka/resources.yaml",
+      "sha256": "eace651ae3f88b39359d4df68bf8c3db369ce89b2fffb6778026bc9c5cd7e99d",
+      "resources": [
+        {
+          "apiVersion": "kafka.strimzi.io/v1",
+          "kind": "KafkaNodePool",
+          "namespace": "kaas-kafka",
+          "name": "dual-role",
+          "semantic_sha256": "fd3e3580e227689ce406d70fd71f91044d51d2370f1b3b6ac57786b941c75cd9"
+        },
+        {
+          "apiVersion": "kafka.strimzi.io/v1",
+          "kind": "Kafka",
+          "namespace": "kaas-kafka",
+          "name": "kaas-dev",
+          "semantic_sha256": "911885dd4962d7d77e0161c7d69b1cee40f9ef73b0ba01cc87d8dfc90a85e7b2"
+        }
+      ]
+    },
+    {
+      "path": "environments/sandbox/tenants/a/resources.yaml",
+      "sha256": "3c56f873f35a52836aca839130950187be5fd45984a694c09543288491abd48f",
+      "resources": [
+        {
+          "apiVersion": "kafka.strimzi.io/v1",
+          "kind": "KafkaTopic",
+          "namespace": "kaas-kafka",
+          "name": "kaas-sbx-a-events",
+          "semantic_sha256": "fc5a184e304c3680e02435c8b64bff1c0cf2a7f10c0a8c2d95eda32abda1e072"
+        },
+        {
+          "apiVersion": "kafka.strimzi.io/v1",
+          "kind": "KafkaTopic",
+          "namespace": "kaas-kafka",
+          "name": "kaas-sbx-a-audit",
+          "semantic_sha256": "ac3664b050ea496b7b0157afbd8b223c46fec398c4d5698e88eaa69cfaefee9a"
+        },
+        {
+          "apiVersion": "kafka.strimzi.io/v1",
+          "kind": "KafkaUser",
+          "namespace": "kaas-kafka",
+          "name": "kaas-sbx-a-producer",
+          "semantic_sha256": "0afe20b6bc28f33713e7fcc71f1755414046504c70ac9d90345fbf3a65c1207c"
+        },
+        {
+          "apiVersion": "kafka.strimzi.io/v1",
+          "kind": "KafkaUser",
+          "namespace": "kaas-kafka",
+          "name": "kaas-sbx-a-consumer",
+          "semantic_sha256": "a7133bdaab1feff5c156acc465d5a4a3d053da60deb1b1a864d0b8fd5b117445"
+        }
+      ]
+    },
+    {
+      "path": "environments/sandbox/tenants/b/resources.yaml",
+      "sha256": "10a52542282ba94e88a6abef7de76ffe0865a7abe61d1296b7cbe8591f7c3cc1",
+      "resources": [
+        {
+          "apiVersion": "kafka.strimzi.io/v1",
+          "kind": "KafkaTopic",
+          "namespace": "kaas-kafka",
+          "name": "kaas-sbx-b-events",
+          "semantic_sha256": "319a7bb065ceb542594bb44f75ee2443f6d30ddd55fa04fa17c5aac92955b76d"
+        },
+        {
+          "apiVersion": "kafka.strimzi.io/v1",
+          "kind": "KafkaTopic",
+          "namespace": "kaas-kafka",
+          "name": "kaas-sbx-b-audit",
+          "semantic_sha256": "c4941eff83b3b62a9df04d6844a843ee8f7a3a5064874ea334b7b47128675207"
+        },
+        {
+          "apiVersion": "kafka.strimzi.io/v1",
+          "kind": "KafkaUser",
+          "namespace": "kaas-kafka",
+          "name": "kaas-sbx-b-producer",
+          "semantic_sha256": "23dd148050918de5677d06df9f4f8fa4e8210bce06a087b1b8acb47be0bfb478"
+        },
+        {
+          "apiVersion": "kafka.strimzi.io/v1",
+          "kind": "KafkaUser",
+          "namespace": "kaas-kafka",
+          "name": "kaas-sbx-b-consumer",
+          "semantic_sha256": "fa908dd1f82da1b732aa718866c291b90a4318887ff78ea70b9b58a353bff289"
+        }
+      ]
+    },
+    {
+      "path": "environments/sandbox/monitoring/collection/resources.yaml",
+      "sha256": "bfd1bfeca11d1585164130f136994476b9101660e27710e9258f45136d0e014e",
+      "resources": [
+        {
+          "apiVersion": "v1",
+          "kind": "ConfigMap",
+          "namespace": "kaas-kafka",
+          "name": "kaas-dev-r3-jmx-metrics",
+          "semantic_sha256": "03e14d838c7231e729c000c4639226cefcaf8da21677d686abd21e496f676d4d"
+        },
+        {
+          "apiVersion": "monitoring.coreos.com/v1",
+          "kind": "PodMonitor",
+          "namespace": "kaas-kafka",
+          "name": "kaas-dev-broker-metrics",
+          "semantic_sha256": "4d56f191a9f400ba03af90a75778be90cbbd453dfa7c8cc94cc89b882e344d4e"
+        }
+      ]
+    },
+    {
+      "path": "environments/sandbox/registry/postgres/resources.yaml",
+      "sha256": "b2ebd10b216c90aa37554fd885f5125eae3c65abcc0b00685de1cb47a9040403",
+      "resources": [
+        {
+          "apiVersion": "v1",
+          "kind": "ServiceAccount",
+          "namespace": "kaas-c5-registry",
+          "name": "registry-postgres",
+          "semantic_sha256": "2893a60bf2ae3b8a59f42ea073fd71512b638e77219c7d16eaa77a2b1441f385"
+        },
+        {
+          "apiVersion": "v1",
+          "kind": "PersistentVolumeClaim",
+          "namespace": "kaas-c5-registry",
+          "name": "registry-postgres-data",
+          "semantic_sha256": "19fc266304716a06f1f1aca005e51e5da6498713ece5f5778d2f77a47d5572d6"
+        },
+        {
+          "apiVersion": "v1",
+          "kind": "Service",
+          "namespace": "kaas-c5-registry",
+          "name": "registry-postgres",
+          "semantic_sha256": "f0ed78ffaf64c13013689bbedbacfc79c3a9b44743d9728d0f8e38817fbdebd6"
+        },
+        {
+          "apiVersion": "v1",
+          "kind": "ConfigMap",
+          "namespace": "kaas-c5-registry",
+          "name": "registry-postgres-config",
+          "semantic_sha256": "f41d098111f9a7a9d863ce9618bc0c2a17748559b27b17acd478e36d47d68291"
+        },
+        {
+          "apiVersion": "v1",
+          "kind": "ConfigMap",
+          "namespace": "kaas-c5-registry",
+          "name": "registry-db-ca",
+          "semantic_sha256": "e3d3cc45bb5fdecbeb4acb943d419491789b6187b93529cbc4cbc694f20161d9"
+        },
+        {
+          "apiVersion": "apps/v1",
+          "kind": "Deployment",
+          "namespace": "kaas-c5-registry",
+          "name": "registry-postgres",
+          "semantic_sha256": "4245cbf81cf618b24c8031535809cf42bbe1c9be93623e3512f1be1cfd906aa0"
+        },
+        {
+          "apiVersion": "networking.k8s.io/v1",
+          "kind": "NetworkPolicy",
+          "namespace": "kaas-c5-registry",
+          "name": "c5-default-deny-ingress",
+          "semantic_sha256": "eed24655093fc44e95e5c9cf617bab954972f60b30b1627342c6a989abd7fbda"
+        },
+        {
+          "apiVersion": "networking.k8s.io/v1",
+          "kind": "NetworkPolicy",
+          "namespace": "kaas-c5-registry",
+          "name": "registry-postgres-from-api",
+          "semantic_sha256": "d1096cb0fa517e7b79e529a7c883cea7cb23da4f5dd67644dedd16e417118682"
+        }
+      ]
+    },
+    {
+      "path": "environments/sandbox/registry/application/resources.yaml",
+      "sha256": "2224be66d4d91d84bd611cdfc99e86c382fd1e64648949a3a214c9577dc3ca1a",
+      "resources": [
+        {
+          "apiVersion": "registry.apicur.io/v1",
+          "kind": "ApicurioRegistry3",
+          "namespace": "kaas-c5-registry",
+          "name": "kaas-c5-registry",
+          "semantic_sha256": "9533d8d6bb5be3d260546d49c6b4ee4d3e8712046267c41ae5340d6f4b9d3d88"
+        },
+        {
+          "apiVersion": "route.openshift.io/v1",
+          "kind": "Route",
+          "namespace": "kaas-c5-registry",
+          "name": "kaas-c5-registry-app",
+          "semantic_sha256": "c2f47d67178a4dd16391363a6da5551393d740b8b67a36c8c9479a1be390c13e"
+        },
+        {
+          "apiVersion": "route.openshift.io/v1",
+          "kind": "Route",
+          "namespace": "kaas-c5-registry",
+          "name": "kaas-c5-registry-ui",
+          "semantic_sha256": "92a4ab11dc5285222cb2a0a0724e423a0d16dd70bafdeb6e208bb9537aa8c10f"
+        },
+        {
+          "apiVersion": "networking.k8s.io/v1",
+          "kind": "NetworkPolicy",
+          "namespace": "kaas-c5-registry",
+          "name": "registry-app-ingress",
+          "semantic_sha256": "9e8f336d23ad27094baaaa925ba4468f09820bc8d221c6be4c01bb44748931fb"
+        },
+        {
+          "apiVersion": "networking.k8s.io/v1",
+          "kind": "NetworkPolicy",
+          "namespace": "kaas-c5-registry",
+          "name": "registry-ui-ingress",
+          "semantic_sha256": "4d54af0ec24001b8b2560a26fb05bbaee65a7a6974346e33877675dacf295b40"
+        }
+      ]
+    },
+    {
+      "path": "environments/sandbox/monitoring/recording-rules/resources.yaml",
+      "sha256": "22d9e812d83d02f587208b5042cead58b0d749402c75ad92f97eebc3437abab4",
+      "resources": [
+        {
+          "apiVersion": "monitoring.coreos.com/v1",
+          "kind": "PrometheusRule",
+          "namespace": "kaas-kafka",
+          "name": "kaas-dashboard-broker",
+          "semantic_sha256": "faae61350d76e15e59995200302af373ca6a3c00b79eb7b7779d9067fd7e130a"
+        }
+      ]
+    }
+  ]
 }

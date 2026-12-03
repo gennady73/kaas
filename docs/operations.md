@@ -6,7 +6,7 @@ This guide is a concise runbook for the intended service. No command here has be
 
 A named platform owner operates Kafka/KRaft, Registry/PostgreSQL, trust, GitOps changes and monitoring. Application owners operate clients and business processing. Keep contact/escalation/backup and evidence-retention choices in the environment record, not embedded in reusable manifests. The sandbox reference has no external alert routing; dashboard recording rules do not deliver notifications.
 
-Observe broker/KRaft availability, ISR/offline partitions, storage use/latency, CPU/memory, Registry/database availability, certificate expiry and client lag/errors. The exporter retains user-only Produce/Fetch/Request quota sensor forms, adapted to generic principal names; this changed match scope is untested and needs later verification/cardinality review. Client-ID entities remain excluded by anchored matching. Broker gauges are not proof of all-message delivery.
+Observe broker/KRaft availability, ISR/offline partitions, storage use/latency, CPU/memory, Registry/database availability, certificate expiry and client lag/errors. The copied exporter retains the existing explicit sandbox-principal Produce/Fetch/Request mappings and prior scoped observations; no generic principal-matching change is introduced. Client-ID entities remain excluded by anchored matching. Broker gauges are not proof of all-message delivery.
 
 ## Change and upgrade
 

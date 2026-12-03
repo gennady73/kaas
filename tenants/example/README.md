@@ -1,5 +1,5 @@
-# Opt-in Orders tenant example
+# Existing tenant example
 
-One topic (`orders-created`), producer (`orders-producer`) and consumer (`warehouse-consumer`, group `warehouse-orders`). Six-hour retention, RF2/minISR2, one partition,3MiB protocol ceiling; example producer64KiB/s and consumer256KiB/s settings. These are sandbox-derived explanatory values, not a production throughput recommendation.
+Use the unchanged tenant [A](../../environments/sandbox/tenants/a/) and [B](../../environments/sandbox/tenants/b/) definitions. Each has events/audit topics and separate producer/consumer identities with the existing ACLs/quotas. They are already part of the shared sandbox service.
 
-Resources are namespace-free. The explicit environment tenant overlay supplies the Kafka namespace. This catalog is not included in platform roots and creates no client Job, schema or account in Keycloak. Follow the [user guide](../../docs/tenant-onboarding.md). The Orders/Warehouse application is not implemented by these manifests.
+No additional example tenant or workload is installed. The Orders/Warehouse story in the [user guide](../../docs/tenant-onboarding.md) explains how an application would use the service; it is not a claimed running application.

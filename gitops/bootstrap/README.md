@@ -1,7 +1,5 @@
-# Bootstrap permission templates
+# Reuse existing GitOps authority
 
-Templates only; not registered, applied or included in any Kustomization. Select environment namespaces and the actual installed Argo controller ServiceAccount, review required non-delete namespaced verbs, then prepare the explicit bootstrap change. Namespaces, operators/CRDs, IdP, Secrets/CA and human Argo group-to-role mappings are separately owned prerequisites.
+The current sandbox already has the required Argo instance/controller, namespaces, operators, role mappings and reconciliation permissions. No new bootstrap, Role/RoleBinding or AppProject is installed by the copy.
 
-No wildcard/Secret/delete/cluster-admin grant is included. Existing broad permissions are additive and are not restricted by these Roles; review effective rights before activation. The registry Role must use the installed `ApicurioRegistry3` CRD plural/schema; check this during installed-build readiness.
-
-Only trusted platform owners may manage tenant ACL/user definitions. This package does not grant self-service arbitrary KafkaUser ACL creation to tenants. Do not apply these templates with `REQUIRED_*` identifiers or bypass existing GitOps ownership.
+For later source adoption, review the existing AppProjects' source repository allowlist and add the approved new repository without removing required old entries. Existing Application identity/destination/project/manual-sync/no-prune controls stay unchanged. Effective RBAC is additive; do not broaden it for this move. A genuinely new environment needs its own reviewed prerequisite plan.

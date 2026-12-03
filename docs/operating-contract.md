@@ -1,6 +1,6 @@
 # Operating contract
 
-This is the starting service contract to complete for each environment and tenant. It does not grant a production SLA or transfer the source sandbox's qualification to a new installation.
+This is the starting service contract to complete for each environment and tenant. It preserves the source sandbox's accepted scope and limitations; it does not grant a production SLA or qualify another environment.
 
 | Subject | Platform owner | Application / tenant owner |
 |---|---|---|
@@ -20,4 +20,4 @@ Per-user quotas operate at the broker/principal scope; the example producer64KiB
 
 For a new environment, record the service owner/approver, application contacts, support hours/escalation/backup, evidence retention/backup location, metrics retention, storage/resource budget and supported recovery categories. Do not silently inherit sandbox contacts or evidence-retention settings.
 
-The historical source sandbox was accepted only with A1–A7 limitations. Its controlled follower restart passed, while broader restart/storage evidence, 24-hour continuity and production capacity remain unqualified. This adapted repository has not been deployed or tested. Gravitino is cancelled; Registry deletion and external notifications remain outside the prepared activation scope. No test or recurring automation is installed by this contract.
+The historical source sandbox was accepted only with A1–A7 limitations. Its controlled follower restart passed, while broader restart/storage evidence, 24-hour continuity and production capacity remain unqualified. The copied service definitions are unchanged; their existing scoped evidence is reused. No new deployment or test was run for this copy. Gravitino is cancelled; Registry deletion and external notifications remain outside the prepared activation scope. No test or recurring automation is installed by this contract.

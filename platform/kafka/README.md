@@ -1,5 +1,5 @@
-# Shared Kafka service base
+# Kafka service component
 
-Kafka/KafkaNodePool only: KRaft dual-role layout, TLS/SCRAM internal listener, ACL authorization, RF2/minISR2,6hretention, no auto topic creation,3MiB protocol ceiling and Cruise Control configuration. Monitoring's `broker-metrics` ConfigMap must exist before broker activation.
+Kafka/KRaft, persistent storage, TLS/SCRAM, ACL authorization and Cruise Control.
 
-Deployable version/image/storage/resource budgets and namespace are environment inputs. Required placeholders prevent treating this base as a ready installation. The three-replica structure is a starting shared profile, not production sizing. Client namespace labels require trusted ownership; no arbitrary test namespace is allowed. Dedicated-per-tenant mode and outside-cluster listener configuration remain separate work.
+The actual existing profile is in [environments/sandbox/kafka/](../../environments/sandbox/kafka/). Names/specifications are preserved; there is no separate newly transformed base. Reuse the current operators and prerequisite infrastructure. Sandbox-specific settings stay in that environment. Future environment changes should be targeted and explicit, not a reconstruction of the whole service.

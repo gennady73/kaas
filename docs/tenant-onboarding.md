@@ -6,9 +6,9 @@
 
 Orders wants to publish `OrderCreated` events. Warehouse wants to process them independently. Submit a pull request using `tenants/template/request.yaml.template`. It records topic, ownership/contact, retention, maximum value size, expected volume/activity and schema reference. Unknown timing can remain explicitly unknown during exploratory planning; daily volume is not a peak-rate estimate.
 
-The request is reviewed by the platform owner for operational fit. It is not a Kubernetes CRD or an automatically processed portal request. The reviewed implementation uses `KafkaTopic`/`KafkaUser` YAML from the neighboring templates, placed in your environment's tenant catalog. Only authorized personnel approve and sync Kafka configuration through Argo.
+The request is reviewed by the platform owner for operational fit. It is not a Kubernetes CRD or an automatically processed portal request. The reviewed implementation uses `KafkaTopic`/`KafkaUser` YAML from the existing `topic.yaml.template` and `user.yaml.template` patterns, placed in your environment's tenant catalog. Only authorized personnel approve and sync Kafka configuration through Argo.
 
-The opt-in `tenants/example/` contains one `orders-created` topic, an `orders-producer` identity and a separate `warehouse-consumer` identity. Production names/access/quotas must be agreed; do not reuse example credentials or identities between teams.
+The deployed tenant examples are `environments/sandbox/tenants/a/` and `b/`, with their existing `kaas-sbx-*` topics and producer/consumer identities. `orders-created`, `orders-producer` and `warehouse-consumer` below are illustrative names for a future application, not newly deployed resources. Production names/access/quotas must be agreed; do not reuse example credentials or identities between teams.
 
 ## 2. Agree what the event means
 

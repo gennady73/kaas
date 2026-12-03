@@ -1,5 +1,5 @@
-# Tenant request templates
+# Tenant request and CR patterns
 
-The **user guide is [tenant onboarding](../../docs/tenant-onboarding.md)**. Start with `request.yaml.template`, agree owners/schema/limits, then prepare reviewed `KafkaTopic` and separate producer/consumer `KafkaUser` manifests from the three CR templates.
+The [user guide](../../docs/tenant-onboarding.md) describes requests and responsibilities. `topic.yaml.template` and `user.yaml.template` are copied from the existing implementation without changing their parameter contract. They are templates, not Kubernetes resources until populated. The request worksheet is documentation, not an automated provisioning API.
 
-The request worksheet is not a CRD and is not included in Kustomize. Complete placeholders, choose the actual namespace/cluster/topic/group/quotas and add only approved CR YAML to an environment tenant catalog. An authorized owner reviews/syncs it. No automatic tenant provisioning service or admission validator is claimed. Never store application passwords here.
+The current deployed examples are `environments/sandbox/tenants/a/` and `b/`. Reuse those as concrete examples; new real tenants still require reviewed names, ACLs, quotas and authorized GitOps sync. Never store credential values in Git.

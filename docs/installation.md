@@ -1,62 +1,35 @@
-# Installation guide for platform owners
+# Reuse the existing sandbox; adopt the clean source
 
-**Preparation guide only. Do not execute an installation from the current local candidate.** No rendering, operator-schema checks, cluster readiness checks, deployment or tests have run for this new repository. Application templates are not registered or connected to any cluster.
+The service is already deployed and its selected sandbox scope accepted. No fresh install, new namespaces, copied credentials, operator deployment or repeated behavioral campaign is needed just to move unchanged configuration into this repository.
 
-## 1. Select an environment and its boundaries
+## What is already done
 
-Copy `environments/template/` for a new deployment. Complete every `REQUIRED_*` value in that environment's `kustomization.yaml` and `settings.yaml` files. These files, not a separate values worksheet, are the source of configuration. `namespace` fields set placement; do not add deployment namespaces to reusable bases.
+- Existing Kafka/KRaft/storage/listeners, tenant topics/users/ACLs/quotas, Registry/PostgreSQL/Keycloak integration, GitOps authority and broker monitoring.
+- Scoped client/security/schema/payload/quota results and one controlled follower restart. R3-05's raw audit remains INCONCLUSIVE; its combined review supplies the scoped PASS. R3-07 qualifies only that restart case. A1–A7 remain accepted sandbox limits; production acceptance and inherited target-storage claims remain open.
+- The26serviceobjects in this repository are semantically identical to the existing reference. Kafka/pool/topic/user specifications also match the last saved R3-07 runtime configuration. No behavioral result was rerun or newly inferred by comparing files.
 
-Review Kafka version/digest, three-role topology/replicas, storage class/capacity, pod requests/limits/JVM budgets, approved client namespaces, Registry API/UI/PostgreSQL image digests, API/UI hosts and IdP issuer/client IDs. The template contains illustrative small resource allocations; replace them with the agreed budget. Its broker count is not a capacity recommendation. Update recording expressions when changing replica count/namespace/cluster name.
+## Remaining source-adoption steps
 
-The sandbox overlay proposes **new** `kaas-service-kafka`, `kaas-service-registry` and `kaas-service-apps` namespaces with `streaming`/`registry` resource names. It does not describe or adopt the existing `kaas-dev` objects. Installing alongside the old sandbox would add resources and needs separate approval. Reusing the old objects instead requires a reviewed GitOps ownership/adoption plan. Never let two Applications manage the same resource.
+1. Review/publish this unchanged service packaging. Select its immutable full commit SHA.
+2. Reuse the existing sandbox and existing Argo Applications. Ensure the existing projects allow the new Git source; preserve their current destinations, identities, authority and manual-sync policy.
+3. Prepare the source-only updates in `gitops/applications/`. Immediately before a later approved sync, check current ownership/readiness and the rendered diff for the selected objects. This is a narrow migration check, not restarting qualification. Unexpected service changes stop adoption for review.
+4. Sync only the existing component owner, without prune/force/replace or automatic retry. Do not apply the aggregate sandbox source as a second owner. Observe reconciliation; no producer/consumer test is inherently required for a zero-service-spec change.
+5. Retain historical qualification/test objects and evidence under their existing owners. Archive/cleanup is a separately approved task; no deletion is part of adoption.
 
-## 2. Supply platform prerequisites
-
-- Approved OpenShift cluster, capacity, failure-domain placement, StorageClasses and access to retained PVCs. Source sandbox used gp3; current target VSAN/planned ODF requires its own interface/storage-survival evidence.
-- Existing Streams operator/CRDs watching the selected Kafka namespace; Registry operator/CRD watching the Registry namespace; available Argo CD and monitoring CRDs. Review their watch scopes before creating namespaces. Keep manual operator upgrade approval.
-- Historical source settings were Streams CSV `amqstreams.v3.2.1-10`, Kafka `4.2.0`, and the user-selected OpenShift 4.20.18–4.21.x family. Exact target patch/operator/Kafka/Registry/CRD compatibility must be checked before installation. The old sandbox handover is not a compatibility matrix for a new cluster.
-- Disconnected target: internal Git URL/mirror, approved image/catalog/related-image mirrors and rewritten digest references, operator dependencies and trust. This repository performs no downloads or operator installation.
-- OpenShift serving-certificate controller and namespace SCC allocations. PostgreSQL/Registry retain non-root/restricted-compatible security settings; no sandbox UID/fsGroup is copied.
-- User-workload monitoring enabled with the selected retention/storage budget, access to broker metric endpoints and appropriate scrape/rule discovery. Cluster-wide monitoring setup is not bundled into a service overlay.
-
-## 3. Prepare identity, certificates and referenced Secrets
-
-Reuse an approved Keycloak/OIDC provider. For this source integration, create/review API and UI clients, exact audience, UI redirect/logout origins, token role claims and Registry role mappings. No realm import is shipped. The sandbox's proposed new UI URL is not automatically allowed by the old client: update approved redirects/origins before later activation, or select a separate approved client. Do not change existing IdP clients implicitly.
-
-In the Registry namespace, an approved credential process must provide:
-
-| Reference | Required content / producer |
+| Existing Application | New source path |
 |---|---|
-| `registry-db-credentials` | `password` for PostgreSQL/Registry; provision securely, never commit a Secret value |
-| `registry-oidc-trust` | `ca.p12` and `ca.password` covering the IdP chain; provision through approved trust delivery |
-| `registry-postgres-tls` | `tls.crt`/`tls.key`, generated by the OpenShift serving-cert annotation on the Service |
-| `registry-db-ca` | `service-ca.crt`, injected into the annotated ConfigMap by OpenShift |
+| `kaas-demo-kafka` | `environments/sandbox/kafka` |
+| `kaas-c5-postgres` | `environments/sandbox/registry/postgres` |
+| `kaas-c5-registry` | `environments/sandbox/registry/application` |
+| `kaas-demo-observability` | `environments/sandbox/monitoring/collection` |
+| `kaas-dashboard-recordings` | `environments/sandbox/monitoring/recording-rules` |
+| `kaas-sbx-tenants-a` | `environments/sandbox/tenants/a` |
+| `kaas-sbx-tenants-b` | `environments/sandbox/tenants/b` |
 
-Kafka operator generates its CA and per-user SCRAM Secrets. Deliver the required public CA and application-specific credential to the client namespace through an approved process. This repository has no Secret-copy controller or bootstrap credential script. A reference across namespaces is not a mounted Secret.
+The Kafka Application historically included smoke fixtures; the new source omits them. No-prune retention matters. Existing observability inline quota-rule patches are already materialized in the copied metrics configuration; source adoption removes duplicate transformations only after a current diff check. Do not point a second tenant Application at the same topics/users.
 
-Keep Registry deletion feature flags disabled under the selected operating policy; confirm effective properties for the installed Registry build before qualification. Deletion behavior is not proven merely by copying auth settings.
+No source switch, sync, deployment or test was performed by this local-copy step. R3-08 and all existing client Jobs remain held; deletion and external notifications remain disabled. There is no request to renew sandbox credentials merely to copy files.
 
-## 4. Bootstrap controlled GitOps
+## A different cluster later
 
-After a reviewed commit exists, prepare copies of `gitops/bootstrap/*.yaml.template` and `gitops/applications/*.yaml.template` outside the active source roots. Fill all placeholders with the selected namespaces, actual Argo controller ServiceAccount, approved repository and **full reviewed commit SHA**. Internal mirror URLs must be used where GitHub is unreachable. Create approved namespaces separately from the service Applications.
-
-The bootstrap grants non-delete namespaced reconciliation verbs; no Secret/wildcard/cluster-admin grant is included. Kubernetes RBAC is additive: these templates cannot remove broader rights already held by an existing controller. Review effective controller and human Argo rights. AppProjects limit resource kinds/destinations, but trusted source review is still required, especially for KafkaUser ACL changes.
-
-Register only the selected projects/Applications after separate authorization. No automated sync, pruning, force/replace, finalizer-based cleanup or follow-on workload is enabled here. Existing Argo installation, user/group RBAC and repository trust are prerequisites.
-
-## 5. Use the explicit installation sequence
-
-| Order | Source path | Owner action after authorization |
-|---|---|---|
-| A | `environments/<env>/namespaces.yaml` plus approved prerequisite delivery | Create/review namespaces, watch scope, credentials and trust; no tenant traffic |
-| B | `environments/<env>/monitoring/` | Manually sync metrics ConfigMap/PodMonitor/recording rules first, so Kafka's metrics reference exists |
-| C | `environments/<env>/kafka/` | Manually sync KafkaNodePool/Kafka; wait for reconciled broker/quorum/storage readiness |
-| D | `environments/<env>/registry/` | Manually sync database/Registry/routes; wait for serving TLS/CA, database, OIDC and Registry readiness |
-| E | `environments/<env>/tenants/` | Opt-in example only after review; replace with the approved real tenant catalog when onboarding |
-| F | Connection handoff | Deliver endpoint/CA/credential/topic/group/schema contract; no example Job is installed |
-
-Argo sync waves within a source do not enforce dependencies across separately registered Applications. Follow the table explicitly. Readiness checks and later bounded acceptance are separately authorized activities; no test runs as an installation side effect.
-
-## Before considering deployment ready
-
-Still required for this candidate: local rendering/reference review, installed-version schema/compatibility validation, chosen resource budget, correct operator/watch/namespace settings, Secret/CA delivery, OIDC redirects/audience/roles, immutable Git pins, GitOps ownership plan and explicit deployment authorization. New generic exporter matching, renamed Registry resources and clean namespace integration need validation; they do not inherit old live results.
+Use `environments/template/` as an explicit adaptation checklist. Target support/storage/identity/routing/capacity requirements still need their own evidence; they do not make the unchanged sandbox service unverified or require repeating every old test. See the operating contract and source provenance for exact limits.
