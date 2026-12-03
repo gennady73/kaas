@@ -1,0 +1,17 @@
+{
+  "status": "LOCAL_SOURCE_PREPARATION_ONLY",
+  "source_commit": "a13f240bb9bc04b0b4ba18b460350082dec5a140",
+  "source_only_review": "YAML parsing and resource/patch-path read-back, kind inventory and placeholder/credential scan; not a render, schema check, test suite or runtime qualification",
+  "kustomizations": 12,
+  "tests_run": false,
+  "kustomize_rendered": false,
+  "schema_validated": false,
+  "sandbox_accessed": false,
+  "deployed": false,
+  "committed": false,
+  "pushed": false,
+  "included_test_workloads": 0,
+  "sandbox_overlay": "Proposed clean namespaces; no adoption of existing deployments or budget authorization",
+  "remaining": "Render and version-schema review; target inputs/watch scopes; IdP redirects/trust/Secret delivery; immutable registration pins and ownership/deployment approval",
+  "record_scope": "Historical local preparation-stage receipt. committed/pushed=false describes that stage only; subsequent source publication is recorded in Git history and does not imply deployment or testing."
+}

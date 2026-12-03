@@ -1,0 +1,12 @@
+# Credentials and local prepared output
+.env
+.env.*
+*.kubeconfig
+kubeconfig
+*.key
+*.p12
+*.jks
+secrets/
+.local/
+rendered/
+__pycache__/

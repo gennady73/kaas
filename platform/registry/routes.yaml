@@ -1,0 +1,29 @@
+apiVersion: route.openshift.io/v1
+kind: Route
+metadata:
+  name: registry-app
+spec:
+  host: registry-api.example.invalid
+  to:
+    kind: Service
+    name: registry-app-service
+  port:
+    targetPort: http
+  tls:
+    termination: edge
+    insecureEdgeTerminationPolicy: Redirect
+---
+apiVersion: route.openshift.io/v1
+kind: Route
+metadata:
+  name: registry-ui
+spec:
+  host: registry.example.invalid
+  to:
+    kind: Service
+    name: registry-ui-service
+  port:
+    targetPort: http
+  tls:
+    termination: edge
+    insecureEdgeTerminationPolicy: Redirect

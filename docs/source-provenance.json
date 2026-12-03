@@ -1,0 +1,17 @@
+{
+  "source_repository": "https://github.com/gennady73/kaas-demo",
+  "source_checkout_commit": "a13f240bb9bc04b0b4ba18b460350082dec5a140",
+  "source_asset": "blueprint/sandbox-service/resources.yaml",
+  "source_sha256": "3e8719fe2b51aac6bf06b5531af9354f982e6f22b2f8eeecfd4027fd696cf82e",
+  "historical_qualification": "Scoped sandbox handover accepted with A1\u2013A7 at a13f240; no qualification transfer to these adapted assets",
+  "adaptations": [
+    "Stable generic names; no sandbox identifiers in reusable bases",
+    "Namespace/storage/sizing/image/endpoint patches separated into environment overlays",
+    "Quota-exporter regex generalized from four sandbox principals to user-only principal entities; untested adaptation",
+    "Removed test namespace peers and Registry test-client network exception",
+    "Only one opt-in example stream and two identities",
+    "Existing Keycloak is a prerequisite; no realm import or identity replacement",
+    "Recording rules only; no alert routing, Job, collector, evidence sink or build"
+  ],
+  "current_state": "Source candidate; not rendered, schema-validated, deployed or tested. Source publication is recorded by Git history and does not activate any resources."
+}

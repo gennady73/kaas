@@ -1,0 +1,64 @@
+apiVersion: kafka.strimzi.io/v1
+kind: KafkaNodePool
+metadata:
+  name: dual-role
+spec:
+  replicas: 3
+  storage:
+    type: persistent-claim
+    class: REQUIRED_STORAGE_CLASS
+    size: REQUIRED_KAFKA_STORAGE
+    deleteClaim: false
+  resources:
+    requests:
+      cpu: 500m
+      memory: 2Gi
+    limits:
+      cpu: '1'
+      memory: 2Gi
+  jvmOptions:
+    -Xms: 512m
+    -Xmx: 1g
+---
+apiVersion: kafka.strimzi.io/v1
+kind: Kafka
+metadata:
+  name: streaming
+spec:
+  kafka:
+    version: REQUIRED_KAFKA_VERSION
+    image: REQUIRED_KAFKA_IMAGE
+  entityOperator:
+    topicOperator:
+      resources:
+        requests:
+          cpu: 100m
+          memory: 256Mi
+        limits:
+          cpu: 500m
+          memory: 512Mi
+      jvmOptions:
+        -Xms: 128m
+        -Xmx: 256m
+    userOperator:
+      resources:
+        requests:
+          cpu: 100m
+          memory: 256Mi
+        limits:
+          cpu: 500m
+          memory: 512Mi
+      jvmOptions:
+        -Xms: 128m
+        -Xmx: 256m
+  cruiseControl:
+    resources:
+      requests:
+        cpu: 100m
+        memory: 512Mi
+      limits:
+        cpu: 500m
+        memory: 768Mi
+    jvmOptions:
+      -Xms: 128m
+      -Xmx: 256m

@@ -1,0 +1,39 @@
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: registry-app-ingress
+spec:
+  podSelector:
+    matchLabels:
+      app.kubernetes.io/instance: registry
+      app.kubernetes.io/component: app
+  policyTypes:
+  - Ingress
+  ingress:
+  - from:
+    - namespaceSelector:
+        matchLabels:
+          policy-group.network.openshift.io/ingress: ''
+    ports:
+    - port: 8080
+      protocol: TCP
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: registry-ui-ingress
+spec:
+  podSelector:
+    matchLabels:
+      app.kubernetes.io/instance: registry
+      app.kubernetes.io/component: ui
+  policyTypes:
+  - Ingress
+  ingress:
+  - from:
+    - namespaceSelector:
+        matchLabels:
+          policy-group.network.openshift.io/ingress: ''
+    ports:
+    - port: 8080
+      protocol: TCP

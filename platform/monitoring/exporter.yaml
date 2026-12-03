@@ -1,0 +1,110 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: broker-metrics
+data:
+  metrics.yml: |
+    lowercaseOutputName: true
+    rules:
+    - pattern: kafka.server<type=ReplicaManager, name=(UnderReplicatedPartitions|UnderMinIsrPartitionCount|OfflineReplicaCount)><>Value
+      name: kafka_server_replicamanager_$1
+      type: GAUGE
+    - pattern: kafka.controller<type=KafkaController, name=(ActiveControllerCount|OfflinePartitionsCount)><>Value
+      name: kafka_controller_kafkacontroller_$1
+      type: GAUGE
+    - pattern: '^kafka\.server<type=Produce, user=([^,>]+)><>byte-rate: .*$'
+      name: kaas_kafka_quota_byte_rate
+      type: GAUGE
+      help: User-only broker bandwidth quota sensor in bytes per second.
+      labels:
+        quota_type: Produce
+        quota_user: $1
+        quota_scope: user
+    - pattern: '^kafka\.server<user=([^,>]+), type=Produce><>byte-rate: .*$'
+      name: kaas_kafka_quota_byte_rate
+      type: GAUGE
+      help: User-only broker bandwidth quota sensor in bytes per second.
+      labels:
+        quota_type: Produce
+        quota_user: $1
+        quota_scope: user
+    - pattern: '^kafka\.server<type=Produce, user=([^,>]+)><>throttle-time: .*$'
+      name: kaas_kafka_quota_throttle_time_milliseconds
+      type: GAUGE
+      help: Average user-only broker quota throttle duration in milliseconds.
+      labels:
+        quota_type: Produce
+        quota_user: $1
+        quota_scope: user
+    - pattern: '^kafka\.server<user=([^,>]+), type=Produce><>throttle-time: .*$'
+      name: kaas_kafka_quota_throttle_time_milliseconds
+      type: GAUGE
+      help: Average user-only broker quota throttle duration in milliseconds.
+      labels:
+        quota_type: Produce
+        quota_user: $1
+        quota_scope: user
+    - pattern: '^kafka\.server<type=Fetch, user=([^,>]+)><>byte-rate: .*$'
+      name: kaas_kafka_quota_byte_rate
+      type: GAUGE
+      help: User-only broker bandwidth quota sensor in bytes per second.
+      labels:
+        quota_type: Fetch
+        quota_user: $1
+        quota_scope: user
+    - pattern: '^kafka\.server<user=([^,>]+), type=Fetch><>byte-rate: .*$'
+      name: kaas_kafka_quota_byte_rate
+      type: GAUGE
+      help: User-only broker bandwidth quota sensor in bytes per second.
+      labels:
+        quota_type: Fetch
+        quota_user: $1
+        quota_scope: user
+    - pattern: '^kafka\.server<type=Fetch, user=([^,>]+)><>throttle-time: .*$'
+      name: kaas_kafka_quota_throttle_time_milliseconds
+      type: GAUGE
+      help: Average user-only broker quota throttle duration in milliseconds.
+      labels:
+        quota_type: Fetch
+        quota_user: $1
+        quota_scope: user
+    - pattern: '^kafka\.server<user=([^,>]+), type=Fetch><>throttle-time: .*$'
+      name: kaas_kafka_quota_throttle_time_milliseconds
+      type: GAUGE
+      help: Average user-only broker quota throttle duration in milliseconds.
+      labels:
+        quota_type: Fetch
+        quota_user: $1
+        quota_scope: user
+    - pattern: '^kafka\.server<type=Request, user=([^,>]+)><>request-time: .*$'
+      name: kaas_kafka_quota_request_time_percent
+      type: GAUGE
+      help: User-only broker request processing utilization percentage.
+      labels:
+        quota_type: Request
+        quota_user: $1
+        quota_scope: user
+    - pattern: '^kafka\.server<user=([^,>]+), type=Request><>request-time: .*$'
+      name: kaas_kafka_quota_request_time_percent
+      type: GAUGE
+      help: User-only broker request processing utilization percentage.
+      labels:
+        quota_type: Request
+        quota_user: $1
+        quota_scope: user
+    - pattern: '^kafka\.server<type=Request, user=([^,>]+)><>throttle-time: .*$'
+      name: kaas_kafka_quota_throttle_time_milliseconds
+      type: GAUGE
+      help: Average user-only broker quota throttle duration in milliseconds.
+      labels:
+        quota_type: Request
+        quota_user: $1
+        quota_scope: user
+    - pattern: '^kafka\.server<user=([^,>]+), type=Request><>throttle-time: .*$'
+      name: kaas_kafka_quota_throttle_time_milliseconds
+      type: GAUGE
+      help: Average user-only broker quota throttle duration in milliseconds.
+      labels:
+        quota_type: Request
+        quota_user: $1
+        quota_scope: user

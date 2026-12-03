@@ -1,0 +1,27 @@
+apiVersion: kafka.strimzi.io/v1
+kind: KafkaNodePool
+metadata:
+  name: dual-role
+  annotations:
+    argocd.argoproj.io/sync-wave: '0'
+  labels:
+    strimzi.io/cluster: streaming
+spec:
+  replicas: 3
+  roles:
+  - controller
+  - broker
+  storage:
+    type: persistent-claim
+    size: REQUIRED_STORAGE_SIZE
+    class: REQUIRED_STORAGE_CLASS
+    deleteClaim: false
+  template:
+    pod:
+      affinity:
+        podAntiAffinity:
+          requiredDuringSchedulingIgnoredDuringExecution:
+          - labelSelector:
+              matchLabels:
+                strimzi.io/name: streaming-kafka
+            topologyKey: kubernetes.io/hostname
