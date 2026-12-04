@@ -2,7 +2,7 @@
   "deployment_enabled": false,
   "execution_enabled": false,
   "source_commit": "e90777502e715bf99bad1404089c9ef9a9da9a0e",
-  "image_digest": "sha256:634802d8bcaa023c88fca4bcf4f45bbf013b304594475b27dcef60b0a234d83e",
+  "image_digest": "sha256:08dac328512fd6547578ff4ec92c0face4e9363b765f144ed00082cce03883f5",
   "registry_tokens": {
     "orders": {
       "secret_reference": "kaas-demo/kaas-orders-warehouse-orders-registry-token",
@@ -82,7 +82,7 @@
     "runtime Jobs, arming/runtime ConfigMaps, delivery Secrets and CA ConfigMap",
     "OpenShift BuildConfig"
   ],
-  "image_reference": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-orders-warehouse@sha256:634802d8bcaa023c88fca4bcf4f45bbf013b304594475b27dcef60b0a234d83e",
+  "image_reference": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-orders-warehouse@sha256:08dac328512fd6547578ff4ec92c0face4e9363b765f144ed00082cce03883f5",
   "created_by_separately_authorized_registry_publication": [
     "ImageStream/tag/image records for kaas-demo/kaas-orders-warehouse"
   ],
@@ -97,5 +97,13 @@
     "validity": "FULL",
     "compatibility": "BACKWARD"
   },
-  "prepared_approval_package": "approval/README.md"
+  "prepared_approval_package": "approval/README.md",
+  "latest_bounded_demo": {
+    "status": "PASS_BOUNDED_SCHEMA_AWARE_ORDERS_TO_WAREHOUSE_DEMO",
+    "run_id": "owfix1-20261204-115639",
+    "records": 4,
+    "kafka_value_bytes": 1212,
+    "elapsed_seconds": 10,
+    "templates_remain_disabled": true
+  }
 }

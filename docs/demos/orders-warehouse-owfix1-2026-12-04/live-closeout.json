@@ -1,0 +1,8 @@
+{
+  "old_job_uid": "3d1d707e-161e-4265-bfdf-2cb6c1018ad2",
+  "new_job_uid": "c96333fd-40e4-4b93-83db-7d795b68cac7",
+  "both_suspended": true,
+  "active_pods": 0,
+  "new_job_succeeded": 1,
+  "old_failed_attempt_preserved": true
+}

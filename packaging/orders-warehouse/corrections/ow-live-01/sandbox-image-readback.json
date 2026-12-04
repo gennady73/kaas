@@ -1,0 +1,15 @@
+{
+  "imagestreamtag": "kaas-orders-warehouse:ow-live01-fix1-20261204",
+  "namespace": "kaas-demo",
+  "uid": "cf46492e-2959-4ec3-a7ae-1eeaf230f54c",
+  "resource_version": "2493469",
+  "digest": "sha256:08dac328512fd6547578ff4ec92c0face4e9363b765f144ed00082cce03883f5",
+  "image_reference": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-orders-warehouse@sha256:08dac328512fd6547578ff4ec92c0face4e9363b765f144ed00082cce03883f5",
+  "runtime_user": "1001:0",
+  "entrypoint": [
+    "/opt/kaas/orders-warehouse"
+  ],
+  "cmd": null,
+  "matches_remote_manifest": true,
+  "application_started": false
+}

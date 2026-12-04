@@ -1,0 +1,12 @@
+{
+  "utc": "2026-12-04T11:56:50.109552+00:00",
+  "job_name": "kaas-orders-warehouse-a-owfix1",
+  "uid": "c96333fd-40e4-4b93-83db-7d795b68cac7",
+  "resource_version": "2493985",
+  "run_id": "owfix1-20261204-115639",
+  "baseline": 6029,
+  "single_start": true,
+  "max_records": 4,
+  "max_value_bytes": 16384,
+  "job_deadline_seconds": 295
+}

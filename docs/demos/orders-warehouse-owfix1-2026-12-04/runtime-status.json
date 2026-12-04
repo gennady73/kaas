@@ -1,0 +1,238 @@
+{
+  "job_uid": "c96333fd-40e4-4b93-83db-7d795b68cac7",
+  "status": {
+    "completionTime": "2026-12-04T11:57:01Z",
+    "conditions": [
+      {
+        "lastProbeTime": "2026-12-04T11:56:51Z",
+        "lastTransitionTime": "2026-12-04T11:56:51Z",
+        "message": "Job resumed",
+        "reason": "JobResumed",
+        "status": "False",
+        "type": "Suspended"
+      },
+      {
+        "lastProbeTime": "2026-12-04T11:57:01Z",
+        "lastTransitionTime": "2026-12-04T11:57:01Z",
+        "message": "Reached expected number of succeeded pods",
+        "reason": "CompletionsReached",
+        "status": "True",
+        "type": "SuccessCriteriaMet"
+      },
+      {
+        "lastProbeTime": "2026-12-04T11:57:01Z",
+        "lastTransitionTime": "2026-12-04T11:57:01Z",
+        "message": "Reached expected number of succeeded pods",
+        "reason": "CompletionsReached",
+        "status": "True",
+        "type": "Complete"
+      }
+    ],
+    "ready": 0,
+    "startTime": "2026-12-04T11:56:51Z",
+    "succeeded": 1,
+    "terminating": 0,
+    "uncountedTerminatedPods": {}
+  },
+  "pods": [
+    {
+      "name": "kaas-orders-warehouse-a-owfix1-hfmrj",
+      "uid": "7ff1cc10-8ca8-490e-9e17-5a20c49886df",
+      "phase": "Succeeded",
+      "node": "ip-10-0-50-65.us-east-2.compute.internal",
+      "conditions": [
+        {
+          "lastProbeTime": null,
+          "lastTransitionTime": "2026-12-04T11:57:00Z",
+          "observedGeneration": 1,
+          "status": "False",
+          "type": "PodReadyToStartContainers"
+        },
+        {
+          "lastProbeTime": null,
+          "lastTransitionTime": "2026-12-04T11:56:56Z",
+          "observedGeneration": 1,
+          "reason": "PodCompleted",
+          "status": "True",
+          "type": "Initialized"
+        },
+        {
+          "lastProbeTime": null,
+          "lastTransitionTime": "2026-12-04T11:56:59Z",
+          "observedGeneration": 1,
+          "reason": "PodCompleted",
+          "status": "False",
+          "type": "Ready"
+        },
+        {
+          "lastProbeTime": null,
+          "lastTransitionTime": "2026-12-04T11:56:59Z",
+          "observedGeneration": 1,
+          "reason": "PodCompleted",
+          "status": "False",
+          "type": "ContainersReady"
+        },
+        {
+          "lastProbeTime": null,
+          "lastTransitionTime": "2026-12-04T11:56:51Z",
+          "observedGeneration": 1,
+          "status": "True",
+          "type": "PodScheduled"
+        }
+      ],
+      "start_time": "2026-12-04T11:56:51Z",
+      "init": [
+        {
+          "allocatedResources": {
+            "cpu": "10m",
+            "memory": "32Mi"
+          },
+          "containerID": "cri-o://c78a11961dce66f44c9377b31ed6a03334af5838c68842c435c0641a1eab7d7a",
+          "image": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-orders-warehouse@sha256:08dac328512fd6547578ff4ec92c0face4e9363b765f144ed00082cce03883f5",
+          "imageID": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-orders-warehouse@sha256:08dac328512fd6547578ff4ec92c0face4e9363b765f144ed00082cce03883f5",
+          "lastState": {},
+          "name": "prepare-receipt-directory",
+          "ready": true,
+          "resources": {
+            "limits": {
+              "cpu": "100m",
+              "memory": "64Mi"
+            },
+            "requests": {
+              "cpu": "10m",
+              "memory": "32Mi"
+            }
+          },
+          "restartCount": 0,
+          "started": false,
+          "state": {
+            "terminated": {
+              "containerID": "cri-o://c78a11961dce66f44c9377b31ed6a03334af5838c68842c435c0641a1eab7d7a",
+              "exitCode": 0,
+              "finishedAt": "2026-12-04T11:56:55Z",
+              "reason": "Completed",
+              "startedAt": "2026-12-04T11:56:55Z"
+            }
+          },
+          "user": {
+            "linux": {
+              "gid": 1000770000,
+              "supplementalGroups": [
+                1000770000
+              ],
+              "uid": 1000770000
+            }
+          },
+          "volumeMounts": [
+            {
+              "mountPath": "/arming",
+              "name": "arming",
+              "readOnly": true,
+              "recursiveReadOnly": "Disabled"
+            },
+            {
+              "mountPath": "/evidence",
+              "name": "evidence"
+            }
+          ]
+        }
+      ],
+      "containers": [
+        {
+          "allocatedResources": {
+            "cpu": "100m",
+            "memory": "256Mi"
+          },
+          "containerID": "cri-o://14bca24d1c0629e80bf6a0f6d39424b002b69a6ce3c405f2cc867bc893b2d3f6",
+          "image": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-orders-warehouse@sha256:08dac328512fd6547578ff4ec92c0face4e9363b765f144ed00082cce03883f5",
+          "imageID": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-orders-warehouse@sha256:08dac328512fd6547578ff4ec92c0face4e9363b765f144ed00082cce03883f5",
+          "lastState": {},
+          "name": "orders-warehouse",
+          "ready": false,
+          "resources": {
+            "limits": {
+              "cpu": "500m",
+              "memory": "512Mi"
+            },
+            "requests": {
+              "cpu": "100m",
+              "memory": "256Mi"
+            }
+          },
+          "restartCount": 0,
+          "started": false,
+          "state": {
+            "terminated": {
+              "containerID": "cri-o://14bca24d1c0629e80bf6a0f6d39424b002b69a6ce3c405f2cc867bc893b2d3f6",
+              "exitCode": 0,
+              "finishedAt": "2026-12-04T11:56:58Z",
+              "reason": "Completed",
+              "startedAt": "2026-12-04T11:56:56Z"
+            }
+          },
+          "user": {
+            "linux": {
+              "gid": 1000770000,
+              "supplementalGroups": [
+                1000770000
+              ],
+              "uid": 1000770000
+            }
+          },
+          "volumeMounts": [
+            {
+              "mountPath": "/runtime",
+              "name": "runtime",
+              "readOnly": true,
+              "recursiveReadOnly": "Disabled"
+            },
+            {
+              "mountPath": "/credentials/kafka-ca",
+              "name": "kafka-ca",
+              "readOnly": true,
+              "recursiveReadOnly": "Disabled"
+            },
+            {
+              "mountPath": "/credentials/registry-ca",
+              "name": "registry-ca",
+              "readOnly": true,
+              "recursiveReadOnly": "Disabled"
+            },
+            {
+              "mountPath": "/credentials/kaas-sbx-a-producer",
+              "name": "producer",
+              "readOnly": true,
+              "recursiveReadOnly": "Disabled"
+            },
+            {
+              "mountPath": "/credentials/kaas-sbx-a-consumer",
+              "name": "consumer",
+              "readOnly": true,
+              "recursiveReadOnly": "Disabled"
+            },
+            {
+              "mountPath": "/credentials/registry-orders",
+              "name": "registry-orders",
+              "readOnly": true,
+              "recursiveReadOnly": "Disabled"
+            },
+            {
+              "mountPath": "/credentials/registry-warehouse",
+              "name": "registry-warehouse",
+              "readOnly": true,
+              "recursiveReadOnly": "Disabled"
+            },
+            {
+              "mountPath": "/evidence/orders-warehouse",
+              "name": "evidence"
+            },
+            {
+              "mountPath": "/tmp",
+              "name": "tmp"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

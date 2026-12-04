@@ -1,0 +1,20 @@
+{
+  "source_repository": "https://github.com/gennady73/kaas.git",
+  "source_commit": "e220547bb9fff790c65ec9bb376ba84c51e5a457",
+  "source_path": "examples/orders-warehouse",
+  "source_files_sha256": {
+    "main.go": "c9c1bfdef14b89e17abbd59b567a52cce3c6616a0fd9ec062482935fd5c7c6b1",
+    "client_init.go": "5ad94c843bee9b6b8c7ebe1f11f539fe6c448f7b69d09724504877dcb2b484c6",
+    "client_init_test.go": "d43d16a58e80d7c66c7554ef865d699a73146e8b78e9620dd7ef1eab53f10b29",
+    "go.mod": "d25bf3b9c26660691f6178fc50e39d4a66ebd57b83a06a40b3f5e670a120a7d4",
+    "go.sum": "17d84e8424cc25a5c1654d5b3dbd4883e7b41b2e46aacbe6dc107b5bfa74c844"
+  },
+  "binary_sha256": "965b3a376a445b5762d1cc24ca4d23faf8127ec6cb9a48132283aee3dd16e0c7",
+  "base_image": "registry.redhat.io/amq-streams/kafka-42-rhel9@sha256:ce7dc91b664600c6f06e1df3d6b56a4684bb779865d9c28b4df648addd89189d",
+  "target": "linux/amd64",
+  "image_built": false,
+  "image_digest": null,
+  "deployment_enabled": false,
+  "execution_enabled": false,
+  "source_tree_status": "local uncommitted OW-LIVE-01 correction; exact bytes pinned below"
+}

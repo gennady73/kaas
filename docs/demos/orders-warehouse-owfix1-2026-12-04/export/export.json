@@ -1,0 +1,15 @@
+{
+  "status": "EXTRACTED_NOT_A_QUALIFICATION_VERDICT",
+  "run_id": "owfix1-20261204-115639",
+  "client_exit": 0,
+  "missing_files": [],
+  "files_sha256": {
+    "journey.jsonl": "242e8395f9abec34de62ad9eec66fcb35e39df238636d0a3e10debd0ffc9f8ec",
+    "owfix1-20261204-115639-0.warehouse.json": "454629d265e78a9ec8338ef0260a475328106bd89a3887bfb26e631ed3afcb34",
+    "owfix1-20261204-115639-1.warehouse.json": "6df98847de88d09ddf8459ae3a70c7af36ca856e9dd83bf0a725e5c5695f577e",
+    "owfix1-20261204-115639-2.warehouse.json": "8d81b1dd51b126af97214b636af1766667a7252967b34bcb4bfd302f8a11dfae",
+    "owfix1-20261204-115639-3.warehouse.json": "e0f19ba059a351ccc978e8531c625c5fbf25cc14a9eb066b08dd65e74ebd441d"
+  },
+  "source_log_sha256": "ee44749fa228acf0e9b67a8c533b64c7699bd6dfdb38f6bb155dacea665e7e40",
+  "originals_remain_on_pvc": true
+}

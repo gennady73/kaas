@@ -1,8 +1,6 @@
-> **Current sandbox status:** OrderCreated v1 is published. The image is built and pinned; token/CA delivery is prepared. Runtime remains disabled and untested. See [current delivery status](../../packaging/orders-warehouse/SCHEMA-DELIVERY.md).
+# Orders → Warehouse: schema-aware example
 
-# Orders → Warehouse: schema-aware application candidate
-
-**Prepared locally, disabled, not deployed or tested.** This is the missing application-code increment. It reuses the existing KaaS service; it does not install Kafka, Registry, Keycloak, Argo, operators, new topics, users or groups. The original offline preparation left both implementation repositories unchanged. This publication adds source only; it deploys nothing.
+**The bounded sandbox demo passed:** four schema-aware events, 1212 value bytes, 10 seconds, final lag0. [Results, receipts and screenshots](../../docs/demos/orders-warehouse-owfix1-2026-12-04/README.md). Both live Jobs are suspended and source templates stay disabled; no additional run is enabled. This example reuses the existing KaaS service and installs no Kafka, Registry, Keycloak, operator, topic or user.
 
 The example represents **Orders and Warehouse as two logical application roles inside one bounded executable**, using separate Kafka credentials and separate Registry-token files. It is an inspectable integration demonstration, not two production microservices or a user portal. The Warehouse business effect is a durable JSON receipt, not an actual inventory system.
 
@@ -76,4 +74,4 @@ Artifacts per run: `journey.jsonl` (schema resolution, intent, ACK, receipt, com
 
 ## Validation performed
 
-Source inspection, gofmt parsing/formatting and **offline Go compilation only**, using locally cached modules with GOPROXY/GOSUMDB disabled. No binary execution, unit/regression tests, serializer round trip, Registry call, Kafka client session, image build, deployment, credential retrieval or live readiness refresh was performed. The preparation record is an immutable historical snapshot from before publication (its zero commit/push counters describe that preparation only). See it for the first build's VCS-stamping correction. Runtime semantics remain untested; reused service qualification does not qualify this new application.
+The OW-LIVE-01 correction passed three focused offline buffer/redaction/journal checks and compilation. The corrected image then passed the single bounded schema-aware sandbox demo: four events acknowledged, Avro-decoded, stored durably and committed, offsets6029→6033 and lag0. See the linked result for exact source/image hashes, limitations and evidence. The initial failed attempt remains preserved separately. No production capacity, broader recovery or exactly-once business-database claim follows.

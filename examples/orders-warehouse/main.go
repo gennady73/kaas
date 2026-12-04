@@ -196,8 +196,9 @@ func clientConfig(c Config, producer bool) (k.ConfigMap, error) {
 		m["enable.auto.offset.store"] = false
 		m["auto.offset.reset"] = "error"
 		m["session.timeout.ms"] = 6000
-		m["fetch.message.max.bytes"] = 65536
-		m["fetch.max.bytes"] = 65536
+		m["message.max.bytes"] = consumerMessageMaxBytes
+		m["fetch.message.max.bytes"] = consumerFetchMaxBytes
+		m["fetch.max.bytes"] = consumerFetchMaxBytes
 	}
 	return m, nil
 }
@@ -344,12 +345,12 @@ func journey(ctx context.Context, c Config) error {
 	}
 	consumer, e := k.NewConsumer(&cc)
 	if e != nil {
-		return errors.New("consumer_init")
+		return recordInitFailure(j, "consumer_init", e)
 	}
 	defer consumer.Close()
 	admin, e := k.NewAdminClientFromConsumer(consumer)
 	if e != nil {
-		return errors.New("admin_init")
+		return recordInitFailure(j, "admin_init", e)
 	}
 	defer admin.Close()
 	if e = emptyGroup(ctx, admin, c.Group); e != nil {
@@ -380,7 +381,7 @@ func journey(ctx context.Context, c Config) error {
 	}
 	producer, e := k.NewProducer(&pc)
 	if e != nil {
-		return errors.New("producer_init")
+		return recordInitFailure(j, "producer_init", e)
 	}
 	defer producer.Close()
 	var total int

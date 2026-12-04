@@ -1,0 +1,83 @@
+{
+  "status": "OFFLINE_BUFFER_DEFECT_CORRECTED_COMPILED_NOT_LIVE_VERIFIED",
+  "issue": "OW-LIVE-01",
+  "failed_run_source": "9f6cfe98294750395931b1b71f34f2c7a1ae661e",
+  "pinned_sdk": "confluent-kafka-go/v2 v2.14.0",
+  "native_configuration_getter": {
+    "calls_only": [
+      "rd_kafka_conf_new",
+      "rd_kafka_conf_get",
+      "rd_kafka_conf_destroy"
+    ],
+    "kafka_clients_constructed": 0,
+    "getter_source": "inspect-native-defaults.c",
+    "native_defaults": {
+      "message.max.bytes": 1000000,
+      "fetch.max.bytes": 52428800,
+      "fetch.message.max.bytes": 1048576
+    },
+    "archive_sha256": "82971587bc2a9a7d4e540f469b53883fae16adb44f274853fb9a383c78809ee8"
+  },
+  "confirmed_defect": "Old consumer fetch.max.bytes65536 < unset native message.max.bytes default1000000; pinned library requires fetch.max.bytes >= message.max.bytes",
+  "causal_limit": "Original live constructor error was discarded; configuration defect is confirmed, but exclusive causal attribution and live recovery remain unverified",
+  "consumer_correction": {
+    "message.max.bytes": 3145728,
+    "fetch.message.max.bytes": 4194304,
+    "fetch.max.bytes": 4194304
+  },
+  "reuse_reference": "Existing qualified kaas-demo/tests/r3-data/native/module.go consumerConfig uses4194304 partition/aggregate fetch buffers; inspected only, unchanged",
+  "diagnostics": {
+    "stages": [
+      "consumer_init",
+      "producer_init",
+      "admin_init"
+    ],
+    "stderr": "static stage/category plus numeric native code only",
+    "journal_event": "client_init_failed",
+    "journal_fields": "allowlisted stage/category/native-code and public buffer numbers",
+    "raw_cause_retained": false,
+    "unwrap_available": false,
+    "unknown_stage": "client_init",
+    "raw_errors_configs_credentials_urls_printed": false
+  },
+  "focused_offline_checks": {
+    "passed": 3,
+    "elapsed_reported": "0.003s",
+    "clients_constructed": 0,
+    "network_io": 0,
+    "scope": [
+      "consumer buffer invariant with unchanged delivery guards",
+      "value/wrapped/pointer/unknown error redaction",
+      "safe durable journal diagnostics"
+    ]
+  },
+  "compilation": {
+    "result": "EXIT0",
+    "network_modules": "GOPROXY=off GOSUMDB=off cached only",
+    "binary_path": "/tmp/orders-warehouse-ow-live-01-corrected",
+    "binary_sha256": "965b3a376a445b5762d1cc24ca4d23faf8127ec6cb9a48132283aee3dd16e0c7",
+    "application_binary_executed": false
+  },
+  "source_sha256": {
+    "main.go": "c9c1bfdef14b89e17abbd59b567a52cce3c6616a0fd9ec062482935fd5c7c6b1",
+    "client_init.go": "5ad94c843bee9b6b8c7ebe1f11f539fe6c448f7b69d09724504877dcb2b484c6",
+    "client_init_test.go": "d43d16a58e80d7c66c7554ef865d699a73146e8b78e9620dd7ef1eab53f10b29",
+    "go.mod": "d25bf3b9c26660691f6178fc50e39d4a66ebd57b83a06a40b3f5e670a120a7d4",
+    "go.sum": "17d84e8424cc25a5c1654d5b3dbd4883e7b41b2e46aacbe6dc107b5bfa74c844"
+  },
+  "unchanged": [
+    "four records and <=16384 Kafka value bytes",
+    "each application value <=4096 bytes",
+    "producer65536 max bytes,acksall, retries0",
+    "Kafka/Registry configuration, credentials, ACLs, quotas, resource limits",
+    "pinned old image/build-input lock and disabled runtime manifests",
+    "failed-run evidence and sealed reconciliation",
+    "live Job suspension and all cluster resources"
+  ],
+  "image_built": false,
+  "cluster_requests": 0,
+  "demo_reruns": 0,
+  "kaas_demo_modified": false,
+  "committed_pushed": false,
+  "next_step": "Commit correction; build/verify new image and update source/binary/image pins; separately authorize a single retry with fresh credentials/offsets. Do not unsuspend failed Job or reuse its armed maps."
+}

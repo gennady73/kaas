@@ -1,0 +1,23 @@
+{"run_id":"owfix1-20261204-115639","schema":{"group":"orders-warehouse-sandbox","artifact":"order-created","version":"1","canonical_schema_sha256":"f08db9122ec7daca094ec164403f1611af554a792779922f326ff43a36084c50"},"stage":"started","tenant":"a","topic":"kaas-sbx-a-events","utc":"2026-12-04T11:56:56.307957238Z"}
+{"resolutions":2,"sha256":"f08db9122ec7daca094ec164403f1611af554a792779922f326ff43a36084c50","stage":"schemas_resolved","utc":"2026-12-04T11:56:56.431286556Z"}
+{"event_id":"owfix1-20261204-115639-0","stage":"publish_intent","utc":"2026-12-04T11:56:56.5977385Z","wire_bytes":303,"wire_sha256":"54cb510f29083cd716dc5365a558c4cb68e8b6f9db89935a43cf25f8fc2f40ca"}
+{"event_id":"owfix1-20261204-115639-0","offset":6029,"stage":"broker_ack","utc":"2026-12-04T11:56:56.723017036Z","wire_bytes":303,"wire_sha256":"54cb510f29083cd716dc5365a558c4cb68e8b6f9db89935a43cf25f8fc2f40ca"}
+{"event_id":"owfix1-20261204-115639-0","offset":6029,"stage":"warehouse_stored","utc":"2026-12-04T11:56:56.728708313Z","wire_bytes":303,"wire_sha256":"54cb510f29083cd716dc5365a558c4cb68e8b6f9db89935a43cf25f8fc2f40ca"}
+{"event_id":"owfix1-20261204-115639-0","next_offset":6030,"stage":"commit_intent","utc":"2026-12-04T11:56:56.7312115Z"}
+{"event_id":"owfix1-20261204-115639-0","next_offset":6030,"stage":"offset_committed","utc":"2026-12-04T11:56:56.888084451Z"}
+{"event_id":"owfix1-20261204-115639-1","stage":"publish_intent","utc":"2026-12-04T11:56:56.890830167Z","wire_bytes":303,"wire_sha256":"47ad0077a83920d439c2e7c83370cd9c67fc44b6b62bf9e31a9304f8ebd806d7"}
+{"event_id":"owfix1-20261204-115639-1","offset":6030,"stage":"broker_ack","utc":"2026-12-04T11:56:56.90445812Z","wire_bytes":303,"wire_sha256":"47ad0077a83920d439c2e7c83370cd9c67fc44b6b62bf9e31a9304f8ebd806d7"}
+{"event_id":"owfix1-20261204-115639-1","offset":6030,"stage":"warehouse_stored","utc":"2026-12-04T11:56:56.910248911Z","wire_bytes":303,"wire_sha256":"47ad0077a83920d439c2e7c83370cd9c67fc44b6b62bf9e31a9304f8ebd806d7"}
+{"event_id":"owfix1-20261204-115639-1","next_offset":6031,"stage":"commit_intent","utc":"2026-12-04T11:56:56.912999016Z"}
+{"event_id":"owfix1-20261204-115639-1","next_offset":6031,"stage":"offset_committed","utc":"2026-12-04T11:56:56.920413444Z"}
+{"event_id":"owfix1-20261204-115639-2","stage":"publish_intent","utc":"2026-12-04T11:56:56.92318964Z","wire_bytes":303,"wire_sha256":"490cc7649b2bffb7cf0bd4a480470c873af80a1b475044a658fec479fa1041a0"}
+{"event_id":"owfix1-20261204-115639-2","offset":6031,"stage":"broker_ack","utc":"2026-12-04T11:56:56.990700232Z","wire_bytes":303,"wire_sha256":"490cc7649b2bffb7cf0bd4a480470c873af80a1b475044a658fec479fa1041a0"}
+{"event_id":"owfix1-20261204-115639-2","offset":6031,"stage":"warehouse_stored","utc":"2026-12-04T11:56:56.996893657Z","wire_bytes":303,"wire_sha256":"490cc7649b2bffb7cf0bd4a480470c873af80a1b475044a658fec479fa1041a0"}
+{"event_id":"owfix1-20261204-115639-2","next_offset":6032,"stage":"commit_intent","utc":"2026-12-04T11:56:56.999657843Z"}
+{"event_id":"owfix1-20261204-115639-2","next_offset":6032,"stage":"offset_committed","utc":"2026-12-04T11:56:57.006635255Z"}
+{"event_id":"owfix1-20261204-115639-3","stage":"publish_intent","utc":"2026-12-04T11:56:57.009452222Z","wire_bytes":303,"wire_sha256":"391f0fbdf46d846860908d3770745e9b260a41a5faa608552257c09dfbab99cd"}
+{"event_id":"owfix1-20261204-115639-3","offset":6032,"stage":"broker_ack","utc":"2026-12-04T11:56:57.021356985Z","wire_bytes":303,"wire_sha256":"391f0fbdf46d846860908d3770745e9b260a41a5faa608552257c09dfbab99cd"}
+{"event_id":"owfix1-20261204-115639-3","offset":6032,"stage":"warehouse_stored","utc":"2026-12-04T11:56:57.027385094Z","wire_bytes":303,"wire_sha256":"391f0fbdf46d846860908d3770745e9b260a41a5faa608552257c09dfbab99cd"}
+{"event_id":"owfix1-20261204-115639-3","next_offset":6033,"stage":"commit_intent","utc":"2026-12-04T11:56:57.030215973Z"}
+{"event_id":"owfix1-20261204-115639-3","next_offset":6033,"stage":"offset_committed","utc":"2026-12-04T11:56:57.10048184Z"}
+{"committed_offset":6033,"missing":0,"note":"scoped demonstration; not production exactly-once qualification","records":4,"stage":"journey_reconciled","start_offset":6029,"utc":"2026-12-04T11:56:58.601542851Z","wire_bytes":1212}

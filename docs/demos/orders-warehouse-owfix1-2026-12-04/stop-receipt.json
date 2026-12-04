@@ -1,0 +1,9 @@
+{
+  "utc": "2026-12-04T11:58:05.919004+00:00",
+  "job_name": "kaas-orders-warehouse-a-owfix1",
+  "uid": "c96333fd-40e4-4b93-83db-7d795b68cac7",
+  "suspend": true,
+  "active": 0,
+  "no_retry": true,
+  "terminal_pod_preserved": true
+}

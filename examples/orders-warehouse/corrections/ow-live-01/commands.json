@@ -1,0 +1,28 @@
+[
+  {
+    "command": [
+      "go",
+      "test",
+      "-mod=readonly",
+      "-run",
+      "TestConsumerSizingAndDeliveryGuards|TestInitFailureRedactsCausesAndUnknownStage|TestInitFailureJournalIsSanitized",
+      "-count=1",
+      "-timeout=30s",
+      "-v",
+      "."
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "go",
+      "build",
+      "-buildvcs=false",
+      "-mod=readonly",
+      "-o",
+      "/tmp/orders-warehouse-ow-live-01-corrected",
+      "."
+    ],
+    "exit_code": 0
+  }
+]

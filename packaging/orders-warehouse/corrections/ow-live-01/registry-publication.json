@@ -1,0 +1,12 @@
+{
+  "tag_reference": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-orders-warehouse:ow-live01-fix1-20261204",
+  "digest": "sha256:08dac328512fd6547578ff4ec92c0face4e9363b765f144ed00082cce03883f5",
+  "immutable_reference": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-orders-warehouse@sha256:08dac328512fd6547578ff4ec92c0face4e9363b765f144ed00082cce03883f5",
+  "remote_manifest_sha256_verified": true,
+  "tls_verification": true,
+  "service_ca_used": true,
+  "transport": "temporary localhost port-forward plus CONNECT tunnel; TLS hostname remains internal registry service",
+  "external_route_created": false,
+  "credentials_persisted": false,
+  "application_started": false
+}

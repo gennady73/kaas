@@ -1,0 +1,27 @@
+{
+  "run_id": "owfix1-20261204-115639",
+  "baseline": 6029,
+  "authority": "Owner instruction: build OW-LIVE-01 correction then run one bounded sandbox retry, 2026-12-04",
+  "job_name": "kaas-orders-warehouse-a-owfix1",
+  "registered": [
+    {
+      "kind": "ConfigMap",
+      "name": "kaas-orders-warehouse-a-owfix1-arming",
+      "uid": "f818052c-53ee-405d-bd42-0f01263c23b0"
+    },
+    {
+      "kind": "ConfigMap",
+      "name": "kaas-orders-warehouse-a-owfix1-runtime",
+      "uid": "764ec57f-162a-4759-acd5-b34380432300"
+    },
+    {
+      "kind": "Job",
+      "name": "kaas-orders-warehouse-a-owfix1",
+      "uid": "c96333fd-40e4-4b93-83db-7d795b68cac7"
+    }
+  ],
+  "job_suspended": true,
+  "source_base_commit": "e220547bb9fff790c65ec9bb376ba84c51e5a457",
+  "source_tree_status": "local uncommitted correction; build-inputs.json binds source bytes",
+  "source_delta": "Fresh immutable maps/new Job and run ID; corrected image digest binds local source bytes; same four-record/16KiB envelope, OnRootMismatch retained"
+}

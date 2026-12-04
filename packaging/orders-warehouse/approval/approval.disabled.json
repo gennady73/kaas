@@ -4,7 +4,7 @@
   "execution_enabled": false,
   "default_tenant": "a",
   "alternative_b": "not included in this bounded approval",
-  "image_reference": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-orders-warehouse@sha256:634802d8bcaa023c88fca4bcf4f45bbf013b304594475b27dcef60b0a234d83e",
+  "image_reference": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-orders-warehouse@sha256:08dac328512fd6547578ff4ec92c0face4e9363b765f144ed00082cce03883f5",
   "traffic": {
     "records": 4,
     "maximum_value_bytes": 16384,
@@ -88,5 +88,6 @@
   "runtime_deployment_performed": false,
   "kafka_topic_data_sent": 0,
   "no_registry_or_keycloak_changes": true,
-  "kaas_demo_repo_changed": false
+  "kaas_demo_repo_changed": false,
+  "latest_successful_run": "owfix1-20261204-115639"
 }

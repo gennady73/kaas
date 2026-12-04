@@ -1,0 +1,93 @@
+{
+  "status": "PASS_BOUNDED_SCHEMA_AWARE_ORDERS_TO_WAREHOUSE_DEMO",
+  "run_id": "owfix1-20261204-115639",
+  "attempts_this_retry": 1,
+  "prior_failed_attempt_preserved": true,
+  "image_reference": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-orders-warehouse@sha256:08dac328512fd6547578ff4ec92c0face4e9363b765f144ed00082cce03883f5",
+  "source_build": "e220547 base plus exact local OW-LIVE-01 correction hashes in build-inputs.json; uncommitted",
+  "records_produced": 4,
+  "records_received_and_durable": 4,
+  "offset_commits": 4,
+  "kafka_value_bytes": 1212,
+  "max_value_bytes": 303,
+  "budget_value_bytes": 16384,
+  "job_elapsed_seconds": 10.0,
+  "job_limit_seconds": 295,
+  "duplicates": 0,
+  "missing_records": 0,
+  "unresolved_records": 0,
+  "schema_resolutions": 2,
+  "schema_sha256": "f08db9122ec7daca094ec164403f1611af554a792779922f326ff43a36084c50",
+  "offset_before": {
+    "committed": 6029,
+    "end": 6029,
+    "lag": 0
+  },
+  "offset_after": {
+    "committed": 6033,
+    "end": 6033,
+    "lag": 0
+  },
+  "group_members_after": 0,
+  "group_state_after": "Empty",
+  "events": [
+    {
+      "event_id": "owfix1-20261204-115639-0",
+      "order_id": "DEMO-a-0",
+      "offset": 6029,
+      "committed_next_offset": 6030,
+      "wire_bytes": 303,
+      "wire_sha256": "54cb510f29083cd716dc5365a558c4cb68e8b6f9db89935a43cf25f8fc2f40ca",
+      "receipt_sha256": "454629d265e78a9ec8338ef0260a475328106bd89a3887bfb26e631ed3afcb34"
+    },
+    {
+      "event_id": "owfix1-20261204-115639-1",
+      "order_id": "DEMO-a-1",
+      "offset": 6030,
+      "committed_next_offset": 6031,
+      "wire_bytes": 303,
+      "wire_sha256": "47ad0077a83920d439c2e7c83370cd9c67fc44b6b62bf9e31a9304f8ebd806d7",
+      "receipt_sha256": "6df98847de88d09ddf8459ae3a70c7af36ca856e9dd83bf0a725e5c5695f577e"
+    },
+    {
+      "event_id": "owfix1-20261204-115639-2",
+      "order_id": "DEMO-a-2",
+      "offset": 6031,
+      "committed_next_offset": 6032,
+      "wire_bytes": 303,
+      "wire_sha256": "490cc7649b2bffb7cf0bd4a480470c873af80a1b475044a658fec479fa1041a0",
+      "receipt_sha256": "8d81b1dd51b126af97214b636af1766667a7252967b34bcb4bfd302f8a11dfae"
+    },
+    {
+      "event_id": "owfix1-20261204-115639-3",
+      "order_id": "DEMO-a-3",
+      "offset": 6032,
+      "committed_next_offset": 6033,
+      "wire_bytes": 303,
+      "wire_sha256": "391f0fbdf46d846860908d3770745e9b260a41a5faa608552257c09dfbab99cd",
+      "receipt_sha256": "e0f19ba059a351ccc978e8531c625c5fbf25cc14a9eb066b08dd65e74ebd441d"
+    }
+  ],
+  "ledger_event_counts": {
+    "started": 1,
+    "schemas_resolved": 1,
+    "publish_intent": 4,
+    "broker_ack": 4,
+    "warehouse_stored": 4,
+    "commit_intent": 4,
+    "offset_committed": 4,
+    "journey_reconciled": 1
+  },
+  "receipt_originals": "kaas-demo/kaas-r2-native-evidence /orders-warehouse/owfix1-20261204-115639",
+  "workspace_export": "/home/gunger/Projects/kaas-solution/docs/demos/orders-warehouse-owfix1-2026-12-04/export",
+  "originals_direct_reread_after_exit": false,
+  "export_source": "exact base64 frames read by container from fsynced files; decoded locally with hashes",
+  "job_suspended_after_retry": true,
+  "no_kafka_config_or_quota_changes": true,
+  "scope": "Four synthetic OrderCreatedv1 events; not production acceptance, capacity, long continuity or exactly-once business database proof",
+  "image_code_root_cause_disposition": "OW-LIVE-01 corrected and bounded live path passed; original raw cause was suppressed so this does not recover its discarded message",
+  "commit_push": false,
+  "verified_runtime_image_id": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-orders-warehouse@sha256:08dac328512fd6547578ff4ec92c0face4e9363b765f144ed00082cce03883f5",
+  "kaas_demo_status_and_dirty_hashes_preserved": true,
+  "memory_session_closed": true
+}

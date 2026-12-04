@@ -1,0 +1,20 @@
+{
+  "status": "DELIVERED_RUNTIME_STILL_DISABLED",
+  "authority": "Owner instruction: build OW-LIVE-01 correction then run one bounded sandbox retry, 2026-12-04",
+  "token_receipts": [
+    {
+      "role": "orders",
+      "name": "kaas-orders-warehouse-orders-registry-token",
+      "uid": "e87b1dda-7add-440a-84d9-2619f94f37e3",
+      "expires_utc": "2026-12-04T12:01:46+00:00"
+    },
+    {
+      "role": "warehouse",
+      "name": "kaas-orders-warehouse-warehouse-registry-token",
+      "uid": "cfc5a759-04fd-4ede-89df-5888f8042675",
+      "expires_utc": "2026-12-04T12:01:48+00:00"
+    }
+  ],
+  "ca_sha256": "a7a521d542ed54c9e5462b8a5d87f8591491b1b8c6506ea87d755b94296426ef",
+  "no_runtime_changes": true
+}

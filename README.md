@@ -35,3 +35,5 @@ The source sandbox handover was accepted with A1–A7. Its scoped client/securit
 [Orders/Warehouse image and disabled runtime package](packaging/orders-warehouse/README.md): build instructions, suspended tenant alternatives and credential/storage/network prerequisites. The [image is built and content-verified](packaging/orders-warehouse/IMAGE-BUILD.md); source templates remain disabled; the single demo attempt is recorded below.
 
 [Orders/Warehouse single demo result](docs/demos/orders-warehouse-2026-12-04/README.md): stopped at consumer initialization before publishing;0events/bytes, offsets unchanged. Partial evidence and screenshots retained; terminal Job suspended, no retry.
+
+**Orders/Warehouse bounded demo passed:** [four schema-aware events reconciled in10seconds](docs/demos/orders-warehouse-owfix1-2026-12-04/README.md),1212valuebytes, offsets6029→6033/lag0. Corrected source, image pins, receipts and screenshots included; both Jobs suspended. The earlier failed attempt remains historical evidence.

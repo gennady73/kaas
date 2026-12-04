@@ -37,7 +37,9 @@ metadata:
   namespace: kaas-demo
   annotations:
     kaas.example.com/deployment-enabled: 'false'
-    kaas.example.com/source-commit: e90777502e715bf99bad1404089c9ef9a9da9a0e
+    kaas.example.com/source-commit: e220547bb9fff790c65ec9bb376ba84c51e5a457
+    kaas.example.com/source-state: local-ow-live01-correction
+    kaas.example.com/source-lock-sha256: 65b6a2015e11ce013f9db44dbcbe4976c0ea73fbc5960a2edb352208fc646700
 spec:
   suspend: true
   backoffLimit: 0
@@ -69,9 +71,10 @@ spec:
         - 1000770000
         seccompProfile:
           type: RuntimeDefault
+        fsGroupChangePolicy: OnRootMismatch
       initContainers:
       - name: prepare-receipt-directory
-        image: image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-orders-warehouse@sha256:634802d8bcaa023c88fca4bcf4f45bbf013b304594475b27dcef60b0a234d83e
+        image: image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-orders-warehouse@sha256:08dac328512fd6547578ff4ec92c0face4e9363b765f144ed00082cce03883f5
         command:
         - /bin/sh
         - -ceu
@@ -112,7 +115,7 @@ spec:
           mountPath: /evidence
       containers:
       - name: orders-warehouse
-        image: image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-orders-warehouse@sha256:634802d8bcaa023c88fca4bcf4f45bbf013b304594475b27dcef60b0a234d83e
+        image: image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-orders-warehouse@sha256:08dac328512fd6547578ff4ec92c0face4e9363b765f144ed00082cce03883f5
         imagePullPolicy: IfNotPresent
         command:
         - /opt/kaas/orders-warehouse

@@ -1,0 +1,8 @@
+=== RUN   TestConsumerSizingAndDeliveryGuards
+--- PASS: TestConsumerSizingAndDeliveryGuards (0.00s)
+=== RUN   TestInitFailureRedactsCausesAndUnknownStage
+--- PASS: TestInitFailureRedactsCausesAndUnknownStage (0.00s)
+=== RUN   TestInitFailureJournalIsSanitized
+--- PASS: TestInitFailureJournalIsSanitized (0.00s)
+PASS
+ok  	kaas.local/orders-warehouse	0.003s
