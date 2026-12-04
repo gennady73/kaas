@@ -1,12 +1,14 @@
 # Orders to Warehouse onboarding and connection worksheet
 
-Worksheet, version 0.13, December 4, 2026. Application owners, the platform owner and operations can use this together to complete the handoff for the existing sandbox. Companion: [customer conversation example](conversation-example.md).
+Worksheet, version 0.14, December 4, 2026. Application owners, the platform owner and operations can use this together to complete the handoff for the existing sandbox. Companion: [customer conversation example](conversation-example.md).
 
 **Review status: Reviewed for the bounded demonstration; deferred items remain open.** User confirmed this status on December 4, 2026. This closes the bounded-demonstration document review and authorizes no new run or environment change.
 
 **Scope SET by user: bounded demonstration only.** Ongoing application workload requirements remain OPEN and deferred; they are not prerequisites for documenting this tested example. Future-use decisions below remain explicit discussion items rather than requirements to extend the demonstration.
 
-**The bounded Orders/Warehouse example is tested and successful:** four events published, decoded, stored as durable receipts and committed in 10 seconds; 1,212 Kafka value bytes, final lag zero. The example runs two logical application roles in one executable. This worksheet reuses its existing tenant-A settings; it requests no new topic, identity, deployment or run.
+**The bounded Orders/Warehouse example is tested and successful.** The earlier recorded demo reconciled four events, 1,212 Kafka value bytes and offsets 6029→6033 in 10 seconds, with lag zero. The later [role-by-role tenant-A run](../../docs/demos/orders-warehouse-demo-20261204-1844/README.md), `demo-20261204-1844`, reconciled four events, **1,180 Kafka value bytes**, offsets **6033→6037** and lag **0** in **11 seconds**. Its report follows the role handoffs and links the journal, four receipts and hashes.
+
+Both runs used two logical application roles in one executable/Pod and the existing tested image. The later run expressly reused its old `DEMO-a-<n>` order IDs; the newer run-specific order-ID source still has not been image-built/run. This worksheet reuses existing tenant-A settings and authorizes no further topic, identity, deployment or run.
 
 Status labels: **SET** = existing repository configuration or documented procedure; **TESTED** = exercised by the successful bounded example; **OPEN** = decision or named handoff still required for ongoing application use. SET values describe the sandbox reference, not a fresh health observation.
 
@@ -116,7 +118,9 @@ The demo stores receipts on existing PVC `kaas-demo/kaas-r2-native-evidence`, un
 
 **SET by user — evidence arrangement for the bounded demonstration:** retain receipts and journals on the existing evidence PVC, with exported copies and hashes in the shared workspace, under the existing minimum seven-day hold. Hold expiry does not authorize deletion. Named custodians, access arrangements and longer-term retention policy remain OPEN. No new storage, evidence service or automation is selected.
 
-The successful example reconciled all four ACKs, receipts and commits, with no missing, duplicate or unresolved records. Recorded offsets advanced from 6029 to 6033. Those offsets are historical outcomes, not inputs for another run. Both demo Jobs remain suspended in the recorded end state, and checked-in runtime templates remain disabled.
+The earlier successful demo reconciled four ACKs/receipts/commits at offsets 6029→6033. The later role-by-role run separately reconciled four ACKs/receipts/commits at **6033→6037**, with no missing, duplicate or unresolved records. Its [journal](../../docs/demos/orders-warehouse-demo-20261204-1844/journey.jsonl), [example receipt](../../docs/demos/orders-warehouse-demo-20261204-1844/demo-20261204-1844-0.warehouse.json) and [hash manifest](../../docs/demos/orders-warehouse-demo-20261204-1844/SHA256SUMS) provide the exported evidence; all four receipts are listed in the [run folder](../../docs/demos/orders-warehouse-demo-20261204-1844/README.md).
+
+For the later run, Platform verified/deleted only the two expired Registry token Secrets and delivered fresh reader tokens, reusing CAs; the new armed maps/Job used a unique run ID. The new Job was started once and suspended after reconciliation; the two earlier Jobs retained their UIDs, resource versions and suspended state. Tokens were left to expire. These are saved run facts, not permission for future replacement/start or a fresh validity/health claim. Historical offsets are not inputs for another run; checked-in runtime templates remain disabled.
 
 Handoff: developers supply client configuration, processing/replay design and telemetry to operations. The tested example is an integration reference; it does not implement a production inventory transaction or automated crash resume.
 
@@ -144,10 +148,10 @@ The bounded-demonstration review is complete. Agreed decisions and remaining def
 4. Credential responsibility split is agreed for the bounded demonstration; named custodians and rotation/revocation procedures remain open. Bounded-demonstration placement and network/trust ownership are agreed; defer ongoing placement, outside-cluster access and credential lifecycle design.
 5. Durable demo receipts, reconciliation before separately authorized retry/replay, evidence retention and telemetry/incident responsibility splits are agreed. Real database, automated recovery, exactly-once business processing and detailed ongoing procedures remain deferred.
 
-**Reviewed for the bounded demonstration; deferred items remain open.** Remaining contacts, operational handoffs and future-use implementation details stay explicitly open. Review completion does not authorize another run, deployment, sync, traffic, credential refresh, environment change or change to `kaas-demo`. Both demo Jobs remain suspended in the recorded end state; no new live-state claim is made.
+**Reviewed for the bounded demonstration; deferred items remain open.** Remaining contacts, operational handoffs and future-use implementation details stay explicitly open. Review completion does not authorize another run, deployment, sync, traffic, credential refresh, environment change or change to `kaas-demo`. The two earlier Jobs and later role-by-role Job are suspended in their recorded end states; no new live-state claim is made.
 
 ## Source and validation record
 
-Prepared from local `kaas` commit `2657bee731158f323bb90549cd9aa683cdcdde8a`: customer guides, operating contract, tenant templates, sandbox Kafka/tenant-A manifests, Orders/Warehouse source and disabled runtime package. Successful example: December 4, 2026; [saved reconciliation](../../docs/demos/orders-warehouse-owfix1-2026-12-04/reconciliation.json). These links support the tested status; historical reports are not onboarding prerequisites.
+Prepared from local `kaas` commit `2657bee731158f323bb90549cd9aa683cdcdde8a`: customer guides, operating contract, tenant templates, sandbox Kafka/tenant-A manifests, Orders/Warehouse source and disabled runtime package. Successful example: December 4, 2026; [saved reconciliation](../../docs/demos/orders-warehouse-owfix1-2026-12-04/reconciliation.json). The later role-by-role result and five exported evidence files plus hashes were published in `kaas` commit `eba60bcd66400661fce1eec11b8a31da9558151e`. Keep its 1,180 bytes/11 seconds/6033→6037 distinct from the earlier 1,212 bytes/10 seconds/6029→6033 result. These links support the tested status; historical reports are not onboarding prerequisites.
 
 Validation: offline source/configuration and saved-result inspection, with local document/link checks. No current health, reachability, Secret validity or free-capacity check is asserted. No new test, environment change or `kaas-demo` change. User authorized Git publication of this worksheet and the conversation example. Unresolved decisions are explicitly marked OPEN above.
