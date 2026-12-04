@@ -1,6 +1,6 @@
 # Orders to Warehouse onboarding and connection worksheet
 
-Working worksheet, version 0.9, December 4, 2026. Application owners, the platform owner and operations can use this together to complete the handoff for the existing sandbox. Companion: [customer conversation example](conversation-example.md).
+Working worksheet, version 0.10, December 4, 2026. Application owners, the platform owner and operations can use this together to complete the handoff for the existing sandbox. Companion: [customer conversation example](conversation-example.md).
 
 **Scope SET by user: bounded demonstration only.** Ongoing application workload requirements remain OPEN and deferred; they are not prerequisites for documenting this tested example. Future-use decisions below remain explicit discussion items rather than requirements to extend the demonstration.
 
@@ -38,7 +38,7 @@ Handoff: the service owner gives both application owners an agreed ownership and
 | Wire format | `kaas-avro-envelope-v1`: JSON containing schema group/artifact/version/hash plus base64 Avro payload. The entire envelope is the Kafka value. | **TESTED and SET by user — retain for the Orders/Warehouse example.** Standard serializer migration remains a separate design decision. |
 | Schema lookup | Each role independently retrieves and checks exact v1 content at startup. No auto-registration or `latest` lookup. | TESTED. Registry validates schema publication; application code validates event content. |
 | Warehouse effect | Exclusive per-event JSON receipt, file and directory sync, then explicit next-offset commit. | **TESTED and SET by user for the bounded demonstration.** Real Warehouse database, automated recovery and exactly-once business processing remain separate design decisions. |
-| Ordering and concurrency | One partition; example manually assigns partition 0 and requires exclusive, inactive, caught-up group use. | SET/TESTED. **OPEN — partition key, processing concurrency and ordering requirements for ongoing applications.** |
+| Ordering and concurrency | Retain a single consumer and single partition for the bounded demonstration. Manually assign partition 0 and require exclusive use of an inactive, caught-up group. | **TESTED and SET by user for the bounded demonstration. OPEN/deferred — ongoing partitioning, subscriptions, rebalances and scaling design.** |
 
 Definition: [order-created-v1.avsc](../../examples/orders-warehouse/order-created-v1.avsc). Implementation: [main.go](../../examples/orders-warehouse/main.go).
 
@@ -101,7 +101,7 @@ Handoff: platform gives developers a reviewed settings document and access to on
 |---|---|---|
 | Producer delivery | Retain `acks=all`, disabled producer idempotence, zero native retries and one application send per event. Errors or ambiguous acknowledgements require reconciliation before a separately authorized retry. | **TESTED and SET by user for the bounded demonstration. OPEN/deferred — ongoing buffering, retry and idempotence design.** These controlled-demo settings are not general production recommendations. |
 | Consumer progress | Auto-commit/store disabled; decode and persist receipt before committing next offset. Unexpected data stops processing. | **OPEN — failed-record handling, deduplication and safe replay/resume with the actual Warehouse store.** |
-| Reconnect / concurrency | Controlled short-lived, exclusive one-partition example. | **OPEN — long-running subscriptions, rebalances, reconnect/backoff and scaling design.** |
+| Reconnect / concurrency | Retain the tested short-lived, exclusive single-consumer/single-partition arrangement for the bounded demonstration; no subscription-based group balancing or concurrent consumers are demonstrated. | **SET by user for bounded scope. OPEN/deferred — ongoing partitioning, subscriptions, rebalances, reconnect/backoff and scaling design.** |
 | Processing visibility | Local journal links intent, ACK, receipt and commit to stable event IDs. Application teams provide sanitized journal, receipts, errors and offset context. Operations combines application evidence with service-health observations and coordinates investigation; Platform supplies relevant configuration, access and infrastructure findings. | **SET by user for the bounded demonstration.** Retain existing evidence locations. **OPEN — named custodians, access arrangements and longer-term telemetry design.** |
 
 The immutable tested image reference is:
@@ -140,7 +140,7 @@ Complete these decisions in order; the roles above remain responsible for their 
 4. Credential responsibility split is agreed for the bounded demonstration; named custodians and rotation/revocation procedures remain open. Bounded-demonstration placement and network/trust ownership are agreed; defer ongoing placement, outside-cluster access and credential lifecycle design.
 5. Agree Warehouse persistence, retry/replay, telemetry and incident procedures.
 
-The next discussion decision is retention of tested consumer assignment and concurrency for the bounded demonstration; ongoing subscriptions, rebalances and scaling remain deferred. Remaining contacts and future-use implementation details can stay explicitly open. No rerun is required to accept the example as tested. This worksheet grants no deployment, sync, traffic or credential-refresh authority.
+The next discussion decision is whether to retain the existing demonstration evidence-retention arrangement, while named custodians and access arrangements remain open. Remaining contacts and future-use implementation details can stay explicitly open. No rerun is required to accept the example as tested. This worksheet grants no deployment, sync, traffic or credential-refresh authority.
 
 ## Source and validation record
 
