@@ -42,4 +42,6 @@ The source sandbox handover was accepted with A1–A7. Its scoped client/securit
 
 **Orders/Warehouse bounded demo passed:** [four schema-aware events reconciled in10seconds](docs/demos/orders-warehouse-owfix1-2026-12-04/README.md),1212valuebytes, offsets6029→6033/lag0. Corrected source, image pins, receipts and screenshots included; both Jobs suspended. The earlier failed attempt remains historical evidence.
 
+**Role-by-role demo passed:** [tenant-A result, journal, four receipts and evidence hashes](docs/demos/orders-warehouse-demo-20261204-1844/README.md) for `demo-20261204-1844`: four events, 1,180 value bytes, offsets 6033→6037, lag 0, in 11 seconds. The new Job was suspended after completion; the tested image was reused without rebuilding.
+
 [Presenter guide](docs/presentations/kaas-tenant-walkthrough-2026-12-02/presenter-guide.md): explain the tenant journey, operating contract and successful demo using the recorded screenshots. The [updated PowerPoint](docs/presentations/kaas-tenant-walkthrough-2026-12-02/kaas-tenant-walkthrough-revised.pptx) follows the successful journey with the actual demo screenshots and results.
