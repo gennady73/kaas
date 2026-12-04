@@ -4,9 +4,9 @@
 
 ## Recorded result and current source
 
-The corrected bounded sandbox demo passed: four events, 1,212 Kafka value bytes, 10 seconds, offsets 6029→6033, final lag zero and no missing, duplicate or unresolved records. [Results, reconciliation and screenshots](../../docs/demos/orders-warehouse-owfix1-2026-12-04/README.md) preserve that outcome. Both demo Jobs are suspended in the recorded end state; no fresh live-state claim is made.
+The earlier corrected sandbox demo passed with four events, 1,212 Kafka value bytes, 10 seconds, offsets 6029→6033, lag zero and no missing, duplicate or unresolved records. Its [results, reconciliation and screenshots](../../docs/demos/orders-warehouse-owfix1-2026-12-04/README.md) remain unchanged. The later [role-by-role tenant-A run](../../docs/demos/orders-warehouse-demo-20261204-1844/README.md), `demo-20261204-1844`, separately passed with **four events, 1,180 value bytes, 11 seconds, offsets 6033→6037 and lag zero**. The two earlier Jobs and later role-by-role Job are suspended in their recorded end states; no fresh live-state claim is made.
 
-Current source generates order IDs as `DEMO-<tenant>-<runId>-<sequence>`, with unique run IDs so separate runs represent new orders. Event IDs remain run-ID plus sequence. This source update compiled offline but has not been executed or built into an image. The recorded successful image and receipts used tenant/sequence-only order IDs. Existing image pins/results remain unchanged: do not use the old image expecting the new order-ID behavior.
+Current source generates order IDs as `DEMO-<tenant>-<runId>-<sequence>`, with unique run IDs so separate runs represent new orders. Event IDs remain run-ID plus sequence. This source update compiled offline but has not been executed or built into an image. Both successful runs reused the tested image and its expressly accepted tenant/sequence-only `DEMO-a-<n>` order IDs; neither exercised the current source format. Existing image pins/results remain unchanged: do not use the old image expecting the new order-ID behavior.
 
 The immutable reference for the recorded successful image, retained in disabled templates, is:
 
@@ -52,6 +52,16 @@ Orders owns event meaning: it successfully saved a new order and accepted it for
 Retain the bounded producer settings (`acks=all`, idempotence disabled, zero native retries, one send/event) and one consumer manually assigned to partition 0 with exclusive inactive/caught-up group use. Sync a durable JSON receipt before explicit offset commit. These are controlled-demo settings, not general production recommendations. Real Warehouse database, automated recovery, exactly-once business processing, ongoing workload/buffering/scaling and standard serializer migration remain separate design decisions.
 
 The envelope is four records, each full Kafka value at most 4,096 bytes and at most 16 KiB total value bytes, excluding keys and protocol/TLS/replication overhead. Process bounds are 240 seconds cooperative/285 seconds hard exit; Job deadline is 295 seconds within the maximum 300-second client-test envelope. Main-container request is 100m CPU/256 MiB and limit 500m/512 MiB; init-container resources are separate. These settings are not ongoing capacity evidence.
+
+## Recorded role-by-role package use and evidence
+
+The [run report](../../docs/demos/orders-warehouse-demo-20261204-1844/README.md) records reuse of the approval template and exact tested image above under one-run authority, without rebuilding. Platform verified readiness and group Empty/committed=end 6033, replaced only two verified-expired Registry token Secrets through the delivery helper, and reused CAs. Developers checked schema/hash, topic/group and mounted references in uniquely named armed ConfigMaps; Operations started one new Job. No shipped template, historical source lock or existing GitOps owner was modified.
+
+The [journal](../../docs/demos/orders-warehouse-demo-20261204-1844/journey.jsonl), [first receipt](../../docs/demos/orders-warehouse-demo-20261204-1844/demo-20261204-1844-0.warehouse.json), other receipts in the [evidence folder](../../docs/demos/orders-warehouse-demo-20261204-1844/) and [SHA256SUMS](../../docs/demos/orders-warehouse-demo-20261204-1844/SHA256SUMS) support four ACKs, durable receipts and explicit commits. Job start/completion were `2026-12-04T16:47:02Z` / `2026-12-04T16:47:13Z`; client exit zero, final group Empty/members zero/end=commit 6037/lag zero, with no missing, duplicate or unresolved records. This 1,180-byte result is separate from the earlier 1,212-byte result; the 16 KiB ceiling is unchanged.
+
+Platform suspended only `kaas-orders-warehouse-demo-20261204-1844` after reconciliation. Earlier Job UIDs/resource versions/suspension were unchanged; tokens were left to expire. No Kafka/topic/user/ACL/quota, Argo, Keycloak or Registry configuration change or offset reset occurred. Originals remain under `/orders-warehouse/demo-20261204-1844` on the existing evidence PVC, with committed exports/hashes and a shared-workspace copy. Export used bounded Pod-log frames from synced files, without an independent post-exit remount/readback.
+
+The report records completed delivery/runtime actions rather than pending instructions or general token-replacement authority. Historical offsets, readiness and token status are not future-run inputs or current health/validity claims. Checked-in templates remain disabled; any new image build or run still needs the separate scope and handoffs below.
 
 ## Future build and execution handoff
 
