@@ -1,6 +1,8 @@
 # Orders to Warehouse onboarding and connection worksheet
 
-Working worksheet, version 0.3, December 4, 2026. Application owners, the platform owner and operations can use this together to complete the handoff for the existing sandbox. Companion: [customer conversation example](conversation-example.md).
+Working worksheet, version 0.4, December 4, 2026. Application owners, the platform owner and operations can use this together to complete the handoff for the existing sandbox. Companion: [customer conversation example](conversation-example.md).
+
+**Scope SET by user: bounded demonstration only.** Ongoing application workload requirements remain OPEN and deferred; they are not prerequisites for documenting this tested example. Future-use decisions below remain explicit discussion items rather than requirements to extend the demonstration.
 
 **The bounded Orders/Warehouse example is tested and successful:** four events published, decoded, stored as durable receipts and committed in 10 seconds; 1,212 Kafka value bytes, final lag zero. The example runs two logical application roles in one executable. This worksheet reuses its existing tenant-A settings; it requests no new topic, identity, deployment or run.
 
@@ -33,7 +35,7 @@ Handoff: the service owner gives both application owners an agreed ownership and
 | Registry reference | Group `orders-warehouse-sandbox`, artifact `order-created`, version `1`. | SET and TESTED. |
 | Schema content pin | `f08db9122ec7daca094ec164403f1611af554a792779922f326ff43a36084c50` | TESTED. Go JSON decode/re-encode hash; not Avro parsing canonical form. |
 | Artifact rules | FULL validity; BACKWARD compatibility. | SET. Orders owns event meaning and semantic changes; Warehouse review is required for changes affecting consumption. **OPEN — coordinated rollout/replay procedure.** |
-| Wire format | `kaas-avro-envelope-v1`: JSON containing schema group/artifact/version/hash plus base64 Avro payload. The entire envelope is the Kafka value. | TESTED. Use this exact format for this example; a standard SerDes requires a separately agreed wire-format change. |
+| Wire format | `kaas-avro-envelope-v1`: JSON containing schema group/artifact/version/hash plus base64 Avro payload. The entire envelope is the Kafka value. | **TESTED and SET by user — retain for the Orders/Warehouse example.** Standard serializer migration remains a separate design decision. |
 | Schema lookup | Each role independently retrieves and checks exact v1 content at startup. No auto-registration or `latest` lookup. | TESTED. Registry validates schema publication; application code validates event content. |
 | Warehouse effect | Exclusive per-event JSON receipt, file and directory sync, then explicit next-offset commit. | TESTED. **OPEN — actual Warehouse business store, deduplication and transaction boundary.** |
 | Ordering and concurrency | One partition; example manually assigns partition 0 and requires exclusive, inactive, caught-up group use. | SET/TESTED. **OPEN — partition key, processing concurrency and ordering requirements for ongoing applications.** |
@@ -61,7 +63,7 @@ Handoff: Orders, Warehouse and the domain owner approve the event meaning and wi
 | Producer quota fields | Producer byte rate `65536`, consumer byte rate `65536`, request percentage `5`. | Preserve existing principal settings; not a tenant-global rate guarantee. |
 | Consumer quota fields | Producer byte rate `65536`, consumer byte rate `262144`, request percentage `5`. | Same boundary; do not infer application throughput from configured quotas. |
 
-**OPEN — application owners supply expected traffic/activity, maximum serialized value size, tolerable processing delay and peak/concurrent envelope.** The tested example used four 303-byte values. Its bounded ceiling is four values totaling at most 16 KiB; the broader sandbox guide describes an up-to-2 MiB original-value envelope. Neither sets a business workload requirement. The example producer itself has a 65,536-byte client ceiling and is not configured to exercise 2 MiB values.
+**SET by user — retain the bounded demonstration scope. OPEN and deferred — ongoing traffic/activity, maximum serialized value size, tolerable processing delay and peak/concurrent envelope.** The tested example used four 303-byte values. Its bounded ceiling is four values totaling at most 16 KiB, within a 295-second Job deadline and maximum 300-second client-test envelope; the broader sandbox guide describes an up-to-2 MiB original-value envelope. Neither sets a business workload requirement. The example producer itself has a 65,536-byte client ceiling and is not configured to exercise 2 MiB values. The existing one-partition tenant-A bundle is the demonstration reference; ongoing sizing and suitability remain open.
 
 For a new stream, the application team submits [request.yaml.template](../../tenants/template/request.yaml.template); platform fills partitions, groups, ACLs, quotas and placement as needed using the [topic](../../tenants/template/topic.yaml.template) and [user](../../tenants/template/user.yaml.template) templates. This is a manual PR/review procedure, without a provisioning portal. The present example reuses the existing bundle.
 
@@ -82,11 +84,14 @@ All object references below are names and paths, never credential values. Mount 
 | Registry CA | ConfigMap `kaas-orders-warehouse-registry-ca`, key `ca.crt` → `/credentials/registry-ca/ca.crt`, in `kaas-demo` | Runtime template supplies this explicit path; standalone disabled JSON leaves the override empty. Use explicit approved trust in the completed handoff. |
 | Orders Registry token | Secret `kaas-orders-warehouse-orders-registry-token`, key `token` → `/credentials/registry-orders/token`, in `kaas-demo` | Two separately issued demo tokens use the same existing `c5-reader` identity with read role/API audience; they are not independent tenant identities. |
 | Warehouse Registry token | Secret `kaas-orders-warehouse-warehouse-registry-token`, key `token` → `/credentials/registry-warehouse/token`, in `kaas-demo` | Same boundary. Short-lived tokens used at startup. |
-| Network placement | Kafka internal listener permits namespace peers `kaas-kafka` and `kaas-demo`; Registry-route access also needs the approved network path. | SET. **OPEN — ongoing application placement and network owner.** An arbitrary namespace/external host is not already enabled. |
+| Network placement | Retain both logical roles in one Pod in `kaas-demo`, using Kafka’s internal TLS endpoint, the Registry HTTPS route and existing approved network paths. Kafka internal listener permits namespace peers `kaas-kafka` and `kaas-demo`. | **SET by user for the bounded demonstration.** Ongoing application placement and outside-cluster access remain separate decisions. |
+| Network and trust ownership | Platform owner owns network reachability, policy and certificate/trust configuration. Application teams use supplied endpoints and trust settings. Operations coordinates connectivity or certificate incidents with Platform. | **SET by user for the bounded demonstration.** No new access or resource change is authorized by this assignment. |
 
 The bounded example used just-in-time Registry token delivery. Observed token lifetime was 300 seconds; delivery preparation targets at least 240 seconds remaining. No automatic refresh loop is implemented. Kafka SCRAM credentials and Registry OIDC tokens are independent; Registry permission does not grant Kafka access.
 
-**OPEN — name the credential custodian and approved retrieval/delivery method, renewal/rotation/revocation procedure, and application behavior on expiry or trust changes.** Define a supported noninteractive identity flow if ongoing applications require one; none is invented here. Existing Secret names do not establish current token validity.
+**SET by user — credential responsibility for the bounded demonstration:** Platform owner owns controlled credential/trust delivery and any authorized renewal or replacement. Orders/Warehouse application teams use the supplied references, protect credentials and report access failures. Operations coordinates access-failure investigation with Platform. This responsibility split grants no credential access or change authority.
+
+**OPEN — named custodians, detailed rotation/revocation procedures and the documented approved retrieval/delivery method; ongoing application behavior on expiry or trust changes is deferred.** Define a supported noninteractive identity flow if ongoing applications require one; none is invented here. Existing Secret names do not establish current token validity.
 
 Handoff: platform gives developers a reviewed settings document and access to only their approved secret references. Developers acknowledge trust, expiry and reconnect requirements without copying credentials into Git.
 
@@ -130,12 +135,12 @@ Current service monitoring includes exporter collection, PodMonitor and recordin
 Complete these decisions in order; the roles above remain responsible for their parts:
 
 1. Role ownership is agreed above; assign contacts, support hours, backup, escalation and the request/approval route.
-2. Event meaning, ID/time rules and correction/cancellation principles are agreed above. Confirm acceptance of the existing v1 wire contract; ID format/generator and correction/cancellation implementation details remain open.
-3. Agree ongoing workload/latency/retention needs and whether the existing one-partition tenant-A bundle is appropriate.
-4. Complete credential lifecycle, application placement and network/trust ownership.
+2. Event meaning, ID/time rules, correction/cancellation principles and the existing v1 wire contract for this example are agreed above. ID format/generator, correction/cancellation implementation details and any standard serializer migration remain open.
+3. Bounded demonstration scope is agreed. Defer ongoing workload/latency/retention requirements and assessment of the existing one-partition tenant-A bundle for ongoing use.
+4. Credential responsibility split is agreed for the bounded demonstration; named custodians and rotation/revocation procedures remain open. Bounded-demonstration placement and network/trust ownership are agreed; defer ongoing placement, outside-cluster access and credential lifecycle design.
 5. Agree Warehouse persistence, retry/replay, telemetry and incident procedures.
 
-The next discussion decision is acceptance of the existing v1 wire contract for this example. Remaining contacts and implementation details can stay explicitly open. No rerun is required to accept the example as tested. This worksheet grants no deployment, sync, traffic or credential-refresh authority.
+The next discussion decision is Warehouse persistence and retry/replay behavior for the bounded demonstration. Remaining contacts and future-use implementation details can stay explicitly open. No rerun is required to accept the example as tested. This worksheet grants no deployment, sync, traffic or credential-refresh authority.
 
 ## Source and validation record
 
