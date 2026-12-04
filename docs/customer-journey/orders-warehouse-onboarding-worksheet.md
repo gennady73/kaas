@@ -1,6 +1,6 @@
 # Orders to Warehouse onboarding and connection worksheet
 
-Working worksheet, version 0.5, December 4, 2026. Application owners, the platform owner and operations can use this together to complete the handoff for the existing sandbox. Companion: [customer conversation example](conversation-example.md).
+Working worksheet, version 0.6, December 4, 2026. Application owners, the platform owner and operations can use this together to complete the handoff for the existing sandbox. Companion: [customer conversation example](conversation-example.md).
 
 **Scope SET by user: bounded demonstration only.** Ongoing application workload requirements remain OPEN and deferred; they are not prerequisites for documenting this tested example. Future-use decisions below remain explicit discussion items rather than requirements to extend the demonstration.
 
@@ -102,7 +102,7 @@ Handoff: platform gives developers a reviewed settings document and access to on
 | Producer delivery | `acks=all`, idempotence disabled, native retries zero; one application send per event. Stop and reconcile ambiguous outcomes. | **OPEN — durable outgoing buffer, retry/idempotence policy and ambiguous-ACK reconciliation.** The user guide's generic idempotence recommendation differs from the deliberately bounded demo. |
 | Consumer progress | Auto-commit/store disabled; decode and persist receipt before committing next offset. Unexpected data stops processing. | **OPEN — failed-record handling, deduplication and safe replay/resume with the actual Warehouse store.** |
 | Reconnect / concurrency | Controlled short-lived, exclusive one-partition example. | **OPEN — long-running subscriptions, rebalances, reconnect/backoff and scaling design.** |
-| Processing visibility | Local journal links intent, ACK, receipt and commit to stable event IDs. | **OPEN — application metrics/log destination, retention and operator access.** |
+| Processing visibility | Local journal links intent, ACK, receipt and commit to stable event IDs. Application teams provide sanitized journal, receipts, errors and offset context. Operations combines application evidence with service-health observations and coordinates investigation; Platform supplies relevant configuration, access and infrastructure findings. | **SET by user for the bounded demonstration.** Retain existing evidence locations. **OPEN — named custodians, access arrangements and longer-term telemetry design.** |
 
 The immutable tested image reference is:
 
@@ -120,7 +120,7 @@ Handoff: developers supply client configuration, processing/replay design and te
 
 | Situation | Application action | Platform / operations action | Decision to complete |
 |---|---|---|---|
-| Normal operation | Observe send failures, durable processing, lag and oldest unread age. | Observe broker/KRaft availability, ISR, offline partitions, resource/storage pressure, Registry/database health and certificate expiry. | **OPEN — dashboard/query access and client telemetry ownership.** |
+| Normal operation | Observe send failures, durable processing, lag and oldest unread age. | Observe broker/KRaft availability, ISR, offline partitions, resource/storage pressure, Registry/database health and certificate expiry. | Application evidence ownership is agreed above for the bounded demonstration. **OPEN — named custodians, dashboard/query and evidence access arrangements, longer-term telemetry design.** |
 | Lag or throttling grows | Bound buffering/retries; report topic/group, impact and remaining replay margin. | Review quotas, resource health and retention exposure; coordinate admission or reviewed changes. | **OPEN — thresholds and action owners based on the agreed workload.** |
 | Schema changes | Orders owns `OrderCreated`; Warehouse review is required for changes affecting consumption. Agree version and rollout/replay compatibility. | Authorized writer publishes reviewed artifact version/rules; platform operates Registry access and persistence. | Owner/reviewer roles SET by user. **OPEN — contacts and rollout procedure.** |
 | Topic/access/quota changes | Submit a reviewed Git request with impact and desired settings. | Authorized owner reviews diff, pins commit and manually syncs the existing owning Application. | **OPEN — named approver and maintenance/change route.** |
@@ -140,7 +140,7 @@ Complete these decisions in order; the roles above remain responsible for their 
 4. Credential responsibility split is agreed for the bounded demonstration; named custodians and rotation/revocation procedures remain open. Bounded-demonstration placement and network/trust ownership are agreed; defer ongoing placement, outside-cluster access and credential lifecycle design.
 5. Agree Warehouse persistence, retry/replay, telemetry and incident procedures.
 
-The next discussion decision is telemetry and incident-evidence handoff for the bounded demonstration. Remaining contacts and future-use implementation details can stay explicitly open. No rerun is required to accept the example as tested. This worksheet grants no deployment, sync, traffic or credential-refresh authority.
+The next discussion decision is schema-change coordination for the bounded example. Remaining contacts and future-use implementation details can stay explicitly open. No rerun is required to accept the example as tested. This worksheet grants no deployment, sync, traffic or credential-refresh authority.
 
 ## Source and validation record
 
