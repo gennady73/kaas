@@ -1,6 +1,6 @@
 # Orders to Warehouse onboarding and connection worksheet
 
-Working worksheet, version 0.10, December 4, 2026. Application owners, the platform owner and operations can use this together to complete the handoff for the existing sandbox. Companion: [customer conversation example](conversation-example.md).
+Working worksheet, version 0.11, December 4, 2026. Application owners, the platform owner and operations can use this together to complete the handoff for the existing sandbox. Companion: [customer conversation example](conversation-example.md).
 
 **Scope SET by user: bounded demonstration only.** Ongoing application workload requirements remain OPEN and deferred; they are not prerequisites for documenting this tested example. Future-use decisions below remain explicit discussion items rather than requirements to extend the demonstration.
 
@@ -112,6 +112,8 @@ image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-orders-warehouse
 
 The demo stores receipts on existing PVC `kaas-demo/kaas-r2-native-evidence`, under an isolated Orders/Warehouse directory mounted at `/evidence/orders-warehouse`. **SET by user — retain durable JSON receipts as the bounded demonstration’s Warehouse processing result.** Preserve partial receipts, journal and offset evidence after an interruption. Application owners reconcile outcomes, coordinated by Operations, before any separately authorized retry or replay. Do not reuse a completed run directory or overwrite receipts. Real Warehouse database, automated recovery and exactly-once business processing remain separate design decisions.
 
+**SET by user — evidence arrangement for the bounded demonstration:** retain receipts and journals on the existing evidence PVC, with exported copies and hashes in the shared workspace, under the existing minimum seven-day hold. Hold expiry does not authorize deletion. Named custodians, access arrangements and longer-term retention policy remain OPEN. No new storage, evidence service or automation is selected.
+
 The successful example reconciled all four ACKs, receipts and commits, with no missing, duplicate or unresolved records. Recorded offsets advanced from 6029 to 6033. Those offsets are historical outcomes, not inputs for another run. Both demo Jobs remain suspended in the recorded end state, and checked-in runtime templates remain disabled.
 
 Handoff: developers supply client configuration, processing/replay design and telemetry to operations. The tested example is an integration reference; it does not implement a production inventory transaction or automated crash resume.
@@ -140,7 +142,7 @@ Complete these decisions in order; the roles above remain responsible for their 
 4. Credential responsibility split is agreed for the bounded demonstration; named custodians and rotation/revocation procedures remain open. Bounded-demonstration placement and network/trust ownership are agreed; defer ongoing placement, outside-cluster access and credential lifecycle design.
 5. Agree Warehouse persistence, retry/replay, telemetry and incident procedures.
 
-The next discussion decision is whether to retain the existing demonstration evidence-retention arrangement, while named custodians and access arrangements remain open. Remaining contacts and future-use implementation details can stay explicitly open. No rerun is required to accept the example as tested. This worksheet grants no deployment, sync, traffic or credential-refresh authority.
+The next discussion decision is whether to close the bounded-demonstration worksheet review with the agreed reference behavior and explicitly deferred items below. Review closure would not authorize execution or resolve the remaining operational handoffs. Remaining contacts and future-use implementation details can stay explicitly open. No rerun is required to accept the example as tested. This worksheet grants no deployment, sync, traffic or credential-refresh authority.
 
 ## Source and validation record
 
