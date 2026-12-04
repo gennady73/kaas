@@ -2,7 +2,9 @@
 
 Operate the existing KaaS service using the responsibility split in the [reviewed Orders/Warehouse worksheet](customer-journey/orders-warehouse-onboarding-worksheet.md) and [conversation example](customer-journey/conversation-example.md). The worksheet is **Reviewed for the bounded demonstration; deferred items remain open.** This guide describes observation, handoffs and controlled procedures; it authorizes no new run, sync, credential operation or environment change.
 
-The Orders/Warehouse example passed its bounded sandbox demonstration: four events, 1,212 Kafka value bytes, 10 seconds and final lag zero. It uses two logical roles in one executable/Pod, with durable JSON receipts as the Warehouse result. Both demo Jobs are suspended in the recorded end state and checked-in templates remain disabled. These are recorded outcomes, not a fresh health assessment. Ongoing workload, real database, automated recovery and broader production qualification remain separate work.
+The earlier Orders/Warehouse bounded demo reconciled four events, 1,212 Kafka value bytes, 10 seconds and offsets 6029→6033, with lag zero. The later [role-by-role tenant-A run](demos/orders-warehouse-demo-20261204-1844/README.md), `demo-20261204-1844`, separately reconciled **four events, 1,180 value bytes, 11 seconds and offsets 6033→6037**, with lag zero. Both use two logical roles in one executable/Pod and durable JSON receipts as the Warehouse result.
+
+The two earlier Jobs and the later role-by-role Job are suspended in their recorded end states; checked-in templates remain disabled. These are saved outcomes, not a fresh health assessment. The later run reused the specified tested image and its accepted `DEMO-a-<n>` order IDs; the newer run-specific order-ID source still has not been image-built/run. Ongoing workload, real database, automated recovery and broader production qualification remain separate work.
 
 ## Ownership and handoffs
 
@@ -49,6 +51,14 @@ The producer uses `acks=all`, idempotence disabled, zero native retries and one 
 
 The demo ceiling is four events totaling at most 16 KiB of Kafka values, within a 295-second Job deadline and maximum 300-second client-test envelope. A successful four-event result is not ongoing capacity evidence. No rerun, unsuspension, offset reset, new consumer or credential refresh follows from reading this guide.
 
+### Recorded role-by-role handoff
+
+The [run report](demos/orders-warehouse-demo-20261204-1844/README.md) follows the acting roles from readiness to suspension. Platform verified readiness and Empty/caught-up group state at offset 6033, replaced only the two verified-expired Registry token Secrets through the delivery helper, and reused CAs. Developers checked the schema pin, topic/group and mounted references for the unique run configuration. Operations started the new Job once; Orders published and Warehouse synced receipts before explicit commits.
+
+The [journal](demos/orders-warehouse-demo-20261204-1844/journey.jsonl) records four publication intents, broker ACKs, durable stores and offset commits, followed by reconciliation. The [first receipt](demos/orders-warehouse-demo-20261204-1844/demo-20261204-1844-0.warehouse.json) links its event/order/schema/hash to offset 6033; next commits progressed through 6037. All four receipts are available in the [evidence folder](demos/orders-warehouse-demo-20261204-1844/), and [SHA256SUMS](demos/orders-warehouse-demo-20261204-1844/SHA256SUMS) covers the five exported files. Job start/completion were `2026-12-04T16:47:02Z` / `2026-12-04T16:47:13Z`; client exit was zero, final group Empty/members zero/end=commit 6037/lag zero, with no missing, duplicate or unresolved records.
+
+After reconciliation, Platform suspended `kaas-orders-warehouse-demo-20261204-1844`. The two earlier Jobs retained their UIDs, resource versions and suspended state; tokens were left to expire. No Kafka/topic/user/ACL/quota, Argo, Keycloak or Registry configuration change, offset reset or image rebuild occurred. These recorded actions do not authorize future token replacement/start or establish current credential validity, component health or recording-rule coverage. Historical offsets are not another run's baseline.
+
 ## Incident and recovery
 
 1. **Operations establishes impact.** Record time range, business impact, topic/group/schema and remaining retention margin; coordinate a hold on unrelated promotion. Application teams supply sanitized errors, event IDs, ACK/receipt/commit context and offset observations. Never include passwords or bearer tokens.
@@ -72,6 +82,8 @@ Keep operator InstallPlans/manual upgrades under explicit approval. Verify insta
 ## Evidence retention backup and retirement
 
 Retain demo journals and receipts on the existing `kaas-demo/kaas-r2-native-evidence` PVC, with exported copies and hashes in the shared workspace, under the minimum seven-day hold. Expiry grants no deletion authority. Named custodians, access arrangements and longer-term evidence/telemetry retention remain open. Preserve existing locations; no new storage, evidence service or automation is selected.
+
+For the role-by-role run, originals remain under `/orders-warehouse/demo-20261204-1844` on that PVC; [committed exports and hashes](demos/orders-warehouse-demo-20261204-1844/README.md#evidence) are also available in the repository and shared workspace. Export used bounded Pod-log frames emitted from synced files, without an independent post-exit PVC remount/readback. Keep that evidence boundary explicit when using the result.
 
 Retained Kafka claims and the database PVC are not independent backups. Before ongoing production use, establish inherited infrastructure evidence and appropriate Registry/PostgreSQL/identity backup-and-restore ownership and procedures. Workspace exports support the agreed demo custody arrangement; do not treat them as an independently verified failure-domain backup.
 
