@@ -1,6 +1,8 @@
 # Orders to Warehouse onboarding and connection worksheet
 
-Working worksheet, version 0.11, December 4, 2026. Application owners, the platform owner and operations can use this together to complete the handoff for the existing sandbox. Companion: [customer conversation example](conversation-example.md).
+Worksheet, version 0.12, December 4, 2026. Application owners, the platform owner and operations can use this together to complete the handoff for the existing sandbox. Companion: [customer conversation example](conversation-example.md).
+
+**Review status: Reviewed for the bounded demonstration; deferred items remain open.** User confirmed this status on December 4, 2026. This closes the bounded-demonstration document review and authorizes no new run or environment change.
 
 **Scope SET by user: bounded demonstration only.** Ongoing application workload requirements remain OPEN and deferred; they are not prerequisites for documenting this tested example. Future-use decisions below remain explicit discussion items rather than requirements to extend the demonstration.
 
@@ -134,15 +136,15 @@ Current service monitoring includes exporter collection, PodMonitor and recordin
 
 ## 7 Review and next handoff
 
-Complete these decisions in order; the roles above remain responsible for their parts:
+The bounded-demonstration review is complete. Agreed decisions and remaining deferred handoffs are summarized below; the roles above retain responsibility for their parts:
 
 1. Role ownership is agreed above; assign contacts, support hours, backup, escalation and the request/approval route.
 2. Event meaning, ID/time rules, correction/cancellation principles and the existing v1 wire contract for this example are agreed above. Ongoing ID format/generator, correction/cancellation implementation details and any standard serializer migration remain open; tested bounded-demo identifier generation with unique run IDs is agreed.
 3. Bounded demonstration scope is agreed. Defer ongoing workload/latency/retention requirements and assessment of the existing one-partition tenant-A bundle for ongoing use.
 4. Credential responsibility split is agreed for the bounded demonstration; named custodians and rotation/revocation procedures remain open. Bounded-demonstration placement and network/trust ownership are agreed; defer ongoing placement, outside-cluster access and credential lifecycle design.
-5. Agree Warehouse persistence, retry/replay, telemetry and incident procedures.
+5. Durable demo receipts, reconciliation before separately authorized retry/replay, evidence retention and telemetry/incident responsibility splits are agreed. Real database, automated recovery, exactly-once business processing and detailed ongoing procedures remain deferred.
 
-The next discussion decision is whether to close the bounded-demonstration worksheet review with the agreed reference behavior and explicitly deferred items below. Review closure would not authorize execution or resolve the remaining operational handoffs. Remaining contacts and future-use implementation details can stay explicitly open. No rerun is required to accept the example as tested. This worksheet grants no deployment, sync, traffic or credential-refresh authority.
+**Reviewed for the bounded demonstration; deferred items remain open.** Remaining contacts, operational handoffs and future-use implementation details stay explicitly open. Review completion does not authorize another run, deployment, sync, traffic, credential refresh, environment change or change to `kaas-demo`. Both demo Jobs remain suspended in the recorded end state; no new live-state claim is made.
 
 ## Source and validation record
 
