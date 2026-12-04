@@ -1,6 +1,6 @@
 # Orders to Warehouse onboarding and connection worksheet
 
-Working worksheet, version 0.2, December 4, 2026. Application owners, the platform owner and operations can use this together to complete the handoff for the existing sandbox. Companion: [customer conversation example](conversation-example.md).
+Working worksheet, version 0.3, December 4, 2026. Application owners, the platform owner and operations can use this together to complete the handoff for the existing sandbox. Companion: [customer conversation example](conversation-example.md).
 
 **The bounded Orders/Warehouse example is tested and successful:** four events published, decoded, stored as durable receipts and committed in 10 seconds; 1,212 Kafka value bytes, final lag zero. The example runs two logical application roles in one executable. This worksheet reuses its existing tenant-A settings; it requests no new topic, identity, deployment or run.
 
@@ -10,14 +10,14 @@ Status labels: **SET** = existing repository configuration or documented procedu
 
 | Item | Current entry | Status and accountable role |
 |---|---|---|
-| Business need | Orders announces an accepted order; Warehouse independently records processing progress. | SET example purpose. |
+| Business need | Orders announces that it has successfully saved a new order and accepted it for further processing; Warehouse independently records processing progress. | SET by user. |
 | Tenant boundary | Both roles use tenant A. Tenant B is a separate alternative, not Warehouse's access to tenant A. | SET. Platform owner. |
 | Orders application owner | Orders application team — contact to be assigned. | **SET by user — Application developer/tenant (Orders) role. OPEN — contact assignment.** |
 | Warehouse application owner | Warehouse application team — contact to be assigned. | **SET by user — Application developer/tenant (Warehouse) role. OPEN — contact assignment.** |
-| Event/domain owner | Orders application team owns `OrderCreated`; Warehouse review is required for changes affecting consumption. | **SET by user. OPEN — exact business trigger and event semantics, addressed separately below.** |
+| Event/domain owner | Orders application team owns `OrderCreated`; Warehouse review is required for changes affecting consumption. | **SET by user**, including the event meaning below. Correction/cancellation principles are agreed below; implementation details remain OPEN. |
 | Service owner | Architect / service owner — contact to be assigned. Owns service scope, operating agreement and service-level decisions. | **SET by user. OPEN — contact assignment.** |
 | Configuration approver | Platform owner — contact to be assigned. Owns technical configuration review and authorization of manual Argo CD sync. Orders/Warehouse application teams submit requirements and change requests. | **SET by user. OPEN — contacts and exact request/approval route.** Role assignment grants no new permissions. |
-| Operations responder | **OPEN — primary contact route, support hours, backup and escalation.** No backup or external notification route is selected in the documented sandbox model. | Service owner / operations. |
+| Operations responder | Operations — contact to be assigned. Owns routine service observation, first response and incident coordination; involves Platform for infrastructure/configuration issues and Orders/Warehouse for application issues. | **SET by user. OPEN — contact route, support hours, backup and escalation.** External alert notifications are not configured. |
 
 Handoff: the service owner gives both application owners an agreed ownership and support record. The application teams supply business impact and contacts.
 
@@ -25,8 +25,11 @@ Handoff: the service owner gives both application owners an agreed ownership and
 
 | Item | Sandbox setting or behavior | Remaining agreement |
 |---|---|---|
-| Event definition | Avro record `example.orders.OrderCreated`, string fields `eventId`, `orderId`, `occurredAt`. | **OPEN — confirm that “accepted order” and `OrderCreated` mean the same business transition; define exclusions/corrections.** |
-| IDs and timestamp | Stable event ID; order ID; RFC3339 UTC timestamp convention. | **OPEN — ID generation/uniqueness scope and event-time meaning for real Orders.** |
+| Event definition | Avro record `example.orders.OrderCreated`, string fields `eventId`, `orderId`, `occurredAt`. `OrderCreated` records that Orders has successfully saved a new order and accepted it for further processing. It does not assert payment completion, stock reservation or shipment readiness. | **SET by user — business trigger and exclusions.** Correction/cancellation principles are agreed below. |
+| Corrections and cancellations | Preserve the original `OrderCreated`. Express a later correction or cancellation as a separate business event with a new `eventId`, the same `orderId`, and `occurredAt` for that later transition. Orders owns the definitions; Warehouse reviews changes affecting consumption and defines adjustments to its processing. | **SET by user — principles. OPEN — event names, schemas, linkage to corrected events, ordering and Warehouse compensation behavior.** These event types and behaviors are not implemented by the tested example. |
+| Event ID | Orders assigns a unique `eventId` to each business event and preserves it across retries, redelivery and replay. A different business event receives a new ID. | **SET by user. OPEN — ID format/generator.** |
+| Order ID | `orderId` identifies the order. Multiple events concerning the same order retain that order ID and have distinct event IDs. | **SET by user.** |
+| Event time | `occurredAt` records when Orders successfully saved and accepted the order, in RFC3339 UTC. Preserve it across retries and replay; publication and consumption times are separate. | **SET by user — OrderCreated business-transition time.** |
 | Registry reference | Group `orders-warehouse-sandbox`, artifact `order-created`, version `1`. | SET and TESTED. |
 | Schema content pin | `f08db9122ec7daca094ec164403f1611af554a792779922f326ff43a36084c50` | TESTED. Go JSON decode/re-encode hash; not Avro parsing canonical form. |
 | Artifact rules | FULL validity; BACKWARD compatibility. | SET. Orders owns event meaning and semantic changes; Warehouse review is required for changes affecting consumption. **OPEN — coordinated rollout/replay procedure.** |
@@ -126,13 +129,13 @@ Current service monitoring includes exporter collection, PodMonitor and recordin
 
 Complete these decisions in order; the roles above remain responsible for their parts:
 
-1. Name Orders, Warehouse, domain, platform approval and support owners and contacts.
-2. Confirm the business event meaning and the existing v1 wire contract.
+1. Role ownership is agreed above; assign contacts, support hours, backup, escalation and the request/approval route.
+2. Event meaning, ID/time rules and correction/cancellation principles are agreed above. Confirm acceptance of the existing v1 wire contract; ID format/generator and correction/cancellation implementation details remain open.
 3. Agree ongoing workload/latency/retention needs and whether the existing one-partition tenant-A bundle is appropriate.
 4. Complete credential lifecycle, application placement and network/trust ownership.
 5. Agree Warehouse persistence, retry/replay, telemetry and incident procedures.
 
-The smallest next step is a joint application/platform review of items 1 and 2. Record names and accept or amend the proposed event meaning here. No rerun is required to accept the example as tested. This worksheet grants no deployment, sync, traffic or credential-refresh authority.
+The next discussion decision is acceptance of the existing v1 wire contract for this example. Remaining contacts and implementation details can stay explicitly open. No rerun is required to accept the example as tested. This worksheet grants no deployment, sync, traffic or credential-refresh authority.
 
 ## Source and validation record
 
