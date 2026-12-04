@@ -1,0 +1,141 @@
+# Orders to Warehouse onboarding and connection worksheet
+
+Working worksheet, version 0.2, December 4, 2026. Application owners, the platform owner and operations can use this together to complete the handoff for the existing sandbox. Companion: [customer conversation example](conversation-example.md).
+
+**The bounded Orders/Warehouse example is tested and successful:** four events published, decoded, stored as durable receipts and committed in 10 seconds; 1,212 Kafka value bytes, final lag zero. The example runs two logical application roles in one executable. This worksheet reuses its existing tenant-A settings; it requests no new topic, identity, deployment or run.
+
+Status labels: **SET** = existing repository configuration or documented procedure; **TESTED** = exercised by the successful bounded example; **OPEN** = decision or named handoff still required for ongoing application use. SET values describe the sandbox reference, not a fresh health observation.
+
+## 1 Service ownership and purpose
+
+| Item | Current entry | Status and accountable role |
+|---|---|---|
+| Business need | Orders announces an accepted order; Warehouse independently records processing progress. | SET example purpose. |
+| Tenant boundary | Both roles use tenant A. Tenant B is a separate alternative, not Warehouse's access to tenant A. | SET. Platform owner. |
+| Orders application owner | Orders application team — contact to be assigned. | **SET by user — Application developer/tenant (Orders) role. OPEN — contact assignment.** |
+| Warehouse application owner | Warehouse application team — contact to be assigned. | **SET by user — Application developer/tenant (Warehouse) role. OPEN — contact assignment.** |
+| Event/domain owner | Orders application team owns `OrderCreated`; Warehouse review is required for changes affecting consumption. | **SET by user. OPEN — exact business trigger and event semantics, addressed separately below.** |
+| Service owner | Architect / service owner — contact to be assigned. Owns service scope, operating agreement and service-level decisions. | **SET by user. OPEN — contact assignment.** |
+| Configuration approver | Platform owner — contact to be assigned. Owns technical configuration review and authorization of manual Argo CD sync. Orders/Warehouse application teams submit requirements and change requests. | **SET by user. OPEN — contacts and exact request/approval route.** Role assignment grants no new permissions. |
+| Operations responder | **OPEN — primary contact route, support hours, backup and escalation.** No backup or external notification route is selected in the documented sandbox model. | Service owner / operations. |
+
+Handoff: the service owner gives both application owners an agreed ownership and support record. The application teams supply business impact and contacts.
+
+## 2 Event and processing agreement
+
+| Item | Sandbox setting or behavior | Remaining agreement |
+|---|---|---|
+| Event definition | Avro record `example.orders.OrderCreated`, string fields `eventId`, `orderId`, `occurredAt`. | **OPEN — confirm that “accepted order” and `OrderCreated` mean the same business transition; define exclusions/corrections.** |
+| IDs and timestamp | Stable event ID; order ID; RFC3339 UTC timestamp convention. | **OPEN — ID generation/uniqueness scope and event-time meaning for real Orders.** |
+| Registry reference | Group `orders-warehouse-sandbox`, artifact `order-created`, version `1`. | SET and TESTED. |
+| Schema content pin | `f08db9122ec7daca094ec164403f1611af554a792779922f326ff43a36084c50` | TESTED. Go JSON decode/re-encode hash; not Avro parsing canonical form. |
+| Artifact rules | FULL validity; BACKWARD compatibility. | SET. Orders owns event meaning and semantic changes; Warehouse review is required for changes affecting consumption. **OPEN — coordinated rollout/replay procedure.** |
+| Wire format | `kaas-avro-envelope-v1`: JSON containing schema group/artifact/version/hash plus base64 Avro payload. The entire envelope is the Kafka value. | TESTED. Use this exact format for this example; a standard SerDes requires a separately agreed wire-format change. |
+| Schema lookup | Each role independently retrieves and checks exact v1 content at startup. No auto-registration or `latest` lookup. | TESTED. Registry validates schema publication; application code validates event content. |
+| Warehouse effect | Exclusive per-event JSON receipt, file and directory sync, then explicit next-offset commit. | TESTED. **OPEN — actual Warehouse business store, deduplication and transaction boundary.** |
+| Ordering and concurrency | One partition; example manually assigns partition 0 and requires exclusive, inactive, caught-up group use. | SET/TESTED. **OPEN — partition key, processing concurrency and ordering requirements for ongoing applications.** |
+
+Definition: [order-created-v1.avsc](../../examples/orders-warehouse/order-created-v1.avsc). Implementation: [main.go](../../examples/orders-warehouse/main.go).
+
+Handoff: Orders, Warehouse and the domain owner approve the event meaning and wire contract; an authorized Registry writer manages approved versions. Platform provides Registry operation and access.
+
+## 3 Tenant request and service configuration
+
+| Setting | Existing sandbox value | Meaning for the application |
+|---|---|---|
+| Kafka cluster / namespace | `kaas-dev` / `kaas-kafka` | Existing service; application workloads use `kaas-demo`. |
+| Tenant GitOps owner | `openshift-gitops/kaas-sbx-tenants-a` | Reviewed changes use the existing Application and authorized manual sync. |
+| Catalog source | `environments/sandbox/tenants/a/resources.yaml` | Existing topic/user definitions; no second owner. |
+| Events topic | `kaas-sbx-a-events` | Assigned Orders/Warehouse example stream. |
+| Consumer group | `kaas-sbx-a-events-group` | Exact literal group authorized for this consumer. |
+| Partitions / replicas / minimum ISR | `1` / `2` / `2` | With `acks=all`, writes are unavailable if only one replica is in sync. |
+| Retention / cleanup | `21600000` ms = six hours / `delete` | Budget existing unread age + outage + catch-up within retained history. |
+| Topic/broker record ceiling | `3145728` bytes = 3 MiB | Protocol/batch ceiling; not a promise of 3 MiB application values. |
+| Broker replica fetch ceiling | `4194304` bytes = 4 MiB | Replication setting; applications still need compatible client limits. |
+| Automatic topic creation | `false` | Request topic changes through reviewed Git. |
+| Producer identity | `kaas-sbx-a-producer` | Existing Write/Describe access to A events and audit; cluster IdempotentWrite permission. |
+| Consumer identity | `kaas-sbx-a-consumer` | Existing Read/Describe access to A events/audit and their literal groups. |
+| Producer quota fields | Producer byte rate `65536`, consumer byte rate `65536`, request percentage `5`. | Preserve existing principal settings; not a tenant-global rate guarantee. |
+| Consumer quota fields | Producer byte rate `65536`, consumer byte rate `262144`, request percentage `5`. | Same boundary; do not infer application throughput from configured quotas. |
+
+**OPEN — application owners supply expected traffic/activity, maximum serialized value size, tolerable processing delay and peak/concurrent envelope.** The tested example used four 303-byte values. Its bounded ceiling is four values totaling at most 16 KiB; the broader sandbox guide describes an up-to-2 MiB original-value envelope. Neither sets a business workload requirement. The example producer itself has a 65,536-byte client ceiling and is not configured to exercise 2 MiB values.
+
+For a new stream, the application team submits [request.yaml.template](../../tenants/template/request.yaml.template); platform fills partitions, groups, ACLs, quotas and placement as needed using the [topic](../../tenants/template/topic.yaml.template) and [user](../../tenants/template/user.yaml.template) templates. This is a manual PR/review procedure, without a provisioning portal. The present example reuses the existing bundle.
+
+Handoff: platform confirms approved identifiers, limits and readiness, then supplies the connection package below. Sources: [tenant-A configuration](../../environments/sandbox/tenants/a/resources.yaml), [Kafka configuration](../../environments/sandbox/kafka/resources.yaml).
+
+## 4 Connection and credential handoff
+
+All object references below are names and paths, never credential values. Mount references are in the disabled [tenant-A runtime template](../../packaging/orders-warehouse/tenant-a.disabled.yaml).
+
+| Item | Sandbox connection setting or mounted reference | Status / responsibility |
+|---|---|---|
+| Bootstrap | `kaas-dev-kafka-bootstrap.kaas-kafka.svc:9093` | TESTED internal address. Platform supplies reachability. |
+| Kafka security | `SASL_SSL`; `SCRAM-SHA-512`; certificate and hostname verification enabled. | TESTED. Developer preserves verification. |
+| Kafka CA | `kaas-demo` ConfigMap `kaas-r2-cluster-ca`, key `ca.crt` → `/credentials/kafka-ca/ca.crt` | Runtime reference. Platform owns trust delivery and renewal. |
+| Producer password | `kaas-demo` Secret `kaas-sbx-a-producer`, key `password` → `/credentials/kaas-sbx-a-producer/password` | Runtime reference. Separate producer username as above. |
+| Consumer password | `kaas-demo` Secret `kaas-sbx-a-consumer`, key `password` → `/credentials/kaas-sbx-a-consumer/password` | Runtime reference. Separate consumer username as above. |
+| Registry API | `https://kaas-c5-registry-api.apps.ocp.rddgh.sandbox3088.opentlc.com/apis/registry/v3` | TESTED. Separate HTTPS trust and authorization from Kafka. |
+| Registry CA | ConfigMap `kaas-orders-warehouse-registry-ca`, key `ca.crt` → `/credentials/registry-ca/ca.crt`, in `kaas-demo` | Runtime template supplies this explicit path; standalone disabled JSON leaves the override empty. Use explicit approved trust in the completed handoff. |
+| Orders Registry token | Secret `kaas-orders-warehouse-orders-registry-token`, key `token` → `/credentials/registry-orders/token`, in `kaas-demo` | Two separately issued demo tokens use the same existing `c5-reader` identity with read role/API audience; they are not independent tenant identities. |
+| Warehouse Registry token | Secret `kaas-orders-warehouse-warehouse-registry-token`, key `token` → `/credentials/registry-warehouse/token`, in `kaas-demo` | Same boundary. Short-lived tokens used at startup. |
+| Network placement | Kafka internal listener permits namespace peers `kaas-kafka` and `kaas-demo`; Registry-route access also needs the approved network path. | SET. **OPEN — ongoing application placement and network owner.** An arbitrary namespace/external host is not already enabled. |
+
+The bounded example used just-in-time Registry token delivery. Observed token lifetime was 300 seconds; delivery preparation targets at least 240 seconds remaining. No automatic refresh loop is implemented. Kafka SCRAM credentials and Registry OIDC tokens are independent; Registry permission does not grant Kafka access.
+
+**OPEN — name the credential custodian and approved retrieval/delivery method, renewal/rotation/revocation procedure, and application behavior on expiry or trust changes.** Define a supported noninteractive identity flow if ongoing applications require one; none is invented here. Existing Secret names do not establish current token validity.
+
+Handoff: platform gives developers a reviewed settings document and access to only their approved secret references. Developers acknowledge trust, expiry and reconnect requirements without copying credentials into Git.
+
+## 5 Application integration and tested behavior
+
+| Concern | Tested example behavior | Ongoing application decision |
+|---|---|---|
+| Producer delivery | `acks=all`, idempotence disabled, native retries zero; one application send per event. Stop and reconcile ambiguous outcomes. | **OPEN — durable outgoing buffer, retry/idempotence policy and ambiguous-ACK reconciliation.** The user guide's generic idempotence recommendation differs from the deliberately bounded demo. |
+| Consumer progress | Auto-commit/store disabled; decode and persist receipt before committing next offset. Unexpected data stops processing. | **OPEN — failed-record handling, deduplication and safe replay/resume with the actual Warehouse store.** |
+| Reconnect / concurrency | Controlled short-lived, exclusive one-partition example. | **OPEN — long-running subscriptions, rebalances, reconnect/backoff and scaling design.** |
+| Processing visibility | Local journal links intent, ACK, receipt and commit to stable event IDs. | **OPEN — application metrics/log destination, retention and operator access.** |
+
+The immutable tested image reference is:
+
+```text
+image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-orders-warehouse@sha256:08dac328512fd6547578ff4ec92c0face4e9363b765f144ed00082cce03883f5
+```
+
+The demo stores receipts on existing PVC `kaas-demo/kaas-r2-native-evidence`, under an isolated Orders/Warehouse directory mounted at `/evidence/orders-warehouse`. This is the demo receipt store; **OPEN — select the real Warehouse business persistence and recovery design**. Do not reuse a completed run directory or overwrite receipts.
+
+The successful example reconciled all four ACKs, receipts and commits, with no missing, duplicate or unresolved records. Recorded offsets advanced from 6029 to 6033. Those offsets are historical outcomes, not inputs for another run. Both demo Jobs remain suspended in the recorded end state, and checked-in runtime templates remain disabled.
+
+Handoff: developers supply client configuration, processing/replay design and telemetry to operations. The tested example is an integration reference; it does not implement a production inventory transaction or automated crash resume.
+
+## 6 Normal operation changes and incidents
+
+| Situation | Application action | Platform / operations action | Decision to complete |
+|---|---|---|---|
+| Normal operation | Observe send failures, durable processing, lag and oldest unread age. | Observe broker/KRaft availability, ISR, offline partitions, resource/storage pressure, Registry/database health and certificate expiry. | **OPEN — dashboard/query access and client telemetry ownership.** |
+| Lag or throttling grows | Bound buffering/retries; report topic/group, impact and remaining replay margin. | Review quotas, resource health and retention exposure; coordinate admission or reviewed changes. | **OPEN — thresholds and action owners based on the agreed workload.** |
+| Schema changes | Orders owns `OrderCreated`; Warehouse review is required for changes affecting consumption. Agree version and rollout/replay compatibility. | Authorized writer publishes reviewed artifact version/rules; platform operates Registry access and persistence. | Owner/reviewer roles SET by user. **OPEN — contacts and rollout procedure.** |
+| Topic/access/quota changes | Submit a reviewed Git request with impact and desired settings. | Authorized owner reviews diff, pins commit and manually syncs the existing owning Application. | **OPEN — named approver and maintenance/change route.** |
+| Incident | Supply time range, event IDs, sanitized errors, topic/group and ACK/receipt/commit context; preserve uncertain outcomes. | Diagnose service dependencies; coordinate supported recovery and record reconciliation with application owners. | **OPEN — responder/backup/escalation and application replay authority.** |
+
+Six-hour retention is not an archive. The no-loss objective requires correct ACK handling, durable processing and replay responsibilities alongside service/infrastructure persistence. The documented three-hour recovery target does not guarantee unread events will survive without accounting for their pre-outage age and catch-up time. Recovery scope, dependency ownership and support commitments must be explicit for ongoing use.
+
+Current service monitoring includes exporter collection, PodMonitor and recording rules. External alert delivery is not configured. Operations must arrange observation responsibility rather than assume dashboard rules send notifications. [Operations guide](../../docs/operations.md).
+
+## 7 Review and next handoff
+
+Complete these decisions in order; the roles above remain responsible for their parts:
+
+1. Name Orders, Warehouse, domain, platform approval and support owners and contacts.
+2. Confirm the business event meaning and the existing v1 wire contract.
+3. Agree ongoing workload/latency/retention needs and whether the existing one-partition tenant-A bundle is appropriate.
+4. Complete credential lifecycle, application placement and network/trust ownership.
+5. Agree Warehouse persistence, retry/replay, telemetry and incident procedures.
+
+The smallest next step is a joint application/platform review of items 1 and 2. Record names and accept or amend the proposed event meaning here. No rerun is required to accept the example as tested. This worksheet grants no deployment, sync, traffic or credential-refresh authority.
+
+## Source and validation record
+
+Prepared from local `kaas` commit `2657bee731158f323bb90549cd9aa683cdcdde8a`: customer guides, operating contract, tenant templates, sandbox Kafka/tenant-A manifests, Orders/Warehouse source and disabled runtime package. Successful example: December 4, 2026; [saved reconciliation](../../docs/demos/orders-warehouse-owfix1-2026-12-04/reconciliation.json). These links support the tested status; historical reports are not onboarding prerequisites.
+
+Validation: offline source/configuration and saved-result inspection, with local document/link checks. No current health, reachability, Secret validity or free-capacity check is asserted. No new test, environment change or `kaas-demo` change. User authorized Git publication of this worksheet and the conversation example. Unresolved decisions are explicitly marked OPEN above.

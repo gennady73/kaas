@@ -1,0 +1,34 @@
+# KaaS customer conversation example
+
+Working example, version 0.2, December 4, 2026. Preserve the role table followed by the sequential journey table as the structure for later extension. Companion: [Orders to Warehouse onboarding and connection worksheet](orders-warehouse-onboarding-worksheet.md).
+
+KaaS supplies governed event streams: Kafka carries events, Apicurio Registry stores versioned event definitions, and reviewed Git configuration controls topics, accounts, permissions and quotas. Application teams own event meaning and processing; the platform supplies access and operates the service.
+
+The Orders/Warehouse bounded sandbox example is tested successfully. It uses two logical roles in one executable and durable JSON receipts for the Warehouse effect. New tenant onboarding is a manual process; the demonstrated example reused tenant A.
+
+## What each role receives
+
+| Role | What they understand and need | Responsibility and handoff |
+|---|---|---|
+| Application developer / tenant | A stream with assigned access, limits and schema. Starts with the [user guide](../../docs/tenant-onboarding.md) and [application example](../../examples/orders-warehouse/README.md). | Supplies business requirements; implements publication, processing and replay. Receives connection settings and secure credential references from the platform owner. |
+| Platform owner | An existing service to configure and operate. Uses the [sandbox inventory](../../environments/sandbox/README.md), tenant templates and existing Argo CD Applications. | Reviews requests, prepares topic/user configuration, authorizes manual synchronization and delivers access. Does not decide event meaning. |
+| Architect / service owner | One service spanning event transport, schema governance, access and operations. Uses the [architecture](../../docs/architecture.md) and [operating contract](../../docs/operating-contract.md). | Makes ownership, limits, compatibility, availability and support agreements explicit. Hands an actionable service contract to platform, applications and operations. |
+| Operations | Broker monitoring and a [concise operations guide](../../docs/operations.md). | Observes service health, coordinates changes and investigates incidents with application owners. Needs named responders, escalation and application telemetry; external alert notifications are not configured. |
+
+## One journey: Orders publishes `OrderCreated`; Warehouse processes it
+
+| Step and responsible role | Required input | Exact asset or service resource | Action and resulting handoff |
+|---|---|---|---|
+| **1. Understand the service and identify owners** — service owner | Business purpose, application contacts and environment access | [Architecture](../../docs/architecture.md), [operating contract](../../docs/operating-contract.md) | **Manual agreement:** name the service owner, configuration approver, Orders/Warehouse owners and responder. Hand over a clear responsibility and support map. |
+| **2. Agree event meaning and operating requirements** — Orders, Warehouse and domain owner; platform/operations review limits | Meaning of “order created,” fields, IDs, timing, size, rates, delay and replay needs | [Avro definition](../../examples/orders-warehouse/order-created-v1.avsc), operating contract | **Manual agreement:** settle semantics, schema evolution, wire format and operating envelope. Hand the reviewed contract to the request reviewer and authorized schema writer. |
+| **3. Submit and review the tenant request** — application team → platform owner | Agreed contract and contacts | [Request worksheet](../../tenants/template/request.yaml.template) | **Manual Git procedure:** submit a PR; review operational fit and resolve missing settings. The worksheet is documentation, not a provisioning API. Hand over an approved configuration specification. |
+| **4. Prepare and approve configuration** — platform owner / authorized approver | Approved names, partitions, groups, ACLs, quotas and retention | [Topic template](../../tenants/template/topic.yaml.template), [user template](../../tenants/template/user.yaml.template), [existing tenant-A bundle](../../environments/sandbox/tenants/a/resources.yaml) | **Existing reconciliation, manually initiated:** prepare reviewed YAML; select a commit and manually sync the appropriate existing Argo Application. The Streams operator reconciles topics and accounts. Hand over confirmed resource readiness and identifiers. |
+| **5. Provide access, trust and application settings** — platform owner → developers | Ready resources, application network location and approved credential-delivery method | User-guide connection checklist; [disabled application configuration](../../examples/orders-warehouse/sandbox-a.disabled.json); Kafka user Secrets and CA references | **Manual handoff:** supply bootstrap address, topic/group, separate producer/consumer credentials, trust, schema reference, Registry access and limits. No generated connection-package download exists. |
+| **6. Integrate producer and consumer** — Orders and Warehouse developers | Connection package and accepted schema/wire contract | [Tested example source](../../examples/orders-warehouse/main.go); Registry `orders-warehouse-sandbox/order-created/1`; Kafka `kaas-sbx-a-events` | **Existing tested example:** independently fetch the pinned schema, serialize, publish, decode, persist a Warehouse receipt, then commit the offset. Hand application delivery/processing telemetry and replay procedures to operations. Production business persistence remains application work. |
+| **7. Operate, change and handle incidents** — operations + application owners; authorized owner applies configuration changes | Service metrics, client errors, lag, ACK/processing/offset context and business impact | [Operations guide](../../docs/operations.md), [monitoring configuration](../../environments/sandbox/monitoring), reviewed tenant configuration | **Existing monitoring plus manual procedures:** observe health and retention margin; review configuration/schema changes; investigate service and application outcomes together. Hand back a reconciled incident outcome or reviewed change. |
+
+## Source and maintenance record
+
+Source: local `kaas` checkout `2657bee731158f323bb90549cd9aa683cdcdde8a`, customer guides, tenant templates, sandbox manifests and application source; successful bounded example recorded in its [reconciliation](../../docs/demos/orders-warehouse-owfix1-2026-12-04/reconciliation.json). Tables preserve the discovery conversation structure, with the example explicitly identified as tested.
+
+Status: editable working example, approved by the user for Git publication. Repository/source and link inspection performed offline; no new runtime checks. Open items are tracked in the companion worksheet. Historical evidence is supporting provenance, not a prerequisite for following this journey.
