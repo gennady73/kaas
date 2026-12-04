@@ -2,7 +2,7 @@
 
 Lead with the tenant's need: **“Orders needs to tell Warehouse that an order was accepted. KaaS gives both teams a managed stream, a shared event definition and clear operating rules.”** Then show how those parts work together using the successful four-event sandbox demo.
 
-Use [tenant-walkthrough.md](tenant-walkthrough.md) as the main reading document. This guide supplies a 10-minute speaking route and the actual screenshots. The existing PowerPoint is an older visual companion and has not been revised by this update: its “integration still missing” statements and ContinuityRecord examples are superseded for this journey. Do not present that deck unchanged as the current result.
+Use [tenant-walkthrough.md](tenant-walkthrough.md) as the main reading document. This guide supplies a 10-minute speaking route and the actual screenshots. The [updated PowerPoint](kaas-tenant-walkthrough-revised.pptx) follows the same journey and includes the actual OrderCreated schema, completed Pod, four-record offset table and reconciliation log. The shared workspace also keeps the deck under `output/kaas-tenant-walkthrough-revised.pptx`; the earlier deck is archived separately.
 
 ## A 10-minute walkthrough
 
@@ -105,4 +105,4 @@ Do not imply a production SLA from sandbox ownership. A tenant sees value becaus
 
 Source: published `kaas` commit `858eeeb65d6b5ccb0274b5c7034cfd70b1cd862c`, run `owfix1-20261204-115639`. [Run report](../../demos/orders-warehouse-owfix1-2026-12-04/README.md), [reconciliation](../../demos/orders-warehouse-owfix1-2026-12-04/reconciliation.json), [journal](../../demos/orders-warehouse-owfix1-2026-12-04/export/journey.jsonl) and the unmodified screenshots linked above provide the recorded result. The exported files came from fsynced originals on the existing PVC; no independent post-exit remount/reread was performed.
 
-Both demo Jobs were recorded suspended: `kaas-orders-warehouse-a-e907775` and `kaas-orders-warehouse-a-owfix1`. This guide update uses saved evidence only; it does not perform a new live check. No cluster action, test, rerun, deployment, commit or push accompanies it. The historical `kaas-demo` repository remains unchanged. The existing PowerPoint is unchanged; use this walkthrough for the current outcome.
+Both demo Jobs were recorded suspended: `kaas-orders-warehouse-a-e907775` and `kaas-orders-warehouse-a-owfix1`. This guide update uses saved evidence only; it does not perform a new live check. No cluster action, test, rerun, deployment, commit or push accompanies this documentation and presentation revision. The historical `kaas-demo` repository remains unchanged. The updated PowerPoint reflects this same bounded result; the previous deck is retained as an archive.
