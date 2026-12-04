@@ -1,0 +1,14 @@
+{
+  "sha256": "7d70f8b4e4527edc383c49949f23b94c02a72a7f1e77838ee984f26064d47dba",
+  "bytes": 15236120,
+  "workspace_path": "docs/reviews/kaas-cleanup-phase1-2026-12-03/phase1-archive.tar.gz",
+  "sandbox_PVC": "kaas-demo/kaas-r2-native-evidence",
+  "sandbox_path": "/var/lib/r2/cleanup-archive/phase1-20261203-7d70f8b4e452.tar.gz",
+  "sandbox_serving_pod": "kaas-r2-evidence-68fbdb6467-bdz6p",
+  "sandbox_serving_pod_uid": "95789e3e-26e1-4a5c-a146-5c0ff02a2e21",
+  "copies_byte_identical": true,
+  "verified_utc": "2026-12-04T06:01:29.323379+00:00",
+  "retain_until_at_least_utc": "2026-12-10T16:07:54.936601+00:00",
+  "existing_files_modified": false,
+  "test_executed": false
+}

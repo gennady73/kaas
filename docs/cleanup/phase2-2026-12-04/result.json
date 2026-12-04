@@ -1,0 +1,59 @@
+{
+  "status": "PASS_PHASE2_TWO_EVIDENCE_DEPLOYMENTS_ZERO",
+  "executor": "C8",
+  "coordinator": "C0",
+  "targets": {
+    "kaas-continuity-collector": {
+      "namespace": "kaas-demo",
+      "uid": "03b0e229-7733-4d6f-93c8-dbf234842afb",
+      "replicas_before": 1,
+      "replicas_after": 0,
+      "restore_replicas_if_later_authorized": 1
+    },
+    "kaas-r2-evidence": {
+      "namespace": "kaas-demo",
+      "uid": "83db3eda-9250-404b-8283-36762b151c56",
+      "replicas_before": 1,
+      "replicas_after": 0,
+      "restore_replicas_if_later_authorized": 1
+    }
+  },
+  "archive_both_copies_verified_before_scale": true,
+  "archive_sha256": "7d70f8b4e4527edc383c49949f23b94c02a72a7f1e77838ee984f26064d47dba",
+  "archive_bytes": 15236120,
+  "archive_verification_utc": "2026-12-04T06:01:29.323379+00:00",
+  "workspace_archive_still_hash_matches": true,
+  "sandbox_archive_not_mounted_or_reread_after_scale": true,
+  "archive_retention_until_at_least_utc": "2026-12-10T16:07:54.936601+00:00",
+  "PVCs_preserved_Bound": 10,
+  "PVs_preserved": 10,
+  "other_resource_fingerprints_unchanged": 51,
+  "Services_preserved": 8,
+  "configuration_ConfigMaps_preserved": 6,
+  "Secret_metadata_records_preserved": 69,
+  "Secret_values_requested": false,
+  "Argo_Applications_unchanged_synced_healthy": 11,
+  "live_service_source_pin_unchanged": "328468f2ba7f7a41dfa61985d88e2362517a57f8",
+  "other_pod_UIDs_container_IDs_restart_counts_unchanged": true,
+  "kafka_ready": true,
+  "Jobs": {
+    "kaas-demo": [],
+    "kaas-kafka": [],
+    "kaas-r3-negative-peer": []
+  },
+  "new_Job_or_Pod_created_by_executor": false,
+  "explicit_DELETE_requests": 0,
+  "normal_evidence_Pod_termination_from_scale": 2,
+  "R3_08": "SUSPENDED_BY_OWNER",
+  "tests_run": false,
+  "Kafka_topic_data_sent": false,
+  "external_notifications_enabled": false,
+  "later_cleanup_phases_executed": false,
+  "rollback_automatically_executed": false,
+  "requests_released_derived": {
+    "cpu_millicores": 350,
+    "memory_MiB": 256,
+    "note": "Reservation, not measured cloud cost saving; no storage released."
+  },
+  "observed_utc": "2026-12-04T06:04:00.043037+00:00"
+}

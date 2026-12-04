@@ -34,4 +34,4 @@ Retirement and cleanup require an explicit resource inventory, ownership/data-re
 
 ## Historical-resource cleanup
 
-[Phase 1 completed](cleanup-phase1-result.md): 56 inactive Jobs and 22 owned terminal Pods archived and removed. The [remaining sandbox cleanup plan](cleanup-plan.md) and original dated inventory remain proposals for later phases, not further deletion authority. Evidence services and all PVCs remain protected; R3-08 stays suspended.
+[Phase 1 completed](cleanup-phase1-result.md): 56 inactive Jobs and 22 owned terminal Pods archived and removed. [Phase 2 completed](cleanup-phase2-result.md): both evidence Deployments at zero after archive verification; Services/configuration/credentials and all PVCs/PVs remain. Evidence APIs are unavailable while scaled down. The [remaining cleanup plan](cleanup-plan.md) and original inventory do not authorize further cleanup or data release.

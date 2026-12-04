@@ -24,4 +24,4 @@ The source sandbox handover was accepted with A1–A7. Its scoped client/securit
 [Source adoption completed](docs/source-adoption.md): seven existing Applications were observed Synced/Healthy at `328468f`, with all26serviceobjects unchanged. Historical tests, probes, collectors and evidence remain in [kaas-demo](https://github.com/gennady73/kaas-demo). Its checkout is unchanged; no tests or cleanup accompanied the move. Later documentation commits do not repin the service.
 
 
-[Phase 1 historical-test cleanup is complete](docs/cleanup-phase1-result.md): obsolete Jobs/owned Pods were archived and removed; KaaS, evidence services and all PVCs remain in place. Further cleanup phases require separate approval.
+[Phase 1 cleanup](docs/cleanup-phase1-result.md) retired obsolete Jobs/owned Pods. [Phase 2](docs/cleanup-phase2-result.md) stopped the two evidence Deployments after archive verification. KaaS, Services/configuration/credentials and all PVCs/PVs remain; no later cleanup is active.

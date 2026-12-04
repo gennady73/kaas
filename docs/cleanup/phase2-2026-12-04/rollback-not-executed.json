@@ -1,0 +1,22 @@
+{
+  "execution_enabled": false,
+  "automatic_restart": false,
+  "targets": [
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-continuity-collector",
+      "expected_UID": "03b0e229-7733-4d6f-93c8-dbf234842afb",
+      "current_replicas": 0,
+      "original_replicas_to_restore_if_later_authorized": 1
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r2-evidence",
+      "expected_UID": "83db3eda-9250-404b-8283-36762b151c56",
+      "current_replicas": 0,
+      "original_replicas_to_restore_if_later_authorized": 1
+    }
+  ],
+  "procedure": "After separate owner authorization: refresh same DeploymentUID/currentresourceVersion/spec, change only replicas0to1 under guards, wait for normal Ready endpoint. Original image/template/mounts/Services/Secrets/PVCs preserved; no test/Job is required for archive retrieval. Do not use stale resourceVersions or reapply an old test bundle.",
+  "archive_access_while_stopped": "Services remain, but have no evidence-serving Pods. Archive remains on BoundPVC; retrieval requires a later authorized existing Deployment scale-up. No helper Pod/new mount was created."
+}

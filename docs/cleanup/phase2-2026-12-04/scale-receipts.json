@@ -1,0 +1,22 @@
+{
+  "kaas-continuity-collector": {
+    "namespace": "kaas-demo",
+    "uid": "03b0e229-7733-4d6f-93c8-dbf234842afb",
+    "original_replicas": 1,
+    "new_replicas": 0,
+    "generation_before": 4,
+    "generation_after": 5,
+    "only_replica_field_changed": true,
+    "utc": "2026-12-04T06:02:26.992805+00:00"
+  },
+  "kaas-r2-evidence": {
+    "namespace": "kaas-demo",
+    "uid": "83db3eda-9250-404b-8283-36762b151c56",
+    "original_replicas": 1,
+    "new_replicas": 0,
+    "generation_before": 4,
+    "generation_after": 5,
+    "only_replica_field_changed": true,
+    "utc": "2026-12-04T06:02:28.691578+00:00"
+  }
+}

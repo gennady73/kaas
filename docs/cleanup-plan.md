@@ -1,6 +1,6 @@
 # Sandbox cleanup plan — review only
 
-**Phase 1 completed under explicit owner approval:**56 inactive Jobs and22 owned terminal Pods removed after archiving; KaaS, evidence services and all PVCs preserved. See the [execution result and December 4 refresh](cleanup-phase1-result.md).
+**Phase 1 completed under explicit owner approval:**56 inactive Jobs and22 owned terminal Pods removed after archiving; KaaS, evidence services and all PVCs preserved. See the [execution result and December 4 refresh](cleanup-phase1-result.md). **Phase 2 also completed December 4:** both archive copies verified, then only the two evidence Deployments scaled to zero; all storage preserved. See the [Phase 2 result](cleanup-phase2-result.md).
 
 The remaining phases are proposals only. The original planning inventory below used read-only API requests and executed no cleanup; the later Phase 1 authority/result is recorded separately. Publication does not authorize further stopping, deletion, testing or notifications.
 
@@ -61,7 +61,9 @@ Prepare the exact approved subset of 56 inactive Jobs and their owned Pods, reta
 
 This phase removes the bulk of console clutter without changing Kafka, Registry, tenant configuration, storage or Argo source ownership. If a particular archive is incomplete, hold that item; it does not require repeating successful tests.
 
-### 2. Stop evidence compute reversibly, keep storage
+### 2. Completed — evidence compute stopped, storage retained
+
+The separately approved action below completed for both targets. Services/configuration/credentials and PVCs remain, with normal evidence API access unavailable until a later authorized scale-up. The following describes the reviewed scope, not a new instruction to repeat it.
 
 After confirming no producer/consumer/probe needs either endpoint and the export ledger is sufficient, a separately approved action can scale **only** `kaas-demo/kaas-continuity-collector` and `kaas-demo/kaas-r2-evidence` to zero. Retain their Services, configuration/trust/credentials, original replicas/images and PVCs initially, so evidence access can be restored by a narrowly approved scale-up. No test is required or started by a scale-up for retrieval.
 
@@ -83,4 +85,4 @@ After the latest custody deadline, a complete live/exported index, any remaining
 
 Stop a later cleanup on new/active work, UID/owner mismatch, a protected dependency, incomplete unique evidence/export, an unexpired custody hold, unexpected cascade/finalizer behavior or a service health/source change. Use read-only health/ownership checks, not producer/consumer tests, to confirm preservation.
 
-**Phase 1 is complete.** No remaining phase, test, source sync, deletion or external notification is enabled by this document. A separately approved Phase 2 may stop only the two evidence Deployments reversibly while preserving Services/configuration/credentials and all PVCs. Archive custody now extends through at least December 10, 18:07:54 Israel time; see the result receipt. Do not act on that proposal without separate approval.
+**Phases 1 and 2 are complete.** Both evidence Deployments remain at zero. No later cleanup, test, source sync, data deletion, endpoint restart or external notification is enabled by this document. Keep retained Services/configuration/credentials and every PVC/PV; archive minimum custody remains December 10, 18:07:54 Israel time. [Phase 2 result and access-restoration boundary](cleanup-phase2-result.md). Further work needs its own explicit instruction.
