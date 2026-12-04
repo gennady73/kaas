@@ -1,0 +1,144 @@
+{
+  "status": "ORDER_CREATED_V1_PUBLISHED_READBACK_CONFIRMED",
+  "schema": {
+    "group": "orders-warehouse-sandbox",
+    "artifact": "order-created",
+    "version": "1",
+    "canonical_schema_sha256": "f08db9122ec7daca094ec164403f1611af554a792779922f326ff43a36084c50"
+  },
+  "artifact_type": "AVRO",
+  "artifact_owner": "c5-writer",
+  "metadata_ids": {
+    "globalId": 4,
+    "contentId": 3,
+    "version": "1"
+  },
+  "rules": [
+    {
+      "type": "VALIDITY",
+      "config": "FULL"
+    },
+    {
+      "type": "COMPATIBILITY",
+      "config": "BACKWARD"
+    }
+  ],
+  "schema_readbacks": [
+    {
+      "principal": "c5-writer",
+      "canonical_schema_sha256": "f08db9122ec7daca094ec164403f1611af554a792779922f326ff43a36084c50"
+    },
+    {
+      "principal": "c5-reader",
+      "canonical_schema_sha256": "f08db9122ec7daca094ec164403f1611af554a792779922f326ff43a36084c50"
+    }
+  ],
+  "authentication": [
+    {
+      "username": "c5-writer",
+      "registry_roles": [
+        "sr-developer"
+      ],
+      "audience_includes_api": true,
+      "flow": "authorization_code_PKCE_S256",
+      "claim_check": "decoded sanity check; Registry independently validates bearer",
+      "token_lifetime_seconds": 300,
+      "remaining_seconds_at_issue_inspection": 299
+    },
+    {
+      "username": "c5-reader",
+      "registry_roles": [
+        "sr-readonly"
+      ],
+      "audience_includes_api": true,
+      "flow": "authorization_code_PKCE_S256",
+      "claim_check": "decoded sanity check; Registry independently validates bearer",
+      "token_lifetime_seconds": 300,
+      "remaining_seconds_at_issue_inspection": 299
+    }
+  ],
+  "credential_source_reference": {
+    "namespace": "keycloak",
+    "name": "kaas-c5-realm-bootstrap",
+    "uid": "73e0e205-a533-4fb2-b37a-e61756cd3f56"
+  },
+  "ca_bundle": {
+    "sha256": "a7a521d542ed54c9e5462b8a5d87f8591491b1b8c6506ea87d755b94296426ef",
+    "bytes": 187595,
+    "source": "existing trusted system CA bundle; explicit copied bundle used for PKCE and Registry requests",
+    "tls_hostname_verified": "kaas-c5-registry-api.apps.ocp.rddgh.sandbox3088.opentlc.com",
+    "leaf_sha256": "221829b590afe4055b2a60c6dd369caa44af179dc61ef41343cff4ef212bb9a6",
+    "client_ca_file": "registry-route-ca.pem"
+  },
+  "http_requests": 16,
+  "registry_operations": [
+    {
+      "principal": "c5-writer",
+      "method": "GET",
+      "path": "/groups/orders-warehouse-sandbox",
+      "status": 404
+    },
+    {
+      "principal": "c5-writer",
+      "method": "POST",
+      "path": "/groups",
+      "status": 200
+    },
+    {
+      "principal": "c5-writer",
+      "method": "POST",
+      "path": "/groups/orders-warehouse-sandbox/artifacts",
+      "status": 200
+    },
+    {
+      "principal": "c5-writer",
+      "method": "POST",
+      "path": "/groups/orders-warehouse-sandbox/artifacts/order-created/rules",
+      "status": 204
+    },
+    {
+      "principal": "c5-writer",
+      "method": "POST",
+      "path": "/groups/orders-warehouse-sandbox/artifacts/order-created/rules",
+      "status": 204
+    },
+    {
+      "principal": "c5-writer",
+      "method": "GET",
+      "path": "/groups/orders-warehouse-sandbox/artifacts/order-created/versions/1/content",
+      "status": 200
+    },
+    {
+      "principal": "c5-reader",
+      "method": "GET",
+      "path": "/groups/orders-warehouse-sandbox/artifacts/order-created/versions/1/content",
+      "status": 200
+    },
+    {
+      "principal": "c5-writer",
+      "method": "GET",
+      "path": "/groups/orders-warehouse-sandbox/artifacts/order-created/rules/VALIDITY",
+      "status": 200
+    },
+    {
+      "principal": "c5-writer",
+      "method": "GET",
+      "path": "/groups/orders-warehouse-sandbox/artifacts/order-created/rules/COMPATIBILITY",
+      "status": 200
+    },
+    {
+      "principal": "c5-reader",
+      "method": "GET",
+      "path": "/groups/orders-warehouse-sandbox/artifacts/order-created/versions/1",
+      "status": 200
+    }
+  ],
+  "scope": "schema publication + exact schema/rule readback only; not a permission/compatibility test suite",
+  "tokens_persisted": false,
+  "runtime_secrets_created": false,
+  "runtime_ca_configmap_created": false,
+  "keycloak_configuration_changes": false,
+  "runtime_deployments": 0,
+  "tests_run": 0,
+  "kafka_requests": 0
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "principal": "c5-writer",
+    "method": "GET",
+    "path": "/groups/orders-warehouse-sandbox",
+    "status": 404
+  },
+  {
+    "principal": "c5-writer",
+    "method": "POST",
+    "path": "/groups",
+    "status": 200
+  },
+  {
+    "principal": "c5-writer",
+    "method": "POST",
+    "path": "/groups/orders-warehouse-sandbox/artifacts",
+    "status": 200
+  },
+  {
+    "principal": "c5-writer",
+    "method": "POST",
+    "path": "/groups/orders-warehouse-sandbox/artifacts/order-created/rules",
+    "status": 204
+  },
+  {
+    "principal": "c5-writer",
+    "method": "POST",
+    "path": "/groups/orders-warehouse-sandbox/artifacts/order-created/rules",
+    "status": 204
+  },
+  {
+    "principal": "c5-writer",
+    "method": "GET",
+    "path": "/groups/orders-warehouse-sandbox/artifacts/order-created/versions/1/content",
+    "status": 200
+  },
+  {
+    "principal": "c5-reader",
+    "method": "GET",
+    "path": "/groups/orders-warehouse-sandbox/artifacts/order-created/versions/1/content",
+    "status": 200
+  },
+  {
+    "principal": "c5-writer",
+    "method": "GET",
+    "path": "/groups/orders-warehouse-sandbox/artifacts/order-created/rules/VALIDITY",
+    "status": 200
+  },
+  {
+    "principal": "c5-writer",
+    "method": "GET",
+    "path": "/groups/orders-warehouse-sandbox/artifacts/order-created/rules/COMPATIBILITY",
+    "status": 200
+  },
+  {
+    "principal": "c5-reader",
+    "method": "GET",
+    "path": "/groups/orders-warehouse-sandbox/artifacts/order-created/versions/1",
+    "status": 200
+  }
+]

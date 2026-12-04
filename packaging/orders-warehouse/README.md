@@ -1,3 +1,5 @@
+> **Schema update:** [OrderCreated v1 is published; just-in-time token/CA delivery is prepared](SCHEMA-DELIVERY.md). Runtime deployment/execution remain disabled. No tests or Kafka topic data.
+
 > **December 4 build update:** the image from package `b1ab916` is built, published and content-verified. Both tenant manifests now pin its digest and remain disabled. See [build result](IMAGE-BUILD.md) and [current image record](image-result.json). Original preparation statements below retain their historical scope; no application test/deployment occurred.
 
 # Orders → Warehouse image and disabled runtime package
@@ -53,8 +55,8 @@ The new application directory is a future write to existing evidence storage, no
 ## What remains before deployment
 
 1. **Build and verify the application image**, then pin both image references. COMPLETED for the pinned image; see IMAGE-BUILD.md.
-2. **Accept and register OrderCreated v1 and its artifact-only rules**, using the existing disabled schema-publication request; collision/readback and writer/reader permission checks required. No Registry object is registered yet.
-3. **Deliver two Registry API tokens and Route CA bundle** through an approved mechanism. References are prepared, values absent. The existing UI PKCE login is not a proven noninteractive machine grant. Tokens need at least360s remaining at execution; avoid delivering so early they expire while the Job stays suspended. No password grant, new account or auth weakening is proposed.
+2. **OrderCreated v1 publication and readback — COMPLETED.** Exact content and artifact rules matched; see [schema result](SCHEMA-DELIVERY.md).
+3. **Deliver two Registry API tokens and Route CA bundle** through an approved mechanism. The existing PKCE flow and public CA bundle are prepared in delivery/. Tokens remain unpersisted; observed lifetime300s, minimum remaining240s at just-in-time delivery. This reuses existing reader login without introducing a machine grant. Avoid delivering so early they expire while the Job stays suspended. No password grant, new account or auth weakening is proposed.
 4. **Refresh environment readiness:** current health/Argo checkout warning, source/ownership, credential/CA delivery, exact group Empty + committed=end offsets/exclusivity, namespace UID/GID, PVC permissions/free space and runtime admission. Current package makes no fresh health claim.
 5. **Resolve the exact permitted HTTPS Route egress path** and CA trust; finish the deliberately unresolved narrow policy if the installed effective rules require it. Do not broaden permissions as an implicit workaround.
 6. **Approve the bounded runtime/deployment window and persistent subdirectory/export access**; fill a separate private execution config/run ID/authority/offset baseline within2minutes of application start. Review effective diff and budget, then explicitly authorize any deployment/run. Do not simply apply every file in this directory.

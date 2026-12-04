@@ -1,3 +1,5 @@
+> **Current status:** schema v1/rules publication is complete. Use the [schema/delivery update](../../packaging/orders-warehouse/SCHEMA-DELIVERY.md) for prepared token/CA delivery and remaining runtime steps; older publication instructions below are reproduction guidance. Runtime remains disabled.
+
 # Future execution handoff — held
 
 **Preparation only. Do not execute from this document without a later scoped owner instruction.** Both profiles ship with `execution_enabled=false`; the binary also requires an explicit `-execute` flag before reading configuration or constructing clients. Authority/run ID, baseline offsets, fresh readiness time and exclusive-use approval are intentionally absent. No deployment/image is supplied.

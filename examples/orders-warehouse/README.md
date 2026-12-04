@@ -1,3 +1,5 @@
+> **Current sandbox status:** OrderCreated v1 is published. The image is built and pinned; token/CA delivery is prepared. Runtime remains disabled and untested. See [current delivery status](../../packaging/orders-warehouse/SCHEMA-DELIVERY.md).
+
 # Orders → Warehouse: schema-aware application candidate
 
 **Prepared locally, disabled, not deployed or tested.** This is the missing application-code increment. It reuses the existing KaaS service; it does not install Kafka, Registry, Keycloak, Argo, operators, new topics, users or groups. The original offline preparation left both implementation repositories unchanged. This publication adds source only; it deploys nothing.
@@ -42,7 +44,7 @@ There are no deployable Kubernetes manifests, active GitOps roots, container bui
 
 ## Schema and wire agreement
 
-The proposed Registry reference is group `orders-warehouse-sandbox`, artifact `order-created`, version `1`. Version 1 is **not registered** and owners have not yet accepted it as a business contract. An authorized writer must review collisions, publish it and the two artifact rules, then verify a reader can retrieve it. Never overwrite the existing qualification artifacts or change global rules.
+The proposed Registry reference is group `orders-warehouse-sandbox`, artifact `order-created`, version `1`. Version 1 is now [published for this sandbox demonstration](../../packaging/orders-warehouse/SCHEMA-DELIVERY.md) under the owner’s instruction; production domain-contract acceptance remains separate. An authorized writer must review collisions, publish it and the two artifact rules, then verify a reader can retrieve it. Never overwrite the existing qualification artifacts or change global rules.
 
 Orders and Warehouse each retrieve the schema once at startup, verify the canonical JSON SHA-256 in their connection package, then use the retrieved schema for Avro binary serialization/deserialization. Canonicalization here means Go JSON decode/re-encode (sorted object keys); it is an application content pin, **not Avro parsing canonical form or a cryptographic Registry signature**. No `latest` version lookup or schema auto-registration occurs in the event path. Version evolution requires a reviewed configuration change; this candidate does not demonstrate a v2 rollout.
 

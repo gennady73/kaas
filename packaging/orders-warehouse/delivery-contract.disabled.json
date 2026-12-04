@@ -16,14 +16,17 @@
     },
     "audience": "c5-registry-api",
     "issuer": "https://sso.apps.ocp.rddgh.sandbox3088.opentlc.com/realms/kaas-c5-poc",
-    "minimum_remaining_lifetime_seconds": 360,
-    "delivery": "owner-approved existing OIDC flow; not implemented or assumed client_credentials"
+    "minimum_remaining_lifetime_seconds": 240,
+    "delivery": "Prepared disabled delivery/prepare-delivery.py: existing authorization-code PKCE S256 flow, just-in-time; no tokens or Secrets persisted by preparation",
+    "observed_lifetime_seconds": 300,
+    "identity": "c5-reader / sr-readonly (two separately issued tokens; same existing identity)"
   },
   "registry_ca": {
     "configmap_reference": "kaas-demo/kaas-orders-warehouse-registry-ca",
     "key": "ca.crt",
-    "verified_bundle_sha256": null,
-    "purpose": "public route TLS chain; not the Kafka cluster CA or necessarily OpenShift service CA"
+    "verified_bundle_sha256": "a7a521d542ed54c9e5462b8a5d87f8591491b1b8c6506ea87d755b94296426ef",
+    "purpose": "public route TLS chain; not the Kafka cluster CA or necessarily OpenShift service CA",
+    "local_bundle": "delivery/registry-route-ca.pem"
   },
   "receipt_storage": {
     "pvc": "kaas-demo/kaas-r2-native-evidence",
@@ -75,8 +78,6 @@
   },
   "not_created": [
     "Registry tokens",
-    "CA bundle",
-    "schema artifact",
     "private enabled configuration",
     "runtime Jobs, arming/runtime ConfigMaps, delivery Secrets and CA ConfigMap",
     "OpenShift BuildConfig"
@@ -84,5 +85,16 @@
   "image_reference": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-orders-warehouse@sha256:634802d8bcaa023c88fca4bcf4f45bbf013b304594475b27dcef60b0a234d83e",
   "created_by_separately_authorized_registry_publication": [
     "ImageStream/tag/image records for kaas-demo/kaas-orders-warehouse"
-  ]
+  ],
+  "schema": {
+    "status": "PUBLISHED_V1",
+    "group": "orders-warehouse-sandbox",
+    "artifact": "order-created",
+    "version": "1",
+    "canonical_sha256": "f08db9122ec7daca094ec164403f1611af554a792779922f326ff43a36084c50",
+    "global_id": 4,
+    "content_id": 3,
+    "validity": "FULL",
+    "compatibility": "BACKWARD"
+  }
 }
