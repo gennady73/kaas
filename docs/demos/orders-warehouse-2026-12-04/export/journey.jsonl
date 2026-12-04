@@ -1,0 +1,2 @@
+{"run_id":"ow-20261204-113933","schema":{"group":"orders-warehouse-sandbox","artifact":"order-created","version":"1","canonical_schema_sha256":"f08db9122ec7daca094ec164403f1611af554a792779922f326ff43a36084c50"},"stage":"started","tenant":"a","topic":"kaas-sbx-a-events","utc":"2026-12-04T11:39:59.342825119Z"}
+{"resolutions":2,"sha256":"f08db9122ec7daca094ec164403f1611af554a792779922f326ff43a36084c50","stage":"schemas_resolved","utc":"2026-12-04T11:39:59.440719937Z"}

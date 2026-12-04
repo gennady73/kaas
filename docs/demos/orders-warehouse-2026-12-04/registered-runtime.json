@@ -1,0 +1,31 @@
+{
+  "run_id": "ow-20261204-113933",
+  "baseline": 6029,
+  "authority": "Owner approval: single Orders-to-Warehouse demo from 9f6cfe9, 2026-12-04",
+  "job_name": "kaas-orders-warehouse-a-e907775",
+  "registered": [
+    {
+      "kind": "NetworkPolicy",
+      "name": "kaas-orders-warehouse-route",
+      "uid": "fabccd1b-4ce7-4a5d-84bf-6283248826dd"
+    },
+    {
+      "kind": "ConfigMap",
+      "name": "kaas-orders-warehouse-a-e907775-arming",
+      "uid": "ea47037d-ada6-4b26-a242-cf1f54e6a961"
+    },
+    {
+      "kind": "ConfigMap",
+      "name": "kaas-orders-warehouse-a-e907775-runtime",
+      "uid": "0d6bd0b8-b20f-40d3-93c8-7997e5c7560b"
+    },
+    {
+      "kind": "Job",
+      "name": "kaas-orders-warehouse-a-e907775",
+      "uid": "3d1d707e-161e-4265-bfdf-2cb6c1018ad2"
+    }
+  ],
+  "job_suspended": true,
+  "source_commit": "9f6cfe98294750395931b1b71f34f2c7a1ae661e",
+  "source_delta": "Only activation data/-execute; OnRootMismatch safety field from admission preview; source image and envelope unchanged"
+}

@@ -1,3 +1,5 @@
+> **Single demo outcome:** [attempt and reconciliation](../../docs/demos/orders-warehouse-2026-12-04/README.md) stopped at consumer_init before publishing. Job suspended, no retry; source templates remain disabled.
+
 > **Demo approval package:** [network/storage/offset readiness and exact disabled tenant-A deployment](approval/README.md). Group snapshot Empty/6029=end; narrow route rule prepared. No runtime deployed or tests run.
 
 > **Schema update:** [OrderCreated v1 is published; just-in-time token/CA delivery is prepared](SCHEMA-DELIVERY.md). Runtime deployment/execution remain disabled. No tests or Kafka topic data.

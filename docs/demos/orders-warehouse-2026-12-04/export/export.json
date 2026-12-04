@@ -1,0 +1,16 @@
+{
+  "status": "EXTRACTED_NOT_A_QUALIFICATION_VERDICT",
+  "run_id": "ow-20261204-113933",
+  "client_exit": 1,
+  "missing_files": [
+    "ow-20261204-113933-0.warehouse.json",
+    "ow-20261204-113933-1.warehouse.json",
+    "ow-20261204-113933-2.warehouse.json",
+    "ow-20261204-113933-3.warehouse.json"
+  ],
+  "files_sha256": {
+    "journey.jsonl": "ff12a5617ba462d5532a15a1e386c3ae7c1371ade33b6a5f44a302dd9d62d9b6"
+  },
+  "source_log_sha256": "009997ff785c476370dc47e737675335f523ba4a725bc98ab7b0ac1b821dc729",
+  "originals_remain_on_pvc": true
+}

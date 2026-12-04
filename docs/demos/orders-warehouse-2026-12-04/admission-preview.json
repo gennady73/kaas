@@ -1,0 +1,23 @@
+{
+  "persistent": false,
+  "security_context": {
+    "fsGroup": 1000770000,
+    "fsGroupChangePolicy": "OnRootMismatch",
+    "runAsGroup": 1000770000,
+    "runAsNonRoot": true,
+    "runAsUser": 1000770000,
+    "seLinuxOptions": {
+      "level": "s0:c28,c7"
+    },
+    "seccompProfile": {
+      "type": "RuntimeDefault"
+    },
+    "supplementalGroups": [
+      1000770000
+    ]
+  },
+  "service_account": "kaas-r2-harness",
+  "scc": "restricted-v2",
+  "source_delta": "Added OnRootMismatch ownership policy to avoid recursive traversal when existing volume root matches inherited group; no ownership/chmod command",
+  "image": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-orders-warehouse@sha256:634802d8bcaa023c88fca4bcf4f45bbf013b304594475b27dcef60b0a234d83e"
+}

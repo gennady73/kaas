@@ -1,0 +1,158 @@
+{
+  "name": "kaas-orders-warehouse-a-e907775-d7sr2",
+  "uid": "e118840f-80cf-45c9-b46c-71d7b0c413eb",
+  "node": "ip-10-0-50-65.us-east-2.compute.internal",
+  "phase": "Failed",
+  "init": [
+    {
+      "allocatedResources": {
+        "cpu": "10m",
+        "memory": "32Mi"
+      },
+      "containerID": "cri-o://3c7e69b93b2de2f1981d2fec5f3889d2c935e4b6057d0636390a2454d9ca64fa",
+      "image": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-orders-warehouse@sha256:634802d8bcaa023c88fca4bcf4f45bbf013b304594475b27dcef60b0a234d83e",
+      "imageID": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-orders-warehouse@sha256:634802d8bcaa023c88fca4bcf4f45bbf013b304594475b27dcef60b0a234d83e",
+      "lastState": {},
+      "name": "prepare-receipt-directory",
+      "ready": true,
+      "resources": {
+        "limits": {
+          "cpu": "100m",
+          "memory": "64Mi"
+        },
+        "requests": {
+          "cpu": "10m",
+          "memory": "32Mi"
+        }
+      },
+      "restartCount": 0,
+      "started": false,
+      "state": {
+        "terminated": {
+          "containerID": "cri-o://3c7e69b93b2de2f1981d2fec5f3889d2c935e4b6057d0636390a2454d9ca64fa",
+          "exitCode": 0,
+          "finishedAt": "2026-12-04T11:39:58Z",
+          "reason": "Completed",
+          "startedAt": "2026-12-04T11:39:58Z"
+        }
+      },
+      "user": {
+        "linux": {
+          "gid": 1000770000,
+          "supplementalGroups": [
+            1000770000
+          ],
+          "uid": 1000770000
+        }
+      },
+      "volumeMounts": [
+        {
+          "mountPath": "/arming",
+          "name": "arming",
+          "readOnly": true,
+          "recursiveReadOnly": "Disabled"
+        },
+        {
+          "mountPath": "/evidence",
+          "name": "evidence"
+        }
+      ]
+    }
+  ],
+  "containers": [
+    {
+      "allocatedResources": {
+        "cpu": "100m",
+        "memory": "256Mi"
+      },
+      "containerID": "cri-o://c2fa48afcaea7a8ceceb0150c93b4cccbae617fe005e4e124e415d022a59fd22",
+      "image": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-orders-warehouse@sha256:634802d8bcaa023c88fca4bcf4f45bbf013b304594475b27dcef60b0a234d83e",
+      "imageID": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-orders-warehouse@sha256:634802d8bcaa023c88fca4bcf4f45bbf013b304594475b27dcef60b0a234d83e",
+      "lastState": {},
+      "name": "orders-warehouse",
+      "ready": false,
+      "resources": {
+        "limits": {
+          "cpu": "500m",
+          "memory": "512Mi"
+        },
+        "requests": {
+          "cpu": "100m",
+          "memory": "256Mi"
+        }
+      },
+      "restartCount": 0,
+      "started": false,
+      "state": {
+        "terminated": {
+          "containerID": "cri-o://c2fa48afcaea7a8ceceb0150c93b4cccbae617fe005e4e124e415d022a59fd22",
+          "exitCode": 1,
+          "finishedAt": "2026-12-04T11:39:59Z",
+          "reason": "Error",
+          "startedAt": "2026-12-04T11:39:59Z"
+        }
+      },
+      "user": {
+        "linux": {
+          "gid": 1000770000,
+          "supplementalGroups": [
+            1000770000
+          ],
+          "uid": 1000770000
+        }
+      },
+      "volumeMounts": [
+        {
+          "mountPath": "/runtime",
+          "name": "runtime",
+          "readOnly": true,
+          "recursiveReadOnly": "Disabled"
+        },
+        {
+          "mountPath": "/credentials/kafka-ca",
+          "name": "kafka-ca",
+          "readOnly": true,
+          "recursiveReadOnly": "Disabled"
+        },
+        {
+          "mountPath": "/credentials/registry-ca",
+          "name": "registry-ca",
+          "readOnly": true,
+          "recursiveReadOnly": "Disabled"
+        },
+        {
+          "mountPath": "/credentials/kaas-sbx-a-producer",
+          "name": "producer",
+          "readOnly": true,
+          "recursiveReadOnly": "Disabled"
+        },
+        {
+          "mountPath": "/credentials/kaas-sbx-a-consumer",
+          "name": "consumer",
+          "readOnly": true,
+          "recursiveReadOnly": "Disabled"
+        },
+        {
+          "mountPath": "/credentials/registry-orders",
+          "name": "registry-orders",
+          "readOnly": true,
+          "recursiveReadOnly": "Disabled"
+        },
+        {
+          "mountPath": "/credentials/registry-warehouse",
+          "name": "registry-warehouse",
+          "readOnly": true,
+          "recursiveReadOnly": "Disabled"
+        },
+        {
+          "mountPath": "/evidence/orders-warehouse",
+          "name": "evidence"
+        },
+        {
+          "mountPath": "/tmp",
+          "name": "tmp"
+        }
+      ]
+    }
+  ]
+}

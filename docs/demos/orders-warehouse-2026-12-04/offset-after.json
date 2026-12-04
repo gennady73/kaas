@@ -1,0 +1,25 @@
+{
+  "status": "READ_ONLY_GROUP_OFFSET_SNAPSHOT",
+  "utc": "2026-12-04T11:41:42.614528+00:00",
+  "rows": [
+    {
+      "operation": "--state",
+      "exit_code": 0,
+      "lines": [
+        "GROUP                   COORDINATOR (ID)                                                     ASSIGNMENT-STRATEGY  STATE                #MEMBERS",
+        "kaas-sbx-a-events-group kaas-dev-dual-role-0.kaas-dev-kafka-brokers.kaas-kafka.svc:9093  (0) -                    Empty                0"
+      ]
+    },
+    {
+      "operation": "--offsets",
+      "exit_code": 0,
+      "lines": [
+        "GROUP                   TOPIC             PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID",
+        "kaas-sbx-a-events-group kaas-sbx-a-events 0          6029            6029            0               -               -               -"
+      ]
+    }
+  ],
+  "scope": "existing broker metadata/admin CLI only; no new Pod, Fetch, produce, commit, reset or mutation requested",
+  "kafka_topic_data": 0,
+  "credential_output_saved": false
+}
