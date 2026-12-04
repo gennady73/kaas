@@ -1,0 +1,12 @@
+{
+  "action": "Publish built image to existing sandbox registry kaas-demo/kaas-orders-warehouse:source-e907775",
+  "automatic_review": "REJECTED",
+  "reason": "Persistent registry state requires explicit publication authorization; local build/verification alone authorized",
+  "question_pending": false,
+  "push_executed": true,
+  "workaround_attempted": false,
+  "owner_response": "Approve registry publication",
+  "publication_authorized": true,
+  "first_execution_after_approval": "Failed before upload: rootless client could not access parent-process memfd; self descriptor used for the next attempt",
+  "final_outcome": "Approved publication completed; immutable manifest verified"
+}

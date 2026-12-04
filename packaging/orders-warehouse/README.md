@@ -1,6 +1,8 @@
+> **December 4 build update:** the image from package `b1ab916` is built, published and content-verified. Both tenant manifests now pin its digest and remain disabled. See [build result](IMAGE-BUILD.md) and [current image record](image-result.json). Original preparation statements below retain their historical scope; no application test/deployment occurred.
+
 # Orders → Warehouse image and disabled runtime package
 
-**Local preparation only. No image build, deployment, test, Registry request or Kafka topic data.** Application source is published in `kaas` at `e90777502e715bf99bad1404089c9ef9a9da9a0e`, under `examples/orders-warehouse`. This package is published under `packaging/orders-warehouse`, outside active GitOps roots. It changes no current service pin or setting.
+**Runtime preparation remains disabled. Image build/publication completed separately; no deployment, test, Registry schema request or Kafka topic data.** Application source is published in `kaas` at `e90777502e715bf99bad1404089c9ef9a9da9a0e`, under `examples/orders-warehouse`. This package is published under `packaging/orders-warehouse`, outside active GitOps roots. It changes no current service pin or setting.
 
 ## Prepared assets
 
@@ -10,13 +12,13 @@
 | `context.local/` (not published) | Original local binary + Dockerfile + source lock stay in the shared workspace. Reassemble with `prepare_context.py` when a matching approved binary is available. No binary is committed. |
 | `prepare_context.py` | Recreates a context from an existing local Git commit and matching binary; hashes/ELF header checked; refuses overwrite; no network/build/application calls. |
 | `build.disabled.yaml` | Proposed binary-input ImageStream/BuildConfig. No triggers. Not applied or started. BuildConfig has no Kubernetes suspend field: the hold is no registration/start, not an enforced API switch. |
-| `tenant-a.disabled.yaml` | Arming ConfigMap false, runtime ConfigMap false/unfilled, suspended Job with unbuilt image sentinel. Default candidate. |
+| `tenant-a.disabled.yaml` | Arming ConfigMap false, runtime ConfigMap false/unfilled, suspended Job with verified image digest. Default candidate. |
 | `tenant-b.disabled.yaml` | Independent alternative using B's own topic/group/credentials. Not cross-tenant access; never run concurrently with A on this receipt claim. |
 | `registry-egress.disabled.yaml.template` | Narrow route TCP443 policy template; CIDR deliberately unresolved. Not valid for deployment until the effective route/CNI path is reviewed. |
 | `delivery-contract.disabled.json` | Exact credential/CA references, unresolved inputs, storage safety, proposed resource budget and disabled status. No Secret values or Secret creation manifests. |
 | `preparation-record.json`, `sha256.json` | File assembly/static inspection evidence and fingerprints. No runtime PASS. |
 
-The Job has independent holds: `suspend:true`, init arming=false, runtime execution=false and absent authority/baseline, missing `-execute`, and a deliberately unbuilt `image.invalid` reference. Do not interpret annotations as admission controls. Future activation must explicitly resolve all holds in a separate reviewed package. No apply/start/execute command was run or is embedded in automation.
+The Job has independent holds: `suspend:true`, init arming=false, runtime execution=false and absent authority/baseline, missing `-execute`, and a digest-pinned image without an execution argument. Do not interpret annotations as admission controls. Future activation must explicitly resolve all holds in a separate reviewed package. No apply/start/execute command was run or is embedded in automation.
 
 ## Image build, when separately authorized
 
@@ -26,7 +28,7 @@ The Dockerfile copies only the binary and nonsecret source lock into the previou
 
 The BuildConfig requests 100m CPU/128Mi RAM, limits 500m/512Mi, timeout600s, no automatic triggers, binary input only. A future owner starts one build manually using the sealed context. No source webhook or runtime Job activation is part of that build. Air-gapped use requires the same base digest available through an approved local mirror; any path adaptation must preserve verified digest/source accounting.
 
-After an authorized build: retain Build/output identity and logs; verify output digest, extracted binary/source-lock hashes, architecture and required loader/libraries/certificate trust; then pin **both** Job image references (init + main) to the verified digest. No application execution or producer/consumer test is required merely to inspect image contents. Local `readelf` shows this binary needs glibc symbols up to GLIBC_2.34 and libm/libresolv/libc/loader; presence and resolution inside the built image remain unverified. No image digest or successful build is invented here.
+After an authorized build: retain Build/output identity and logs; verify output digest, extracted binary/source-lock hashes, architecture and required loader/libraries/certificate trust; then pin **both** Job image references (init + main) to the verified digest. No application execution or producer/consumer test is required merely to inspect image contents. Local `readelf` shows this binary needs glibc symbols up to GLIBC_2.34 and libm/libresolv/libc/loader; presence and required GLIBC-version availability in the built image were inspected; actual dynamic-loader execution remains untested. Current build/digest verification is recorded in IMAGE-BUILD.md; no functional result is claimed.
 
 ## Runtime design
 
@@ -50,17 +52,17 @@ The new application directory is a future write to existing evidence storage, no
 
 ## What remains before deployment
 
-1. **Build and verify the application image**, then pin both image references. Build assets are prepared; no image was built here.
+1. **Build and verify the application image**, then pin both image references. COMPLETED for the pinned image; see IMAGE-BUILD.md.
 2. **Accept and register OrderCreated v1 and its artifact-only rules**, using the existing disabled schema-publication request; collision/readback and writer/reader permission checks required. No Registry object is registered yet.
 3. **Deliver two Registry API tokens and Route CA bundle** through an approved mechanism. References are prepared, values absent. The existing UI PKCE login is not a proven noninteractive machine grant. Tokens need at least360s remaining at execution; avoid delivering so early they expire while the Job stays suspended. No password grant, new account or auth weakening is proposed.
 4. **Refresh environment readiness:** current health/Argo checkout warning, source/ownership, credential/CA delivery, exact group Empty + committed=end offsets/exclusivity, namespace UID/GID, PVC permissions/free space and runtime admission. Current package makes no fresh health claim.
 5. **Resolve the exact permitted HTTPS Route egress path** and CA trust; finish the deliberately unresolved narrow policy if the installed effective rules require it. Do not broaden permissions as an implicit workaround.
 6. **Approve the bounded runtime/deployment window and persistent subdirectory/export access**; fill a separate private execution config/run ID/authority/offset baseline within2minutes of application start. Review effective diff and budget, then explicitly authorize any deployment/run. Do not simply apply every file in this directory.
 
-These are deployment prerequisites, not a new qualification campaign. Existing unchanged service evidence is reused. Behavior of this new application, mounted credentials, group operations and image remains untested; compilation and manifest parsing do not prove it works.
+These are deployment prerequisites, not a new qualification campaign. Existing unchanged service evidence is reused. Behavior of this new application, mounted credentials and group operations remains untested; compilation and manifest parsing do not prove it works.
 
 The original preparation ran no tests, live checks, build, deployment, topic traffic, commit or push. `preparation-record.json` preserves that historical scope and its zero publication counters; references to shared-workspace paths remain provenance, not repository-local files. Publishing this package changes source/documentation only. Deployment remains disabled; no cluster or Kafka operation accompanies publication. `kaas-demo` is unchanged.
 
 ## Reassembling the local context later
 
-After obtaining the matching approved local binary, run the file-only helper with `--repo <kaas-checkout> --binary <matching-binary> --output <new-context-directory>`. It reads the pinned Git commit locally and refuses to overwrite an existing directory. It does not compile, start a build, deploy or execute the application. Keep contexts, binary archives, tokens and private execution configurations out of Git. Source, binary hash, base digest and target architecture are pinned; the application image digest is intentionally null until a build is verified.
+After obtaining the matching approved local binary, run the file-only helper with `--repo <kaas-checkout> --binary <matching-binary> --output <new-context-directory>`. It reads the pinned Git commit locally and refuses to overwrite an existing directory. It does not compile, start a build, deploy or execute the application. Keep contexts, binary archives, tokens and private execution configurations out of Git. Source, binary hash, base digest and target architecture are pinned; the immutable build-input lock retains its original null digest as historical provenance; the current published digest is in image-result.json and both disabled manifests.

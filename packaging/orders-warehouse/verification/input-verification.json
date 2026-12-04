@@ -1,0 +1,16 @@
+{
+  "package_commit": "b1ab91657a9bb13dae69320bbccbcd83f7526050",
+  "source_commit": "e90777502e715bf99bad1404089c9ef9a9da9a0e",
+  "context_sha256": {
+    "orders-warehouse": "b218061568667aed340608fdc0db10876dd20c39b125f44d731d3f271e569047",
+    "Dockerfile": "b9d722871c3531220b0e894133b2ec843d46d189f89a339949161e5976b17b5d",
+    "source-lock.json": "ebc0c9f2216ad508fd7c452b1f662bddfa12fe491b2904efb201bb3821a1c443"
+  },
+  "demo_status": " M qualification/r3/progress.json\n?? docs/gravitino-scope-decision-2026-11-27.md\n",
+  "demo_dirty_sha256": {
+    "qualification/r3/progress.json": "f9b434b0d4afaf0383f41bca32772fc958c64215bae0d9452adb9182fd02f7c2",
+    "docs/gravitino-scope-decision-2026-11-27.md": "03334ee0de9eb55e191235bde0dc1ff9b1ef63c85379f0f3c92b830e17728580"
+  },
+  "sandbox_auth": "HTTP401 via oc whoami; no cluster write",
+  "build_started": false
+}

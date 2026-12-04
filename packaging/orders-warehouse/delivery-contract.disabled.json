@@ -2,7 +2,7 @@
   "deployment_enabled": false,
   "execution_enabled": false,
   "source_commit": "e90777502e715bf99bad1404089c9ef9a9da9a0e",
-  "image_digest": null,
+  "image_digest": "sha256:634802d8bcaa023c88fca4bcf4f45bbf013b304594475b27dcef60b0a234d83e",
   "registry_tokens": {
     "orders": {
       "secret_reference": "kaas-demo/kaas-orders-warehouse-orders-registry-token",
@@ -77,8 +77,12 @@
     "Registry tokens",
     "CA bundle",
     "schema artifact",
-    "container image",
-    "Kubernetes objects",
-    "private enabled configuration"
+    "private enabled configuration",
+    "runtime Jobs, arming/runtime ConfigMaps, delivery Secrets and CA ConfigMap",
+    "OpenShift BuildConfig"
+  ],
+  "image_reference": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-orders-warehouse@sha256:634802d8bcaa023c88fca4bcf4f45bbf013b304594475b27dcef60b0a234d83e",
+  "created_by_separately_authorized_registry_publication": [
+    "ImageStream/tag/image records for kaas-demo/kaas-orders-warehouse"
   ]
 }

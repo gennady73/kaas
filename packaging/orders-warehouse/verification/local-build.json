@@ -1,0 +1,22 @@
+{
+  "status": "LOCAL_IMAGE_BUILT_PUBLISHED_CONTENT_VERIFIED",
+  "package_commit": "b1ab91657a9bb13dae69320bbccbcd83f7526050",
+  "source_commit": "e90777502e715bf99bad1404089c9ef9a9da9a0e",
+  "build_command": "podman build --pull=never --network=none --tag localhost/kaas-orders-warehouse:b1ab916 --file Dockerfile .",
+  "exit_code": 0,
+  "image_id": "0a3d1fc7a259ffdd6cbcaf8469f75763f4368e7a84e3ef731a0985cd31ecb081",
+  "image_id_is_not_registry_manifest_digest": true,
+  "base_repo_digests": [
+    "registry.redhat.io/amq-streams/kafka-42-rhel9@sha256:ccca1fa9be261fac850b918c27cecdd31bc2bbe85baf9c8a268db96ee332aa05",
+    "registry.redhat.io/amq-streams/kafka-42-rhel9@sha256:ce7dc91b664600c6f06e1df3d6b56a4684bb779865d9c28b4df648addd89189d"
+  ],
+  "new_application_tests": 0,
+  "application_starts": 0,
+  "image_build_location": "local rootless Podman; prepared OpenShift BuildConfig was not registered or started",
+  "runtime_deployments": 0,
+  "registry_publication": "OWNER_APPROVED_COMPLETED_DIGEST_READBACK_VERIFIED",
+  "registry_state_changed": true,
+  "artifact_verification": "image filesystem mounted/unmounted; binary/source-lock hashes, config, loader/library/CA files and GLIBC version set inspected; no container or application start",
+  "registry_state_scope": "new image/tag/ImageStream only; no runtime",
+  "manifest_digest": "sha256:634802d8bcaa023c88fca4bcf4f45bbf013b304594475b27dcef60b0a234d83e"
+}

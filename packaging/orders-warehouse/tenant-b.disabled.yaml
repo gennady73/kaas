@@ -71,7 +71,7 @@ spec:
           type: RuntimeDefault
       initContainers:
       - name: prepare-receipt-directory
-        image: image.invalid/kaas/orders-warehouse:unbuilt-e907775
+        image: image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-orders-warehouse@sha256:634802d8bcaa023c88fca4bcf4f45bbf013b304594475b27dcef60b0a234d83e
         command:
         - /bin/sh
         - -ceu
@@ -112,7 +112,7 @@ spec:
           mountPath: /evidence
       containers:
       - name: orders-warehouse
-        image: image.invalid/kaas/orders-warehouse:unbuilt-e907775
+        image: image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-orders-warehouse@sha256:634802d8bcaa023c88fca4bcf4f45bbf013b304594475b27dcef60b0a234d83e
         imagePullPolicy: IfNotPresent
         command:
         - /opt/kaas/orders-warehouse

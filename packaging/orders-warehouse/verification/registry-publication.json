@@ -1,0 +1,13 @@
+{
+  "tag_reference": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-orders-warehouse:source-e907775",
+  "digest": "sha256:634802d8bcaa023c88fca4bcf4f45bbf013b304594475b27dcef60b0a234d83e",
+  "immutable_reference": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-orders-warehouse@sha256:634802d8bcaa023c88fca4bcf4f45bbf013b304594475b27dcef60b0a234d83e",
+  "remote_manifest_sha256_verified": true,
+  "tls_verification": true,
+  "service_ca_used": true,
+  "transport": "temporary localhost port-forward plus CONNECT tunnel; TLS hostname remains internal registry service",
+  "external_route_created": false,
+  "credentials_persisted": false,
+  "application_started": false,
+  "verification_helper_correction": "Missing hashlib import after push; verified already fetched manifest without repeat push"
+}

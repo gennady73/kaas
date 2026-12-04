@@ -1,13 +1,23 @@
 {
   ".gitignore": "6bdcdd69e03e951f94ffc6d352d5f178a9f0aaec2fdcd7bf76a3bbbace807c5c",
   "Dockerfile": "b9d722871c3531220b0e894133b2ec843d46d189f89a339949161e5976b17b5d",
-  "README.md": "2c6a5ad83b1e3f0e1bf97368f6de84d97e3d26e0b181226532b2ea955a70f1b4",
+  "IMAGE-BUILD.md": "de614f7cf91055f6a89e9b7327622623848e8b6eb0e0de3bc1ae4c04c1e442cc",
+  "README.md": "e2cd2a4a7e2e29ae480c2a8752fae9dbf064e454cdee32adc53daa89ddec5cce",
   "build.disabled.yaml": "f9c1821bad3590bfe1c86345d5727c2729961730367cb65177e63a011b38eea3",
-  "delivery-contract.disabled.json": "0aa906a4b7e32e74dd29633ccf0ea43ccd2de373fbfa49bfdb3e95fbfc81bf54",
+  "delivery-contract.disabled.json": "e8fcc6998f18b9fbfdbec0c3981e59d8e36ed7a30f177197e7d5103ab20409dc",
+  "image-result.json": "f72774d64dcd8e97bf27691ff95c296a2731d594e529023051de198083ceac75",
   "preparation-record.json": "f6b7e3273ac8deb898bc09ffb5799b01ef8c95dc2168de17062495081b20143b",
   "prepare_context.py": "6d3ab5d5455839bb8d086a07f05f0d4bbe167dd61a7791227c11309fa7f98c0e",
   "registry-egress.disabled.yaml.template": "2191cab099acf8a4e679735e19978e2c00a90e17fbdb2bd48ce88bba96f1ba15",
   "source-lock.json": "ebc0c9f2216ad508fd7c452b1f662bddfa12fe491b2904efb201bb3821a1c443",
-  "tenant-a.disabled.yaml": "8cf1f9befef9712deb0cf6690bba18591786ac25ca6ca53087da0911c3c9d7b1",
-  "tenant-b.disabled.yaml": "79383f98dc5cb1dc91a8a05c518976ac22a165a3bf8ad9abd440b5583fc1235b"
+  "tenant-a.disabled.yaml": "76a503c254131bafcc932e6207692ac2e75c883f494db277a971d6f638375a89",
+  "tenant-b.disabled.yaml": "4f5febaf4cd38a55b850260cbd59f67b545f5cee00ff00f543d4220d2842070c",
+  "verification/approval-hold.json": "5435e3f4b07e0116c90a30ceea7bc8e1c3572ec0fea1ebe970ee74c105889676",
+  "verification/image-content-verification.json": "106fd0afe92fb68d53fd8afb710f40379acffad8b2998bd3263bd2fc34c60dc9",
+  "verification/input-verification.json": "405918f4170e6bb90ee5d8817634b8e170fa121f8581ce147048db052bdf9eda",
+  "verification/local-build.json": "d48d7208e70d117700ba70ebf098490f38211934b97e662a3dcbcb035c9cd471",
+  "verification/registry-publication.json": "9a166669588b051f9131bd9c2086a4357ad12c9c8d1248f4200408ac1cfb3cf5",
+  "verification/remote-manifest.json": "634802d8bcaa023c88fca4bcf4f45bbf013b304594475b27dcef60b0a234d83e",
+  "verification/sandbox-image-readback.json": "d99ef045894927411a306aa97a4f4b453cf947157046c2afb8564d0fa75bf1e7",
+  "verification/session-closeout.json": "195b8109196a499525839f397efe495ca028bc41ac23fc53cbb933139cfa7d43"
 }

@@ -1,0 +1,15 @@
+{
+  "imagestreamtag": "kaas-orders-warehouse:source-e907775",
+  "namespace": "kaas-demo",
+  "uid": "cf46492e-2959-4ec3-a7ae-1eeaf230f54c",
+  "resource_version": "2479061",
+  "digest": "sha256:634802d8bcaa023c88fca4bcf4f45bbf013b304594475b27dcef60b0a234d83e",
+  "image_reference": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-orders-warehouse@sha256:634802d8bcaa023c88fca4bcf4f45bbf013b304594475b27dcef60b0a234d83e",
+  "runtime_user": "1001:0",
+  "entrypoint": [
+    "/opt/kaas/orders-warehouse"
+  ],
+  "cmd": null,
+  "matches_remote_manifest": true,
+  "application_started": false
+}

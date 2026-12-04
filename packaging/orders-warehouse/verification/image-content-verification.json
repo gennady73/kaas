@@ -1,0 +1,65 @@
+{
+  "image_id": "0a3d1fc7a259ffdd6cbcaf8469f75763f4368e7a84e3ef731a0985cd31ecb081",
+  "architecture": "amd64",
+  "os": "linux",
+  "runtime_user": "1001:0",
+  "entrypoint": [
+    "/opt/kaas/orders-warehouse"
+  ],
+  "cmd": null,
+  "application_started": false,
+  "files": {
+    "/opt/kaas/orders-warehouse": {
+      "bytes": 21311616,
+      "sha256": "b218061568667aed340608fdc0db10876dd20c39b125f44d731d3f271e569047",
+      "mode": "0o555"
+    },
+    "/opt/kaas/source-lock.json": {
+      "bytes": 911,
+      "sha256": "ebc0c9f2216ad508fd7c452b1f662bddfa12fe491b2904efb201bb3821a1c443",
+      "mode": "0o444"
+    },
+    "/lib64/libm.so.6": {
+      "bytes": 912968,
+      "sha256": "f0734a09a0602ccde6b98ea7fbb3c9cfc62b3a4cf4a7b17ccd36d774ca22b8df",
+      "mode": "0o755"
+    },
+    "/lib64/libresolv.so.2": {
+      "bytes": 70520,
+      "sha256": "77d020b5b6c91acd1f996021ab9bda9a6c2e3923216fe462863003e62be6314f",
+      "mode": "0o755"
+    },
+    "/lib64/libc.so.6": {
+      "bytes": 2549360,
+      "sha256": "c6b12761834ea9a2fde7a17682ebfaf37982a0df6e9345e5b9d298ac1ca3c746",
+      "mode": "0o755"
+    },
+    "/lib64/ld-linux-x86-64.so.2": {
+      "bytes": 938792,
+      "sha256": "58b211cde994b9373c9a39abeb2633191b832574c7ca0bd44e362d33e0cc6111",
+      "mode": "0o755"
+    },
+    "/etc/pki/tls/certs/ca-bundle.crt": {
+      "bytes": 223752,
+      "sha256": "00411c197b16f659945fba3c2f970a26030f56eef5d445c913cb59a089c813b9",
+      "mode": "0o444"
+    }
+  },
+  "glibc_required": [
+    "GLIBC_2.14",
+    "GLIBC_2.17",
+    "GLIBC_2.2.5",
+    "GLIBC_2.25",
+    "GLIBC_2.28",
+    "GLIBC_2.29",
+    "GLIBC_2.3",
+    "GLIBC_2.3.2",
+    "GLIBC_2.3.4",
+    "GLIBC_2.32",
+    "GLIBC_2.34",
+    "GLIBC_2.7"
+  ],
+  "glibc_required_symbols_available": true,
+  "source_lock_matches_context": true,
+  "scope": "offline filesystem/config/ELF inspection; no application execution, dynamic-loader invocation or functional test"
+}

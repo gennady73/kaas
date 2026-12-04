@@ -1,0 +1,47 @@
+{
+  "status": "IMAGE_BUILT_PUBLISHED_CONTENT_VERIFIED_RUNTIME_DISABLED",
+  "package_commit": "b1ab91657a9bb13dae69320bbccbcd83f7526050",
+  "application_source_commit": "e90777502e715bf99bad1404089c9ef9a9da9a0e",
+  "image_reference": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-orders-warehouse@sha256:634802d8bcaa023c88fca4bcf4f45bbf013b304594475b27dcef60b0a234d83e",
+  "manifest_digest": "sha256:634802d8bcaa023c88fca4bcf4f45bbf013b304594475b27dcef60b0a234d83e",
+  "local_image_id": "0a3d1fc7a259ffdd6cbcaf8469f75763f4368e7a84e3ef731a0985cd31ecb081",
+  "binary_sha256": "b218061568667aed340608fdc0db10876dd20c39b125f44d731d3f271e569047",
+  "source_lock_sha256": "ebc0c9f2216ad508fd7c452b1f662bddfa12fe491b2904efb201bb3821a1c443",
+  "architecture": "amd64",
+  "os": "linux",
+  "runtime_user": "1001:0",
+  "entrypoint": [
+    "/opt/kaas/orders-warehouse"
+  ],
+  "cmd": null,
+  "verification": [
+    "Dockerfile binary hash guard passed",
+    "Image filesystem extracted/mounted without application or container start",
+    "Binary and source lock match pinned input",
+    "Required loader/libc/libm/libresolv files and GLIBC symbol version set present",
+    "CA bundle present",
+    "Published manifest fetched by immutable digest with TLS verification",
+    "Sandbox ImageStreamTag digest/config matches manifest"
+  ],
+  "build_method": "Local rootless Podman, cached pinned base, build network disabled; OpenShift BuildConfig not registered or started",
+  "registry_publication_authorized_separately": true,
+  "deployment_enabled": false,
+  "execution_enabled": false,
+  "runtime_jobs_registered": 0,
+  "application_starts": 0,
+  "tests_run": 0,
+  "kafka_records": 0,
+  "image_functional_validation": "NOT_RUN",
+  "limitations": [
+    "File/config/ELF checks do not prove runtime DNS/TLS/SCRAM/Registry/group/storage behavior",
+    "Original source-lock.json is immutable prebuild input; its image_built=false/image_digest=null fields are historical, current result is this file",
+    "No new readiness, capacity or production acceptance claim"
+  ],
+  "registry_transport": "temporary local tunnel to existing registry service; HTTPS service hostname and service CA verification retained; no new external Route",
+  "remaining": [
+    "Schema agreement/publication/readback",
+    "Registry tokens/CA delivery",
+    "Fresh effective health/admission/network/group-offset/storage readiness",
+    "Approve exact deployment/run and receipt/export authority"
+  ]
+}
