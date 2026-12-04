@@ -1,6 +1,6 @@
 # Orders to Warehouse onboarding and connection worksheet
 
-Working worksheet, version 0.4, December 4, 2026. Application owners, the platform owner and operations can use this together to complete the handoff for the existing sandbox. Companion: [customer conversation example](conversation-example.md).
+Working worksheet, version 0.5, December 4, 2026. Application owners, the platform owner and operations can use this together to complete the handoff for the existing sandbox. Companion: [customer conversation example](conversation-example.md).
 
 **Scope SET by user: bounded demonstration only.** Ongoing application workload requirements remain OPEN and deferred; they are not prerequisites for documenting this tested example. Future-use decisions below remain explicit discussion items rather than requirements to extend the demonstration.
 
@@ -37,7 +37,7 @@ Handoff: the service owner gives both application owners an agreed ownership and
 | Artifact rules | FULL validity; BACKWARD compatibility. | SET. Orders owns event meaning and semantic changes; Warehouse review is required for changes affecting consumption. **OPEN — coordinated rollout/replay procedure.** |
 | Wire format | `kaas-avro-envelope-v1`: JSON containing schema group/artifact/version/hash plus base64 Avro payload. The entire envelope is the Kafka value. | **TESTED and SET by user — retain for the Orders/Warehouse example.** Standard serializer migration remains a separate design decision. |
 | Schema lookup | Each role independently retrieves and checks exact v1 content at startup. No auto-registration or `latest` lookup. | TESTED. Registry validates schema publication; application code validates event content. |
-| Warehouse effect | Exclusive per-event JSON receipt, file and directory sync, then explicit next-offset commit. | TESTED. **OPEN — actual Warehouse business store, deduplication and transaction boundary.** |
+| Warehouse effect | Exclusive per-event JSON receipt, file and directory sync, then explicit next-offset commit. | **TESTED and SET by user for the bounded demonstration.** Real Warehouse database, automated recovery and exactly-once business processing remain separate design decisions. |
 | Ordering and concurrency | One partition; example manually assigns partition 0 and requires exclusive, inactive, caught-up group use. | SET/TESTED. **OPEN — partition key, processing concurrency and ordering requirements for ongoing applications.** |
 
 Definition: [order-created-v1.avsc](../../examples/orders-warehouse/order-created-v1.avsc). Implementation: [main.go](../../examples/orders-warehouse/main.go).
@@ -110,7 +110,7 @@ The immutable tested image reference is:
 image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-orders-warehouse@sha256:08dac328512fd6547578ff4ec92c0face4e9363b765f144ed00082cce03883f5
 ```
 
-The demo stores receipts on existing PVC `kaas-demo/kaas-r2-native-evidence`, under an isolated Orders/Warehouse directory mounted at `/evidence/orders-warehouse`. This is the demo receipt store; **OPEN — select the real Warehouse business persistence and recovery design**. Do not reuse a completed run directory or overwrite receipts.
+The demo stores receipts on existing PVC `kaas-demo/kaas-r2-native-evidence`, under an isolated Orders/Warehouse directory mounted at `/evidence/orders-warehouse`. **SET by user — retain durable JSON receipts as the bounded demonstration’s Warehouse processing result.** Preserve partial receipts, journal and offset evidence after an interruption. Application owners reconcile outcomes, coordinated by Operations, before any separately authorized retry or replay. Do not reuse a completed run directory or overwrite receipts. Real Warehouse database, automated recovery and exactly-once business processing remain separate design decisions.
 
 The successful example reconciled all four ACKs, receipts and commits, with no missing, duplicate or unresolved records. Recorded offsets advanced from 6029 to 6033. Those offsets are historical outcomes, not inputs for another run. Both demo Jobs remain suspended in the recorded end state, and checked-in runtime templates remain disabled.
 
@@ -140,7 +140,7 @@ Complete these decisions in order; the roles above remain responsible for their 
 4. Credential responsibility split is agreed for the bounded demonstration; named custodians and rotation/revocation procedures remain open. Bounded-demonstration placement and network/trust ownership are agreed; defer ongoing placement, outside-cluster access and credential lifecycle design.
 5. Agree Warehouse persistence, retry/replay, telemetry and incident procedures.
 
-The next discussion decision is Warehouse persistence and retry/replay behavior for the bounded demonstration. Remaining contacts and future-use implementation details can stay explicitly open. No rerun is required to accept the example as tested. This worksheet grants no deployment, sync, traffic or credential-refresh authority.
+The next discussion decision is telemetry and incident-evidence handoff for the bounded demonstration. Remaining contacts and future-use implementation details can stay explicitly open. No rerun is required to accept the example as tested. This worksheet grants no deployment, sync, traffic or credential-refresh authority.
 
 ## Source and validation record
 
