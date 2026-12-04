@@ -1,8 +1,10 @@
 # Sandbox cleanup plan — review only
 
-**No cleanup is authorized or executed by this plan.** Preserve the running KaaS service, its evidence and the current manual controls. The inventory used read-only API requests; no tests, Pod logs, exec, mutations, deletion, source changes or external notifications occurred.
+**Phase 1 completed under explicit owner approval:**56 inactive Jobs and22 owned terminal Pods removed after archiving; KaaS, evidence services and all PVCs preserved. See the [execution result and December 4 refresh](cleanup-phase1-result.md).
 
-## What was found
+The remaining phases are proposals only. The original planning inventory below used read-only API requests and executed no cleanup; the later Phase 1 authority/result is recorded separately. Publication does not authorize further stopping, deletion, testing or notifications.
+
+## Original inventory before Phase 1
 
 | Resource group | Observed | Proposed treatment |
 |---|---:|---|
@@ -51,7 +53,9 @@ The 1 GiB `kaas-r2-native-evidence` PVC holds multiple generations; use the late
 
 ## Phased proposal
 
-### 1. Retire execution artifacts after archive checks
+### 1. Completed — execution artifacts archived and retired
+
+The following was the reviewed procedure. It completed for all 56 approved Jobs and22 owned Pods; their absence is now expected. Do not recreate or remove additional resources to repeat this phase.
 
 Prepare the exact approved subset of 56 inactive Jobs and their owned Pods, retaining UIDs, outcomes, resource/image/source references, required sanitized logs, journals, receipts, offsets, seals and export verification. Recheck no active Job/Pod or pending controller operation immediately before a later action. Existing suspended and terminal state is preserved until approval. Keep all evidence Deployments/Services/PVCs in this first phase.
 
@@ -79,4 +83,4 @@ After the latest custody deadline, a complete live/exported index, any remaining
 
 Stop a later cleanup on new/active work, UID/owner mismatch, a protected dependency, incomplete unique evidence/export, an unexpired custody hold, unexpected cascade/finalizer behavior or a service health/source change. Use read-only health/ownership checks, not producer/consumer tests, to confirm preservation.
 
-**Smallest next action after explicit approval:** finish the per-run archive ledger and retire the approved inactive Job / owned Pod subset, keeping both evidence services and all PVCs. No phase, test, source sync, deletion or external notification is enabled by this document. Publishing this plan is documentation only; it does not authorize or execute cleanup. The running sandbox remains unchanged.
+**Phase 1 is complete.** No remaining phase, test, source sync, deletion or external notification is enabled by this document. A separately approved Phase 2 may stop only the two evidence Deployments reversibly while preserving Services/configuration/credentials and all PVCs. Archive custody now extends through at least December 10, 18:07:54 Israel time; see the result receipt. Do not act on that proposal without separate approval.

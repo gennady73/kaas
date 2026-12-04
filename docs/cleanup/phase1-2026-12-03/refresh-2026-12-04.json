@@ -1,0 +1,197 @@
+{
+  "scope": "READ_ONLY_REFRESH_NO_FURTHER_CLEANUP",
+  "authenticated_identity": "admin",
+  "observed_utc": "2026-12-04T05:36:03.241053+00:00",
+  "prior_phase1_jobs_deleted": 56,
+  "prior_phase1_pods_deleted": 22,
+  "current_jobs": {
+    "kaas-demo": [],
+    "kaas-kafka": [],
+    "kaas-r3-negative-peer": []
+  },
+  "current_applications": {
+    "kaas-c5-operator": {
+      "uid": "a8b2c0e9-855b-45a5-a02c-a5341857bef2",
+      "sync": "Synced",
+      "health": "Healthy",
+      "source_pin": "d8dac192d30a98c1ad7c3a1e9c077b8dea85c248"
+    },
+    "kaas-c5-postgres": {
+      "uid": "714863d4-5fbb-4e50-af8c-409963524764",
+      "sync": "Synced",
+      "health": "Healthy",
+      "source_pin": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+    },
+    "kaas-c5-registry": {
+      "uid": "5fb6c6e7-9479-455a-9e9c-9dd43560b334",
+      "sync": "Synced",
+      "health": "Healthy",
+      "source_pin": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+    },
+    "kaas-dashboard-recordings": {
+      "uid": "542c6dac-4e5f-4a6c-9549-909a36e787eb",
+      "sync": "Synced",
+      "health": "Healthy",
+      "source_pin": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+    },
+    "kaas-demo-kafka": {
+      "uid": "39a56327-62fd-4830-8e79-b4d8a1abc0fa",
+      "sync": "Synced",
+      "health": "Healthy",
+      "source_pin": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+    },
+    "kaas-demo-monitoring-platform": {
+      "uid": "e18685c2-3c4e-44f4-bce1-5b7791564d7d",
+      "sync": "Synced",
+      "health": "Healthy",
+      "source_pin": "5610bfa484b13599e3218b1bcdb366769deba13d"
+    },
+    "kaas-demo-observability": {
+      "uid": "c5f21950-e9db-493b-bf2a-4aede6fb53da",
+      "sync": "Synced",
+      "health": "Healthy",
+      "source_pin": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+    },
+    "kaas-demo-operator": {
+      "uid": "067ec853-6bff-4c33-a854-2884b19f8045",
+      "sync": "Synced",
+      "health": "Healthy",
+      "source_pin": "7542a93c5aee9aad281c62ba074e1de7db7b7624"
+    },
+    "kaas-r3-config-observer": {
+      "uid": "e64408a5-bafa-4a9d-81bf-1415e293c231",
+      "sync": "Synced",
+      "health": "Healthy",
+      "source_pin": "a113d28508e967dfdf7d5cb15125f2fde370aeb3"
+    },
+    "kaas-sbx-tenants-a": {
+      "uid": "f5a20367-b587-4071-90f0-b2b8d8f5fb20",
+      "sync": "Synced",
+      "health": "Healthy",
+      "source_pin": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+    },
+    "kaas-sbx-tenants-b": {
+      "uid": "42bff491-c1a9-4076-a748-be7246bdf7b2",
+      "sync": "Synced",
+      "health": "Healthy",
+      "source_pin": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+    }
+  },
+  "evidence_deployments": {
+    "kaas-continuity-collector": {
+      "uid": "03b0e229-7733-4d6f-93c8-dbf234842afb",
+      "replicas": 1,
+      "available": 1
+    },
+    "kaas-r2-evidence": {
+      "uid": "83db3eda-9250-404b-8283-36762b151c56",
+      "replicas": 1,
+      "available": 1
+    }
+  },
+  "PVCs": [
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-continuity-collector-data",
+      "uid": "6885cc99-edd2-4a16-a0cf-f8e6bbd7c955",
+      "phase": "Bound",
+      "same_uid_as_phase1_closeout": true
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r2-native-evidence",
+      "uid": "d2cd40eb-6e4b-48d2-a2af-d4b5d10879a2",
+      "phase": "Bound",
+      "same_uid_as_phase1_closeout": true
+    },
+    {
+      "namespace": "kaas-kafka",
+      "name": "data-kaas-dev-dual-role-0",
+      "uid": "c5de6469-b3e0-4c17-9e30-5c1d949b18fa",
+      "phase": "Bound",
+      "same_uid_as_phase1_closeout": true
+    },
+    {
+      "namespace": "kaas-kafka",
+      "name": "data-kaas-dev-dual-role-1",
+      "uid": "c2bd7c96-78d0-442a-a4be-4559c943aa69",
+      "phase": "Bound",
+      "same_uid_as_phase1_closeout": true
+    },
+    {
+      "namespace": "kaas-kafka",
+      "name": "data-kaas-dev-dual-role-2",
+      "uid": "75b00ccd-d16b-4c33-922d-2993dfab4352",
+      "phase": "Bound",
+      "same_uid_as_phase1_closeout": true
+    },
+    {
+      "namespace": "kaas-c5-registry",
+      "name": "registry-postgres-data",
+      "uid": "4e137ae9-fb41-4574-b74b-b43467c35202",
+      "phase": "Bound",
+      "same_uid_as_phase1_closeout": true
+    },
+    {
+      "namespace": "openshift-user-workload-monitoring",
+      "name": "prometheus-user-workload-db-prometheus-user-workload-0",
+      "uid": "21f5726a-4fef-4aed-9373-bf6390f66c2f",
+      "phase": "Bound",
+      "same_uid_as_phase1_closeout": true
+    },
+    {
+      "namespace": "openshift-user-workload-monitoring",
+      "name": "prometheus-user-workload-db-prometheus-user-workload-1",
+      "uid": "73d0f150-cccf-47e2-959f-0175e5d75920",
+      "phase": "Bound",
+      "same_uid_as_phase1_closeout": true
+    },
+    {
+      "namespace": "openshift-user-workload-monitoring",
+      "name": "thanos-ruler-user-workload-data-thanos-ruler-user-workload-0",
+      "uid": "80678758-4818-4c25-a62a-fb9b3bc189fa",
+      "phase": "Bound",
+      "same_uid_as_phase1_closeout": true
+    },
+    {
+      "namespace": "openshift-user-workload-monitoring",
+      "name": "thanos-ruler-user-workload-data-thanos-ruler-user-workload-1",
+      "uid": "783f0d42-8d8c-43e4-86de-1be32607c462",
+      "phase": "Bound",
+      "same_uid_as_phase1_closeout": true
+    }
+  ],
+  "kafka_ready": true,
+  "brokers_ready": 3,
+  "current_kaas_demo_pods": [
+    {
+      "name": "kaas-continuity-collector-6f59f9897f-x2nm7",
+      "phase": "Running",
+      "owner_kind": "ReplicaSet"
+    },
+    {
+      "name": "kaas-r2-evidence-68fbdb6467-bdz6p",
+      "phase": "Running",
+      "owner_kind": "ReplicaSet"
+    },
+    {
+      "name": "kaas-r304-runner-20261201-1-build",
+      "phase": "Failed",
+      "owner_kind": "Build"
+    },
+    {
+      "name": "kaas-r304-runner-20261201-2-build",
+      "phase": "Succeeded",
+      "owner_kind": "Build"
+    }
+  ],
+  "workspace_archive_hash_matches_prior": true,
+  "sandbox_archive_last_verified_utc": "2026-12-03T16:12:00.692731+00:00",
+  "sandbox_archive_not_reread_today": true,
+  "archive_retain_until_at_least_utc": "2026-12-10T16:07:54.936601+00:00",
+  "tests_run": false,
+  "mutations": 0,
+  "deletions": 0,
+  "R3_08": "SUSPENDED_BY_OWNER",
+  "external_notifications_enabled": false
+}

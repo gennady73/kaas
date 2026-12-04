@@ -1,0 +1,55 @@
+{
+  "status": "PASS_PHASE1_ARCHIVED_AND_REMOVED_INACTIVE_TEST_JOBS",
+  "jobs_deleted": 56,
+  "owned_terminal_pods_deleted": 22,
+  "remaining_test_jobs": {
+    "kaas-demo": [],
+    "kaas-r3-negative-peer": [],
+    "kaas-kafka": []
+  },
+  "remaining_kaas_demo_pods": [
+    {
+      "name": "kaas-continuity-collector-6f59f9897f-x2nm7",
+      "phase": "Running",
+      "owner_kind": "ReplicaSet"
+    },
+    {
+      "name": "kaas-r2-evidence-68fbdb6467-bdz6p",
+      "phase": "Running",
+      "owner_kind": "ReplicaSet"
+    },
+    {
+      "name": "kaas-r304-runner-20261201-1-build",
+      "phase": "Failed",
+      "owner_kind": "Build"
+    },
+    {
+      "name": "kaas-r304-runner-20261201-2-build",
+      "phase": "Succeeded",
+      "owner_kind": "Build"
+    }
+  ],
+  "protected_resource_fingerprints_unchanged": 50,
+  "PVCs_preserved": 10,
+  "PVs_preserved": 10,
+  "evidence_services_running": 2,
+  "evidence_Deployments_replicas_each": 1,
+  "Argo_Applications_unchanged_synced_healthy": 11,
+  "service_pin_unchanged": "328468f2ba7f7a41dfa61985d88e2362517a57f8",
+  "protected_pod_UIDs_container_IDs_restart_counts_unchanged": true,
+  "archive_sha256": "7d70f8b4e4527edc383c49949f23b94c02a72a7f1e77838ee984f26064d47dba",
+  "archive_bytes": 15236120,
+  "archive_copies_verified": 2,
+  "sandbox_archive": "/var/lib/r2/cleanup-archive/phase1-20261203-7d70f8b4e452.tar.gz",
+  "sandbox_archive_retain_until_at_least_utc": "2026-12-10T16:07:54.936601+00:00",
+  "preserved_prior_evidence_files_overwritten": 0,
+  "tests_run": false,
+  "new_Jobs_or_Pods_started": 0,
+  "Kafka_topic_data_sent": 0,
+  "Phase2_or_3_actions": false,
+  "R3_08": "SUSPENDED_BY_OWNER",
+  "external_notifications_enabled": false,
+  "observed_utc": "2026-12-03T16:12:00.692731+00:00",
+  "publication_boundary": "Saved December 3 execution result; later December 4 passive refresh is separate. No cluster access or further cleanup for publication.",
+  "further_cleanup_authorized": false
+}

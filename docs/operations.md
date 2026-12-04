@@ -29,9 +29,9 @@ For a reversible configuration regression, prepare a reviewed revert to the know
 
 Retained Kafka claims and the database PVC are not independent backups. Before production, establish the inherited infrastructure evidence plus appropriate Registry/PostgreSQL/identity backup-and-restore ownership, references and procedure. An export in the same workspace is not a separate failure-domain backup.
 
-Retirement and cleanup require an explicit resource inventory, ownership/data-retention decision and separate deletion authorization. The old `kaas-demo` service, historical Jobs and Argo Applications are left unchanged by preparation of this repository.
+Retirement and cleanup require an explicit resource inventory, ownership/data-retention decision and separate deletion authorization. The original source preparation left existing resources unchanged. The later approved Phase 1 retired obsolete test Jobs/owned Pods while preserving the service and Argo Applications; its execution record is linked below.
 
 
-## Proposed historical-resource cleanup
+## Historical-resource cleanup
 
-See the [sandbox cleanup plan](cleanup-plan.md) and its dated inventory for a read-only review of obsolete test/runtime artifacts. It is not deletion authority. Service owners, all required evidence/storage and suspension controls remain protected; no cleanup has been executed.
+[Phase 1 completed](cleanup-phase1-result.md): 56 inactive Jobs and 22 owned terminal Pods archived and removed. The [remaining sandbox cleanup plan](cleanup-plan.md) and original dated inventory remain proposals for later phases, not further deletion authority. Evidence services and all PVCs remain protected; R3-08 stays suspended.

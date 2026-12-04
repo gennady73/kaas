@@ -1,0 +1,510 @@
+{
+  "resource_fingerprints_before_equal_after": true,
+  "resources": {
+    "Deployment|kaas-demo|kaas-continuity-collector": {
+      "uid": "03b0e229-7733-4d6f-93c8-dbf234842afb",
+      "generation": 4,
+      "spec_sha256": "c4b6b6acd605a153883c15fb40d787a40c2a59e247d04c5948d18ceb78ca05f0",
+      "data_sha256": null
+    },
+    "Deployment|kaas-demo|kaas-r2-evidence": {
+      "uid": "83db3eda-9250-404b-8283-36762b151c56",
+      "generation": 4,
+      "spec_sha256": "96aa0391750efebcdc3cf80a24b5e4f1ced859aef9c754aa0cfbaae3cbe1f019",
+      "data_sha256": null
+    },
+    "Service|kaas-demo|kaas-continuity-collector": {
+      "uid": "3184bf90-f161-4f05-a3a8-427c06bd54fc",
+      "generation": null,
+      "spec_sha256": "901b57031b495fc5241497461122ec8e0600b6d3572f97523159354d9f455888",
+      "data_sha256": null
+    },
+    "Service|kaas-demo|kaas-r2-evidence": {
+      "uid": "e4a211d5-0eb3-455f-9142-b503c7655203",
+      "generation": null,
+      "spec_sha256": "362ae8de1a99a6bdaf1daa0a55f7bf9e8ea567d13b2b7fc0ed580826ed630a81",
+      "data_sha256": null
+    },
+    "PersistentVolumeClaim|kaas-demo|kaas-continuity-collector-data": {
+      "uid": "6885cc99-edd2-4a16-a0cf-f8e6bbd7c955",
+      "generation": null,
+      "spec_sha256": "bb857e7f0fcc88418bbc92669dbe17aa36c482717e59bea5ee57754c21b2d4fe",
+      "data_sha256": null
+    },
+    "PersistentVolumeClaim|kaas-demo|kaas-r2-native-evidence": {
+      "uid": "d2cd40eb-6e4b-48d2-a2af-d4b5d10879a2",
+      "generation": null,
+      "spec_sha256": "7c1f8da5c448b2b8db084ba4ff895dec6af4c0a78189f10288d88b3121202bd5",
+      "data_sha256": null
+    },
+    "Deployment|kaas-kafka|kaas-dev-cruise-control": {
+      "uid": "a7fbe229-8edc-45b5-9fa9-06e1bccf4f97",
+      "generation": 1,
+      "spec_sha256": "c3df76bb2d16b673ebf23001b44d169e49996e5503db4fea86c2a884d2768f15",
+      "data_sha256": null
+    },
+    "Deployment|kaas-kafka|kaas-dev-entity-operator": {
+      "uid": "b205ffca-d243-46e9-a941-e53d2fb53974",
+      "generation": 2,
+      "spec_sha256": "f4252c4427e00a5d7458ef856f1038a5526bc8dad74db8d200d3fc2cd492cff7",
+      "data_sha256": null
+    },
+    "Service|kaas-kafka|kaas-dev-cruise-control": {
+      "uid": "c3f7ca5d-384e-4193-9f33-f56dbe5303c1",
+      "generation": null,
+      "spec_sha256": "f4a47a4a174b42e84bb6d42dd459ad6218713363375f2f42a83d060bf4fdce1d",
+      "data_sha256": null
+    },
+    "Service|kaas-kafka|kaas-dev-kafka-bootstrap": {
+      "uid": "eacfd7a3-6608-44d5-8ede-ba568ac9a4d7",
+      "generation": null,
+      "spec_sha256": "ea821512545c9ea3897742b6453abbcf4a6317ff926faec1a6911310b4125fec",
+      "data_sha256": null
+    },
+    "Service|kaas-kafka|kaas-dev-kafka-brokers": {
+      "uid": "57be2062-2d77-4216-a4cc-ea857f64554e",
+      "generation": null,
+      "spec_sha256": "ed64f19ce590f8dcb17f8a5e5a6b3d5cde3c71a98bd05469c9fdfa362cd29ad2",
+      "data_sha256": null
+    },
+    "PersistentVolumeClaim|kaas-kafka|data-kaas-dev-dual-role-0": {
+      "uid": "c5de6469-b3e0-4c17-9e30-5c1d949b18fa",
+      "generation": null,
+      "spec_sha256": "aec8673b77e65c1117698fb5658a301895a2ce3cd1076ac54ef2bbb5771dc747",
+      "data_sha256": null
+    },
+    "PersistentVolumeClaim|kaas-kafka|data-kaas-dev-dual-role-1": {
+      "uid": "c2bd7c96-78d0-442a-a4be-4559c943aa69",
+      "generation": null,
+      "spec_sha256": "1417dc0b16ab0fde6ae5972ec3803b21a42642febf580d4752c538e7c3fd75ab",
+      "data_sha256": null
+    },
+    "PersistentVolumeClaim|kaas-kafka|data-kaas-dev-dual-role-2": {
+      "uid": "75b00ccd-d16b-4c33-922d-2993dfab4352",
+      "generation": null,
+      "spec_sha256": "1d131499efa8743b4a00e2a6b11a9ce41e18befd8d44e983a85947a7aa2cbf9d",
+      "data_sha256": null
+    },
+    "Deployment|kaas-c5-registry|apicurio-registry-operator-v3.3.4-r1": {
+      "uid": "bcb81b78-9bb5-44c3-8c1c-50aefca39c9a",
+      "generation": 6,
+      "spec_sha256": "b1d5831335eb6d4698e1ef29dfbe176b6885ed50eead60191fa1c3ad845a3129",
+      "data_sha256": null
+    },
+    "Deployment|kaas-c5-registry|kaas-c5-registry-app-deployment": {
+      "uid": "8300434a-6827-49dc-9017-54f8c6e1f05d",
+      "generation": 2,
+      "spec_sha256": "65364e24e21a6b2ef60c6529654f4bef3ebd793465e7299faf8e81faf46ca716",
+      "data_sha256": null
+    },
+    "Deployment|kaas-c5-registry|kaas-c5-registry-ui-deployment": {
+      "uid": "44d962ca-a1db-4b04-8cee-31507e418797",
+      "generation": 2,
+      "spec_sha256": "d9a9a113af53f16daf3199b14618bbce0d9ff24a8212f847ee3c5c5c181290d7",
+      "data_sha256": null
+    },
+    "Deployment|kaas-c5-registry|registry-postgres": {
+      "uid": "1c6793cf-7dc7-4475-8922-c135a9a0fcac",
+      "generation": 1,
+      "spec_sha256": "cd324cd09e3589e86a316f2e365ba6821c0cdeb2bffe2f8c1118d8a8113d1485",
+      "data_sha256": null
+    },
+    "Service|kaas-c5-registry|kaas-c5-registry-app-service": {
+      "uid": "62745be2-3206-4738-a30e-bb5b7b484db2",
+      "generation": null,
+      "spec_sha256": "c11783be622b109d9bc6d48ce3d67f1fb1983c4231b383b66989fe4ea2ce1fa2",
+      "data_sha256": null
+    },
+    "Service|kaas-c5-registry|kaas-c5-registry-ui-service": {
+      "uid": "bb783efd-a71c-4799-9a85-49652bfb4527",
+      "generation": null,
+      "spec_sha256": "3c7f7aae76f7597e496de24f2baad3afc045dedc5352f453dffeb4bfd4e17aa7",
+      "data_sha256": null
+    },
+    "Service|kaas-c5-registry|registry-postgres": {
+      "uid": "784c46b8-2927-402c-a9c0-b4ede36015fa",
+      "generation": null,
+      "spec_sha256": "0d29099ff224ddff01b570ecd3b28eab03ced549dd200b83b7134e546b44983c",
+      "data_sha256": null
+    },
+    "Route|kaas-c5-registry|kaas-c5-registry-app": {
+      "uid": "8e51379f-f09d-47ca-9bec-fb1d38d70b74",
+      "generation": 1,
+      "spec_sha256": "5bb310fa7662715489e035e3c4a1a478588498a0d635186dcaa4694046d8a618",
+      "data_sha256": null
+    },
+    "Route|kaas-c5-registry|kaas-c5-registry-ui": {
+      "uid": "cf0891dc-6c77-4434-9a48-045524fbb961",
+      "generation": 1,
+      "spec_sha256": "f140c54c01338e053e70aa12dbd1a80e10bd530829613dd3a5683b254a621f87",
+      "data_sha256": null
+    },
+    "PersistentVolumeClaim|kaas-c5-registry|registry-postgres-data": {
+      "uid": "4e137ae9-fb41-4574-b74b-b43467c35202",
+      "generation": null,
+      "spec_sha256": "381619d892691c7b750fc5854c93835ddd0f903155be6e97fd1ab3fff5737ff8",
+      "data_sha256": null
+    },
+    "PersistentVolumeClaim|openshift-user-workload-monitoring|prometheus-user-workload-db-prometheus-user-workload-0": {
+      "uid": "21f5726a-4fef-4aed-9373-bf6390f66c2f",
+      "generation": null,
+      "spec_sha256": "b16002fcaadde0f1c322b133359d45f448d6a5dfa58adbbc3cc37c5e224fa666",
+      "data_sha256": null
+    },
+    "PersistentVolumeClaim|openshift-user-workload-monitoring|prometheus-user-workload-db-prometheus-user-workload-1": {
+      "uid": "73d0f150-cccf-47e2-959f-0175e5d75920",
+      "generation": null,
+      "spec_sha256": "cda1eac6c0e81b43599ca197bda816ddd6a072dd0d342f415af275a992babd35",
+      "data_sha256": null
+    },
+    "PersistentVolumeClaim|openshift-user-workload-monitoring|thanos-ruler-user-workload-data-thanos-ruler-user-workload-0": {
+      "uid": "80678758-4818-4c25-a62a-fb9b3bc189fa",
+      "generation": null,
+      "spec_sha256": "28eef9002de7a3396284d063c1a6986f39827025788be10a735450474a5a5feb",
+      "data_sha256": null
+    },
+    "PersistentVolumeClaim|openshift-user-workload-monitoring|thanos-ruler-user-workload-data-thanos-ruler-user-workload-1": {
+      "uid": "783f0d42-8d8c-43e4-86de-1be32607c462",
+      "generation": null,
+      "spec_sha256": "1a681d7475e3f2e2a3d902be9d64db862e54e13f6b32c3445ec29af227fc02b0",
+      "data_sha256": null
+    },
+    "Kafka|kaas-kafka|kaas-dev": {
+      "uid": "7cc0bbf7-2503-4a47-9e07-a694992a9b7d",
+      "generation": 3,
+      "spec_sha256": "a8d65c3fdc1fdd16f488160e2d18f2f42514f90344d44095ed5431dff3ae92f1",
+      "data_sha256": null
+    },
+    "KafkaNodePool|kaas-kafka|dual-role": {
+      "uid": "d3f0c961-89d3-4af2-8ca3-a2c3f0e26dc8",
+      "generation": 1,
+      "spec_sha256": "54b66cb020bba676d5653127196cc3dd54a7fc5ad4307eaf6e0c1dda86944c5a",
+      "data_sha256": null
+    },
+    "KafkaTopic|kaas-kafka|kaas-dev-smoke-01": {
+      "uid": "9fd0fb71-e8c7-4bbd-be40-f6a9d610a717",
+      "generation": 1,
+      "spec_sha256": "d187c16ec602b11cb5f2cc281ff7811a0f20a2f55bfa0cfaa6ba16f652385389",
+      "data_sha256": null
+    },
+    "KafkaTopic|kaas-kafka|kaas-dev-smoke-02": {
+      "uid": "a83ce5f8-edd8-4365-bddb-7aac4904ea66",
+      "generation": 1,
+      "spec_sha256": "d187c16ec602b11cb5f2cc281ff7811a0f20a2f55bfa0cfaa6ba16f652385389",
+      "data_sha256": null
+    },
+    "KafkaTopic|kaas-kafka|kaas-dev-smoke-03": {
+      "uid": "df73f53d-cf01-4c21-a10e-b0501fca5b31",
+      "generation": 1,
+      "spec_sha256": "d187c16ec602b11cb5f2cc281ff7811a0f20a2f55bfa0cfaa6ba16f652385389",
+      "data_sha256": null
+    },
+    "KafkaTopic|kaas-kafka|kaas-dev-smoke-04": {
+      "uid": "307d3e16-1456-4ba3-adb4-ed7f989961bf",
+      "generation": 1,
+      "spec_sha256": "d187c16ec602b11cb5f2cc281ff7811a0f20a2f55bfa0cfaa6ba16f652385389",
+      "data_sha256": null
+    },
+    "KafkaTopic|kaas-kafka|kaas-sbx-a-audit": {
+      "uid": "545f3daf-2988-427b-85c3-ab0c196dbe17",
+      "generation": 1,
+      "spec_sha256": "23ee05e0e43f376732ca8c1abfbe03cb11a424dae329fb414ebe711b3896942d",
+      "data_sha256": null
+    },
+    "KafkaTopic|kaas-kafka|kaas-sbx-a-events": {
+      "uid": "c6adc499-8e0c-4b15-9ff8-9e3734ea40a7",
+      "generation": 1,
+      "spec_sha256": "7e0bdb8db5cb644723a78bd06d945761e976db8d7174414cf47a32fbc442f449",
+      "data_sha256": null
+    },
+    "KafkaTopic|kaas-kafka|kaas-sbx-b-audit": {
+      "uid": "64c3c280-f104-4389-be97-b6bcdbde6091",
+      "generation": 1,
+      "spec_sha256": "b10009617ea529f2d2bec773bc883dfbfb5b801cc9518ac7666c5b9203ce1e6c",
+      "data_sha256": null
+    },
+    "KafkaTopic|kaas-kafka|kaas-sbx-b-events": {
+      "uid": "ad446e47-7a08-4108-8dfc-bbc5bee3d6e6",
+      "generation": 1,
+      "spec_sha256": "840b5a3cda457cc7a070b27136537bf8538f2dcf34e2c0cb9473fa48f514a1db",
+      "data_sha256": null
+    },
+    "KafkaUser|kaas-kafka|kaas-r3-config-observer": {
+      "uid": "835441b6-3130-4907-a448-6b6325a7daa1",
+      "generation": 1,
+      "spec_sha256": "909452586a0d74b352c725a04c466ce899df5738ec66f1396e565a04825ba1cc",
+      "data_sha256": null
+    },
+    "KafkaUser|kaas-kafka|kaas-sbx-a-consumer": {
+      "uid": "55e04530-39e6-4571-8a7f-83dd8ca62808",
+      "generation": 2,
+      "spec_sha256": "2d324c255d2c9109b54f291bd68b30ae54a7f9c427ea2d3fd857eeca2f30bad3",
+      "data_sha256": null
+    },
+    "KafkaUser|kaas-kafka|kaas-sbx-a-producer": {
+      "uid": "517396b8-813a-4b75-9c1d-6bc34dfa2965",
+      "generation": 1,
+      "spec_sha256": "84a65cc2c298c0bbd8ed44c0bd13719e717812afe79f6ff4cf4c42887a804b40",
+      "data_sha256": null
+    },
+    "KafkaUser|kaas-kafka|kaas-sbx-b-consumer": {
+      "uid": "862937e3-8b60-4773-ad61-a0b84e689d6f",
+      "generation": 2,
+      "spec_sha256": "402426154129ed32203b03f32f11d5d1135a867fc936cbc7bb6f7b1e9cf770ba",
+      "data_sha256": null
+    },
+    "KafkaUser|kaas-kafka|kaas-sbx-b-producer": {
+      "uid": "076ff566-88b9-44f1-bedd-b23c5df727ff",
+      "generation": 1,
+      "spec_sha256": "31295edd2ac89c69f2a69f150469d99b05f042425f872240497773747c194a06",
+      "data_sha256": null
+    },
+    "KafkaUser|kaas-kafka|kaas-smoke-client": {
+      "uid": "2f972dc2-83c5-43f4-8148-b5386b6a5817",
+      "generation": 1,
+      "spec_sha256": "a742b4c33be5a112d88011e67ea47c7b838e7b369447e305f83b0a1833fc3693",
+      "data_sha256": null
+    },
+    "PodMonitor|kaas-kafka|kaas-dev-broker-metrics": {
+      "uid": "ac0ffca3-e9f1-4ed7-84ac-4dba42e9eaea",
+      "generation": 1,
+      "spec_sha256": "3841fe7c8e66d70a88cb46febab1483c0e242b73d5d892fbd202a80e171a5a0d",
+      "data_sha256": null
+    },
+    "PrometheusRule|kaas-kafka|kaas-dashboard-broker": {
+      "uid": "dd3346e6-65f8-4d63-81da-0fc676aa6cae",
+      "generation": 1,
+      "spec_sha256": "f52baac6846a913275bd89b4a6680ea29e8410f6fbebfc62a0cf3c0618da1556",
+      "data_sha256": null
+    },
+    "PrometheusRule|kaas-demo|kaas-dashboard-evidence-platform": {
+      "uid": "19d8a6a9-4123-4049-a739-5a5b7d002594",
+      "generation": 1,
+      "spec_sha256": "b6652aa6505ede40c207b93185820db3a83b5144dbbd34a243c628aa216c3d02",
+      "data_sha256": null
+    },
+    "ConfigMap|kaas-kafka|kaas-dev-r3-jmx-metrics": {
+      "uid": "a7abfe2d-ece7-42ac-9e0b-66393912813e",
+      "generation": null,
+      "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "data_sha256": "c88d00928b279a3fc37db0d755037791aacf3655c3df24e89fec4db9e377bc81"
+    },
+    "ConfigMap|kaas-c5-registry|registry-postgres-config": {
+      "uid": "60addd15-1607-4d52-955f-ae4740be6aa0",
+      "generation": null,
+      "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "data_sha256": "c60c471907219c461f0f2c44acfaf99925651a44b6019d2e926c598d1b2802cc"
+    },
+    "ConfigMap|kaas-c5-registry|registry-db-ca": {
+      "uid": "65bcdee5-e877-489f-9b7b-e9deb3d765c0",
+      "generation": null,
+      "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "data_sha256": "e48fdc3e1e9a71cc6a7be0290e914d42d8db491c6a8a46c965b2bf471c11c471"
+    }
+  },
+  "PV_fingerprints_before_equal_after": true,
+  "PVs": {
+    "pvc-6885cc99-edd2-4a16-a0cf-f8e6bbd7c955": {
+      "uid": "87a56cf9-eaed-434a-b7f9-063fed7cea8f",
+      "generation": null,
+      "spec_sha256": "697208a381e18287b17fee33e13fa74777f0ad0841315df5ddd8f0673cd5e727",
+      "data_sha256": null
+    },
+    "pvc-d2cd40eb-6e4b-48d2-a2af-d4b5d10879a2": {
+      "uid": "3d2161d2-0b91-4d9a-88d9-02f31b645d31",
+      "generation": null,
+      "spec_sha256": "2800ad9afb2d8af0ea529f77b175a9ecc42e545361c66f2eb6db16939eadc736",
+      "data_sha256": null
+    },
+    "pvc-c5de6469-b3e0-4c17-9e30-5c1d949b18fa": {
+      "uid": "89aa6d29-d4ab-467b-9a8f-8c55754ecd5e",
+      "generation": null,
+      "spec_sha256": "72bb2db453c3e861ebddcb92238b78f7bf7d11f34eafc4db56c06dea8f9b2691",
+      "data_sha256": null
+    },
+    "pvc-c2bd7c96-78d0-442a-a4be-4559c943aa69": {
+      "uid": "9a1bff16-9159-4c10-a270-1cd038505f27",
+      "generation": null,
+      "spec_sha256": "616a976b64968fbf80d26ac5ede1b71e62be4f0d5d53288ed50893f9e68e6206",
+      "data_sha256": null
+    },
+    "pvc-75b00ccd-d16b-4c33-922d-2993dfab4352": {
+      "uid": "2cdc75bb-8585-4fb8-8989-b07e9f5e5921",
+      "generation": null,
+      "spec_sha256": "6a3e7ad73f749ed20f1f19b2112124681c337a1f5e1ab4192560828cdab32283",
+      "data_sha256": null
+    },
+    "pvc-4e137ae9-fb41-4574-b74b-b43467c35202": {
+      "uid": "d0e766b8-0e4a-4c0d-98c3-daec57755875",
+      "generation": null,
+      "spec_sha256": "f83d1a974faa3ebef7d52350f194e1fb1ce58619d88415540586ffd6aee86b41",
+      "data_sha256": null
+    },
+    "pvc-21f5726a-4fef-4aed-9373-bf6390f66c2f": {
+      "uid": "b3bf5f7e-0fa7-408b-b976-7933a26ba635",
+      "generation": null,
+      "spec_sha256": "bd855c41aecc5ea870f8188bf9fccdc39286df500396337d2f914550046d4f61",
+      "data_sha256": null
+    },
+    "pvc-73d0f150-cccf-47e2-959f-0175e5d75920": {
+      "uid": "fdcd53df-296b-48ae-b64c-255c11aee7b6",
+      "generation": null,
+      "spec_sha256": "3f36760867f26c11f1b447d50249d125f2511e58f9d016624ba0f74338bb51e3",
+      "data_sha256": null
+    },
+    "pvc-80678758-4818-4c25-a62a-fb9b3bc189fa": {
+      "uid": "5d34e8e8-a04b-4b6b-88af-441b7d0c06ed",
+      "generation": null,
+      "spec_sha256": "2cf2e718fa05f7e50813a4462691ebc539035ec4150fb8d74036890c948d9432",
+      "data_sha256": null
+    },
+    "pvc-783f0d42-8d8c-43e4-86de-1be32607c462": {
+      "uid": "02c1eb7e-4727-488d-a607-e687a724fec6",
+      "generation": null,
+      "spec_sha256": "ac93496e323d1452629d799f704845dec6eaca9855624fc85e840e61a03d575c",
+      "data_sha256": null
+    }
+  },
+  "application_identity_and_source_preservation": {
+    "kaas-c5-operator": {
+      "uid_before": "a8b2c0e9-855b-45a5-a02c-a5341857bef2",
+      "uid_after": "a8b2c0e9-855b-45a5-a02c-a5341857bef2",
+      "source": {
+        "path": "governance/c5-registry/rendered/operator",
+        "repoURL": "https://github.com/gennady73/kaas-demo.git",
+        "targetRevision": "d8dac192d30a98c1ad7c3a1e9c077b8dea85c248"
+      },
+      "specification_preserved": true,
+      "observed_sync": "Synced",
+      "observed_health": "Healthy"
+    },
+    "kaas-c5-postgres": {
+      "uid_before": "714863d4-5fbb-4e50-af8c-409963524764",
+      "uid_after": "714863d4-5fbb-4e50-af8c-409963524764",
+      "source": {
+        "path": "environments/sandbox/registry/postgres",
+        "repoURL": "https://github.com/gennady73/kaas.git",
+        "targetRevision": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+      },
+      "specification_preserved": true,
+      "observed_sync": "Synced",
+      "observed_health": "Healthy"
+    },
+    "kaas-c5-registry": {
+      "uid_before": "5fb6c6e7-9479-455a-9e9c-9dd43560b334",
+      "uid_after": "5fb6c6e7-9479-455a-9e9c-9dd43560b334",
+      "source": {
+        "path": "environments/sandbox/registry/application",
+        "repoURL": "https://github.com/gennady73/kaas.git",
+        "targetRevision": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+      },
+      "specification_preserved": true,
+      "observed_sync": "Synced",
+      "observed_health": "Healthy"
+    },
+    "kaas-dashboard-recordings": {
+      "uid_before": "542c6dac-4e5f-4a6c-9549-909a36e787eb",
+      "uid_after": "542c6dac-4e5f-4a6c-9549-909a36e787eb",
+      "source": {
+        "path": "environments/sandbox/monitoring/recording-rules",
+        "repoURL": "https://github.com/gennady73/kaas.git",
+        "targetRevision": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+      },
+      "specification_preserved": true,
+      "observed_sync": "Synced",
+      "observed_health": "Healthy"
+    },
+    "kaas-demo-kafka": {
+      "uid_before": "39a56327-62fd-4830-8e79-b4d8a1abc0fa",
+      "uid_after": "39a56327-62fd-4830-8e79-b4d8a1abc0fa",
+      "source": {
+        "path": "environments/sandbox/kafka",
+        "repoURL": "https://github.com/gennady73/kaas.git",
+        "targetRevision": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+      },
+      "specification_preserved": true,
+      "observed_sync": "Synced",
+      "observed_health": "Healthy"
+    },
+    "kaas-demo-monitoring-platform": {
+      "uid_before": "e18685c2-3c4e-44f4-bce1-5b7791564d7d",
+      "uid_after": "e18685c2-3c4e-44f4-bce1-5b7791564d7d",
+      "source": {
+        "path": "qualification/r3/r3-03/activation-execution/candidate/platform",
+        "repoURL": "https://github.com/gennady73/kaas-demo.git",
+        "targetRevision": "5610bfa484b13599e3218b1bcdb366769deba13d"
+      },
+      "specification_preserved": true,
+      "observed_sync": "Synced",
+      "observed_health": "Healthy"
+    },
+    "kaas-demo-observability": {
+      "uid_before": "c5f21950-e9db-493b-bf2a-4aede6fb53da",
+      "uid_after": "c5f21950-e9db-493b-bf2a-4aede6fb53da",
+      "source": {
+        "path": "environments/sandbox/monitoring/collection",
+        "repoURL": "https://github.com/gennady73/kaas.git",
+        "targetRevision": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+      },
+      "specification_preserved": true,
+      "observed_sync": "Synced",
+      "observed_health": "Healthy"
+    },
+    "kaas-demo-operator": {
+      "uid_before": "067ec853-6bff-4c33-a854-2884b19f8045",
+      "uid_after": "067ec853-6bff-4c33-a854-2884b19f8045",
+      "source": {
+        "path": "environments/dev/operator",
+        "repoURL": "https://github.com/gennady73/kaas-demo.git",
+        "targetRevision": "7542a93c5aee9aad281c62ba074e1de7db7b7624"
+      },
+      "specification_preserved": true,
+      "observed_sync": "Synced",
+      "observed_health": "Healthy"
+    },
+    "kaas-r3-config-observer": {
+      "uid_before": "e64408a5-bafa-4a9d-81bf-1415e293c231",
+      "uid_after": "e64408a5-bafa-4a9d-81bf-1415e293c231",
+      "source": {
+        "directory": {
+          "include": "user.yaml",
+          "recurse": false
+        },
+        "path": "candidates/r3-admin-observer",
+        "repoURL": "https://github.com/gennady73/kaas-demo.git",
+        "targetRevision": "a113d28508e967dfdf7d5cb15125f2fde370aeb3"
+      },
+      "specification_preserved": true,
+      "observed_sync": "Synced",
+      "observed_health": "Healthy"
+    },
+    "kaas-sbx-tenants-a": {
+      "uid_before": "f5a20367-b587-4071-90f0-b2b8d8f5fb20",
+      "uid_after": "f5a20367-b587-4071-90f0-b2b8d8f5fb20",
+      "source": {
+        "path": "environments/sandbox/tenants/a",
+        "repoURL": "https://github.com/gennady73/kaas.git",
+        "targetRevision": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+      },
+      "specification_preserved": true,
+      "observed_sync": "Synced",
+      "observed_health": "Healthy"
+    },
+    "kaas-sbx-tenants-b": {
+      "uid_before": "42bff491-c1a9-4076-a748-be7246bdf7b2",
+      "uid_after": "42bff491-c1a9-4076-a748-be7246bdf7b2",
+      "source": {
+        "path": "environments/sandbox/tenants/b",
+        "repoURL": "https://github.com/gennady73/kaas.git",
+        "targetRevision": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+      },
+      "specification_preserved": true,
+      "observed_sync": "Synced",
+      "observed_health": "Healthy"
+    }
+  },
+  "pod_identity_container_restart_preservation": true,
+  "before_receipt_sha256": "6e82848e0bfcf77d027626bc5f362d1ccccfa34b4a42bc36d23baa58e2f1a56f",
+  "after_receipt_sha256": "7f95fc8076dc11f3e67ce2090a5e66714aee3f11ebff4ef08d7c2d321e6f86bc",
+  "no_changes_beyond_approved_Job_and_Pod_removal": true
+}

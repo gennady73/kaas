@@ -1,0 +1,52 @@
+{
+  "workspace": {
+    "file": "phase1-archive.tar.gz",
+    "sha256": "7d70f8b4e4527edc383c49949f23b94c02a72a7f1e77838ee984f26064d47dba",
+    "bytes": 15236120,
+    "artifacts": 260,
+    "jobs": 56,
+    "surviving_pods": 22,
+    "captured_container_logs": 22,
+    "reference_exports": 159,
+    "redaction": {
+      "sensitive_lines": 3,
+      "inline_values": 0,
+      "dropped_managedFields": 0,
+      "dropped_last_applied": 0
+    },
+    "eligible_jobs": 56,
+    "held_jobs": [],
+    "no_credentials_or_raw_Secret_values_archived": true
+  },
+  "sandbox": {
+    "path": "/var/lib/r2/cleanup-archive/phase1-20261203-7d70f8b4e452.tar.gz",
+    "sha256": "7d70f8b4e4527edc383c49949f23b94c02a72a7f1e77838ee984f26064d47dba",
+    "bytes": 15236120,
+    "free_bytes_before": 981590016,
+    "PVC": "kaas-r2-native-evidence",
+    "existing_files_overwritten": false,
+    "service_configuration_changed": false,
+    "byte_identical_workspace_readback": true,
+    "retain_until_at_least_utc": "2026-12-10T16:07:54.936601+00:00",
+    "custodian": "gunger",
+    "service_pod_uid": "95789e3e-26e1-4a5c-a146-5c0ff02a2e21",
+    "tests_run": false,
+    "workspace_copy_reference": "Shared coordinator workspace: docs/reviews/kaas-cleanup-phase1-2026-12-03/phase1-archive.tar.gz"
+  },
+  "copied_reference_files": 158,
+  "large_export_preserved_in_place": [
+    {
+      "path": "docs/testing/runs/continuity-24h-20261124/continuity-24h-20261124170112-1a83/events.ndjson",
+      "sha256": "402e6d4c17756b79c9bbb81f8c811e6e36229c40fc9aee9cc1ca30cffd6aaf12",
+      "bytes": 158037965,
+      "included": false,
+      "reason": "Existing source copy and protected PVC retained; oversized optional reference not recopied"
+    }
+  ],
+  "archive_contents": "56 sanitized Job manifests,22 Pod manifests,22 available container logs,158 prior reference exports,per-Job ledger and artifact manifest;159 prior exports indexed in total.",
+  "original_evidence_not_overwritten": true,
+  "original_scope_and_raw_verdicts_preserved": true,
+  "no_Secret_API_values_read": true,
+  "credential_redaction": "Three sensitive log lines redacted with original-line digests; original canonical manifest/log/file hashes retained for provenance.",
+  "retention": "Minimum seven-day sandbox archive hold through2026-12-10T16:07:54.936601+00:00; existing source evidence has its own applicable hold. No automatic expiry/deletion."
+}
