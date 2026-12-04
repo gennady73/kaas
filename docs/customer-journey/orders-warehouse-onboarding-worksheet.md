@@ -1,6 +1,6 @@
 # Orders to Warehouse onboarding and connection worksheet
 
-Working worksheet, version 0.7, December 4, 2026. Application owners, the platform owner and operations can use this together to complete the handoff for the existing sandbox. Companion: [customer conversation example](conversation-example.md).
+Working worksheet, version 0.8, December 4, 2026. Application owners, the platform owner and operations can use this together to complete the handoff for the existing sandbox. Companion: [customer conversation example](conversation-example.md).
 
 **Scope SET by user: bounded demonstration only.** Ongoing application workload requirements remain OPEN and deferred; they are not prerequisites for documenting this tested example. Future-use decisions below remain explicit discussion items rather than requirements to extend the demonstration.
 
@@ -29,8 +29,8 @@ Handoff: the service owner gives both application owners an agreed ownership and
 |---|---|---|
 | Event definition | Avro record `example.orders.OrderCreated`, string fields `eventId`, `orderId`, `occurredAt`. `OrderCreated` records that Orders has successfully saved a new order and accepted it for further processing. It does not assert payment completion, stock reservation or shipment readiness. | **SET by user — business trigger and exclusions.** Correction/cancellation principles are agreed below. |
 | Corrections and cancellations | Preserve the original `OrderCreated`. Express a later correction or cancellation as a separate business event with a new `eventId`, the same `orderId`, and `occurredAt` for that later transition. Orders owns the definitions; Warehouse reviews changes affecting consumption and defines adjustments to its processing. | **SET by user — principles. OPEN — event names, schemas, linkage to corrected events, ordering and Warehouse compensation behavior.** These event types and behaviors are not implemented by the tested example. |
-| Event ID | Orders assigns a unique `eventId` to each business event and preserves it across retries, redelivery and replay. A different business event receives a new ID. | **SET by user. OPEN — ID format/generator.** |
-| Order ID | `orderId` identifies the order. Multiple events concerning the same order retain that order ID and have distinct event IDs. | **SET by user.** |
+| Event ID | Orders assigns a unique `eventId` to each business event and preserves it across retries, redelivery and replay. A different business event receives a new ID. For the bounded demonstration, retain tested run-ID plus sequence generation and require unique run IDs. | **SET by user — rules and bounded-demo generation. OPEN/deferred — ongoing application ID format/generator.** |
+| Order ID | `orderId` identifies the order. Multiple events concerning the same order retain that order ID and have distinct event IDs. Retain tested synthetic order identifiers for the bounded demonstration. | **SET by user.** Ongoing ID generation remains deferred. |
 | Event time | `occurredAt` records when Orders successfully saved and accepted the order, in RFC3339 UTC. Preserve it across retries and replay; publication and consumption times are separate. | **SET by user — OrderCreated business-transition time.** |
 | Registry reference | Group `orders-warehouse-sandbox`, artifact `order-created`, version `1`. | SET and TESTED. |
 | Schema content pin | `f08db9122ec7daca094ec164403f1611af554a792779922f326ff43a36084c50` | TESTED. Go JSON decode/re-encode hash; not Avro parsing canonical form. |
@@ -135,12 +135,12 @@ Current service monitoring includes exporter collection, PodMonitor and recordin
 Complete these decisions in order; the roles above remain responsible for their parts:
 
 1. Role ownership is agreed above; assign contacts, support hours, backup, escalation and the request/approval route.
-2. Event meaning, ID/time rules, correction/cancellation principles and the existing v1 wire contract for this example are agreed above. ID format/generator, correction/cancellation implementation details and any standard serializer migration remain open.
+2. Event meaning, ID/time rules, correction/cancellation principles and the existing v1 wire contract for this example are agreed above. Ongoing ID format/generator, correction/cancellation implementation details and any standard serializer migration remain open; tested bounded-demo identifier generation with unique run IDs is agreed.
 3. Bounded demonstration scope is agreed. Defer ongoing workload/latency/retention requirements and assessment of the existing one-partition tenant-A bundle for ongoing use.
 4. Credential responsibility split is agreed for the bounded demonstration; named custodians and rotation/revocation procedures remain open. Bounded-demonstration placement and network/trust ownership are agreed; defer ongoing placement, outside-cluster access and credential lifecycle design.
 5. Agree Warehouse persistence, retry/replay, telemetry and incident procedures.
 
-The next discussion decision is whether to retain the tested run-ID/sequence event identifiers and synthetic order identifiers for the bounded example, while leaving the ongoing application ID format/generator open. Remaining contacts and future-use implementation details can stay explicitly open. No rerun is required to accept the example as tested. This worksheet grants no deployment, sync, traffic or credential-refresh authority.
+The next discussion decision is retention of the tested producer send/retry behavior for the bounded demonstration; ongoing buffering and retry/idempotence design remain deferred. Remaining contacts and future-use implementation details can stay explicitly open. No rerun is required to accept the example as tested. This worksheet grants no deployment, sync, traffic or credential-refresh authority.
 
 ## Source and validation record
 
