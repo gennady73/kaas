@@ -1,0 +1,13 @@
+{
+  ".gitignore": "b4cdc11e6797aa084d6fd2ed9703df0e54f99dfc295634c819f67ed11fb1212b",
+  "README.md": "ecf53ca30fc3a6d66ff8bb50420e2a658539bdf9a9d1c7de58a6787acf88e810",
+  "RUNBOOK.md": "0412b67a34ffba3292cc0f8ff055544715b4cc4f37028359b3b1bdad3526e0d6",
+  "go.mod": "d25bf3b9c26660691f6178fc50e39d4a66ebd57b83a06a40b3f5e670a120a7d4",
+  "go.sum": "17d84e8424cc25a5c1654d5b3dbd4883e7b41b2e46aacbe6dc107b5bfa74c844",
+  "main.go": "2ff11d79e10354c52b913f2cd19fca233fb1e0acfcb874da4c0390fee226e8c3",
+  "order-created-v1.avsc": "738331dc4d29e2e6b78933ec271e717cba76e7280176732f8d99a064ecaae3ec",
+  "preparation-record.json": "e5e79deb95872e4d04ca1827acf009dd6201bbe3ee7fdb01c4f929928c0dee4c",
+  "registry-publication.disabled.json": "27ea69807ddb9c95ade3d7972285f5903cd2ddaa5588add6470e403e08749a09",
+  "sandbox-a.disabled.json": "51683b4440859aacb7bff27ce273f92ffd67dd5951a4e19e589a88e8054b281c",
+  "sandbox-b.disabled.json": "5acbd152c016f55dbffd5ece94a4a76e74b0582abca130961703f4a62338e3a5"
+}

@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-04",
+  "status": "OFFLINE_SOURCE_PREPARED_COMPILED_NOT_TESTED",
+  "execution_enabled": false,
+  "deployment_enabled": false,
+  "tests_run": 0,
+  "candidate_executions": 0,
+  "cluster_requests": 0,
+  "registry_requests": 0,
+  "kafka_requests": 0,
+  "commits": 0,
+  "pushes": 0,
+  "sources": {
+    "clean_repo_head": "1464d87239bcaa06924b9b7e68fd507958cd09c1",
+    "live_source_pin_from_prior_evidence": "328468f2ba7f7a41dfa61985d88e2362517a57f8",
+    "reused_schema": "/home/gunger/Projects/kaas/examples/orders-warehouse/order-created-v1.avsc",
+    "schema_source_sha256": "738331dc4d29e2e6b78933ec271e717cba76e7280176732f8d99a064ecaae3ec",
+    "tenant_contracts": [
+      "/home/gunger/Projects/kaas/environments/sandbox/tenants/a/resources.yaml",
+      "/home/gunger/Projects/kaas/environments/sandbox/tenants/b/resources.yaml"
+    ],
+    "registry_api_shape_source": "kaas-demo/qualification/r3/r3-06/registry-bounded-2026-11-30/validate.py (inspected; not executed)",
+    "auth_boundary_source": "/home/gunger/Projects/kaas/environments/sandbox/registry/application/resources.yaml",
+    "sdk_source_inspected": [
+      "confluent-kafka-go/v2@v2.14.0/kafka/consumer.go",
+      "confluent-kafka-go/v2@v2.14.0/kafka/producer.go",
+      "confluent-kafka-go/v2@v2.14.0/kafka/adminapi.go",
+      "hamba/avro/v2@v2.31.0/encoder.go",
+      "hamba/avro/v2@v2.31.0/decoder.go",
+      "hamba/avro/v2@v2.31.0/schema_parse.go"
+    ]
+  },
+  "static_configuration_inspection": {
+    "a": {
+      "execution_disabled": true,
+      "authority_absent": true,
+      "baseline_unfilled": true,
+      "exclusive_use_unapproved": true,
+      "exact_existing_topic": true,
+      "literal_existing_group": true
+    },
+    "b": {
+      "execution_disabled": true,
+      "authority_absent": true,
+      "baseline_unfilled": true,
+      "exclusive_use_unapproved": true,
+      "exact_existing_topic": true,
+      "literal_existing_group": true
+    }
+  },
+  "compilation": {
+    "command": "env GOPROXY=off GOSUMDB=off GOTOOLCHAIN=local GOCACHE=/tmp/kaas-orders-warehouse-gocache go build -buildvcs=false -mod=readonly -o /tmp/kaas-orders-warehouse-offline-candidate .",
+    "cwd": "/home/gunger/Projects/kaas-solution/applications/orders-warehouse",
+    "result": "EXIT_0",
+    "toolchain": "go1.27.3-X:nodwarf5 linux/amd64; module language baseline go1.26.4",
+    "binary_sha256": "b218061568667aed340608fdc0db10876dd20c39b125f44d731d3f271e569047",
+    "executed": false,
+    "network_dependency_resolution": "disabled; existing cached modules only",
+    "preliminary_command_issues": [
+      "Initial default VCS stamping failed in shared non-repository directory; final command uses -buildvcs=false.",
+      "One checksum-trim follow-up command ran from parent with no go.mod; rerun in module directory succeeded."
+    ],
+    "final_source_changes": "fsync directory before publish; reject nil/topic metadata errors and validate commit/query topic+partition; final build after corrections succeeded"
+  },
+  "review_scope": {
+    "requirement": "Demonstrate schema-aware existing-tenant Orders publish to Warehouse consume, without service reprovisioning",
+    "boundary": "Offline new application only; two logical roles, one executable, no live client/image qualification",
+    "acceptance_future": "4 unique intended/ACKed/decoded/durable/committed records, exact hashes/offsets, final end=commit=baseline+4, exit0 within300seconds, preserved/exported evidence",
+    "checked_by_source_inspection": [
+      "explicit execution/config authority gates before clients",
+      "tenant/topic/group allowlist and partition0",
+      "Registry HTTPS and Kafka TLS hostname verification retained",
+      "two Registry reads with exact version/content pin",
+      "no schema write/delete endpoint in executable",
+      "no topic creation or offset reset",
+      "inactive caught-up group and baseline checks",
+      "4 records, <=4096 Kafka value bytes each, <=16384 total",
+      "one application send with native producer retries0; no retry on ambiguous ACK",
+      "exact wire/key/offset plus schema decode check before persistence",
+      "exclusive fsynced receipt before explicit next-offset commit",
+      "240second cooperative deadline and285second hardexit",
+      "sanitized error categories; no token/password logging",
+      "no active GitOps/deployable manifests/new resources"
+    ],
+    "independent_reviewer": false,
+    "behavioral_tests": "NOT_RUN per instruction"
+  },
+  "remaining_before_live": [
+    "Owner schema/wire agreement and publication authority",
+    "Artifact/rules publication and writer/reader readback",
+    "Approved Registry token delivery and Kafka secret/CA mounts",
+    "Fresh service/Argo health, existing Empty group and baseline/exclusivity",
+    "Target image build/digest/network/admission and approved persistent state/export wiring",
+    "Behavioral checks/one bounded live execution only when separately authorized"
+  ],
+  "limitations": [
+    "Custom explicit JSON+base64 Avro envelope; not standard Apicurio/Confluent SerDes framing",
+    "Warehouse is durable receipt example, not actual inventory database",
+    "No automatic crash replay, exactly-once business processing, distributed exclusion or token refresh",
+    "Local binary compilation does not demonstrate runtime/library config compatibility or OCP admission",
+    "No new sandbox readiness claims; earlier Argo UI checkout warning remains uninvestigated"
+  ],
+  "repository_preservation": {
+    "kaas": "clean; no changes",
+    "kaas-demo": "existing progress.json modification and untracked gravitino-scope-decision retained; no changes by this task"
+  }
+}

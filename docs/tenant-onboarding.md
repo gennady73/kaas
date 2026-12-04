@@ -63,4 +63,4 @@ Monitor lag and errors. Six-hour retention means unread events can expire. Budge
 
 For topic/access/quota/retention changes, submit a reviewed Git change. For schema changes, agree compatibility with affected producers/consumers and publish an authorized version. For incidents, provide application ID, topic/group, time range, sanitized error and lag/ACK/offset context to the named platform responder. Never send passwords or bearer tokens.
 
-The [operating contract](operating-contract.md) defines the responsibilities. This repository currently provides an illustrative journey and service configuration, not a running Orders/Warehouse application or self-service portal.
+The [operating contract](operating-contract.md) defines the responsibilities. The [Orders/Warehouse candidate](../examples/orders-warehouse/README.md) provides schema-aware application source with disabled configurations. It is not deployed or behaviorally tested and is not a self-service portal.

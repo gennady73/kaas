@@ -13,7 +13,7 @@ The existing shared sandbox service, distilled into a service-only repository. *
 
 `environments/sandbox/` contains the existing 26 service objects, grouped into Kafka, Registry/PostgreSQL, broker monitoring and the two tenant examples. Original names, namespaces, endpoints, image pins and specifications are preserved. Its small Kustomizations only group those objects; there are no new transformation patches or renamed resources.
 
-`platform/` describes the service components; the implemented profile is the existing sandbox. `environments/template/` records future environment adaptation inputs. Sandbox-specific configuration stays in the sandbox directory. `tenants/template/` reuses existing request/CR patterns. The Orders/Warehouse material remains illustrative application guidance, not a running application.
+`platform/` describes the service components; the implemented profile is the existing sandbox. `environments/template/` records future environment adaptation inputs. Sandbox-specific configuration stays in the sandbox directory. `tenants/template/` reuses existing request/CR patterns. The [Orders/Warehouse example](examples/orders-warehouse/README.md) now includes locally compiled schema-aware application source and disabled tenant configurations. It is not deployed or behaviorally tested; it uses two logical application roles in one bounded executable.
 
 `gitops/` documents source-only adoption by the **existing** Applications, completed at pinned commit `328468f`. It registers no new owner and enables no automated sync/pruning. Current operators, IdP, namespaces, Secret/CA delivery and monitoring infrastructure are reused. No new namespaces or parallel deployment are proposed for this sandbox.
 
