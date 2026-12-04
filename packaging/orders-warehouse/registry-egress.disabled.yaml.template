@@ -1,0 +1,18 @@
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: kaas-orders-warehouse-route
+  namespace: kaas-demo
+spec:
+  podSelector:
+    matchLabels:
+      kaas.example.com/application: orders-warehouse
+  policyTypes:
+  - Egress
+  egress:
+  - to:
+    - ipBlock:
+        cidr: REPLACE_WITH_VERIFIED_REGISTRY_ROUTE_CIDR
+    ports:
+    - protocol: TCP
+      port: 443

@@ -1,0 +1,84 @@
+{
+  "deployment_enabled": false,
+  "execution_enabled": false,
+  "source_commit": "e90777502e715bf99bad1404089c9ef9a9da9a0e",
+  "image_digest": null,
+  "registry_tokens": {
+    "orders": {
+      "secret_reference": "kaas-demo/kaas-orders-warehouse-orders-registry-token",
+      "key": "token",
+      "value": null
+    },
+    "warehouse": {
+      "secret_reference": "kaas-demo/kaas-orders-warehouse-warehouse-registry-token",
+      "key": "token",
+      "value": null
+    },
+    "audience": "c5-registry-api",
+    "issuer": "https://sso.apps.ocp.rddgh.sandbox3088.opentlc.com/realms/kaas-c5-poc",
+    "minimum_remaining_lifetime_seconds": 360,
+    "delivery": "owner-approved existing OIDC flow; not implemented or assumed client_credentials"
+  },
+  "registry_ca": {
+    "configmap_reference": "kaas-demo/kaas-orders-warehouse-registry-ca",
+    "key": "ca.crt",
+    "verified_bundle_sha256": null,
+    "purpose": "public route TLS chain; not the Kafka cluster CA or necessarily OpenShift service CA"
+  },
+  "receipt_storage": {
+    "pvc": "kaas-demo/kaas-r2-native-evidence",
+    "expected_pvc_uid": null,
+    "subdirectory": "orders-warehouse",
+    "new_pvc": false,
+    "fsGroup_omitted_to_avoid_recursive_volume_ownership_changes": true,
+    "uid_gid_candidates": [
+      1000770000,
+      1000770000
+    ],
+    "requires_existing_root_write_permission_without_chown_chmod": true,
+    "minimum_proposed_free_bytes": 1048576,
+    "evidence_service_restart": false,
+    "maximum_one_journey_mounting_claim": true
+  },
+  "network": {
+    "reuse_existing_client_policy_via_labels": true,
+    "kafka_9093_and_dns": "saved policy permits; fresh effective checks needed",
+    "registry_route_443": "unresolved exact approved route path/CIDR; separate disabled template",
+    "broad_egress": false
+  },
+  "new_kubernetes_resources_if_later_approved": {
+    "build_only": [
+      "ImageStream",
+      "BuildConfig"
+    ],
+    "per_selected_tenant": [
+      "arming ConfigMap",
+      "runtime ConfigMap",
+      "suspended Job"
+    ],
+    "delivery": [
+      "2 Registry-token Secrets (references only; no Secret manifests)",
+      "Registry-route CA ConfigMap (reference only)",
+      "narrow Registry route egress policy if required"
+    ]
+  },
+  "budget": {
+    "build_requests": "100m CPU /128Mi RAM; limit500m/512Mi; <=600s",
+    "runtime_requests": "100m CPU /256Mi RAM; init10m/32Mi runs separately",
+    "runtime_limits": "500m CPU /512Mi RAM; init100m/64Mi",
+    "new_pvc_bytes": 0,
+    "records_per_selected_tenant": 4,
+    "maximum_kafka_value_bytes": 16384,
+    "job_seconds": 295,
+    "process_hard_limit_seconds": 285,
+    "no_concurrent_A_B_runs": true
+  },
+  "not_created": [
+    "Registry tokens",
+    "CA bundle",
+    "schema artifact",
+    "container image",
+    "Kubernetes objects",
+    "private enabled configuration"
+  ]
+}

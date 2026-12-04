@@ -1,0 +1,39 @@
+apiVersion: image.openshift.io/v1
+kind: ImageStream
+metadata:
+  name: kaas-orders-warehouse
+  namespace: kaas-demo
+spec: {}
+---
+apiVersion: build.openshift.io/v1
+kind: BuildConfig
+metadata:
+  name: kaas-orders-warehouse-e907775
+  namespace: kaas-demo
+  annotations:
+    kaas.example.com/execution-enabled: 'false'
+spec:
+  runPolicy: Serial
+  triggers: []
+  completionDeadlineSeconds: 600
+  source:
+    type: Binary
+    binary: {}
+  strategy:
+    type: Docker
+    dockerStrategy:
+      dockerfilePath: Dockerfile
+  resources:
+    requests:
+      cpu: 100m
+      memory: 128Mi
+    limits:
+      cpu: 500m
+      memory: 512Mi
+  output:
+    to:
+      kind: ImageStreamTag
+      name: kaas-orders-warehouse:source-e907775
+  nodeSelector:
+    kubernetes.io/os: linux
+    kubernetes.io/arch: amd64

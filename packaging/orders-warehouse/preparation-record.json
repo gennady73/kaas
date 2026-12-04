@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-04",
+  "status": "LOCAL_BUILD_AND_DISABLED_RUNTIME_PREPARED",
+  "source_commit": "e90777502e715bf99bad1404089c9ef9a9da9a0e",
+  "image_builds_started": 0,
+  "images_verified": 0,
+  "deployment_enabled": false,
+  "client_execution_enabled": false,
+  "tests_run": 0,
+  "binary_executions": 0,
+  "cluster_requests": 0,
+  "registry_calls": 0,
+  "kafka_calls": 0,
+  "commits": 0,
+  "pushes": 0,
+  "operations_performed": [
+    "Inspected published source and saved deployment/network/build references",
+    "Read existing binary ELF/library version metadata without executing it",
+    "Assembled pinned local binary build context",
+    "Parsed YAML/JSON and Python AST; inspected disabled gates",
+    "Recorded fingerprints and shared handoff"
+  ],
+  "operations_not_performed": [
+    "No go build or container build in this task",
+    "No application/helper execution or tests",
+    "No schema registration, credential retrieval, Kubernetes access or writes"
+  ],
+  "static_runtime_inspection": {
+    "a": {
+      "documents": [
+        "ConfigMap",
+        "ConfigMap",
+        "Job"
+      ],
+      "job_suspended": true,
+      "arming_disabled": true,
+      "runtime_disabled": true,
+      "execute_flag_absent": true,
+      "image_unbuilt_all_containers": true,
+      "automount_api_token_false": true,
+      "no_fsGroup": true,
+      "backoff_zero": true,
+      "only_existing_pvc": true,
+      "baseline_unfilled": true
+    },
+    "b": {
+      "documents": [
+        "ConfigMap",
+        "ConfigMap",
+        "Job"
+      ],
+      "job_suspended": true,
+      "arming_disabled": true,
+      "runtime_disabled": true,
+      "execute_flag_absent": true,
+      "image_unbuilt_all_containers": true,
+      "automount_api_token_false": true,
+      "no_fsGroup": true,
+      "backoff_zero": true,
+      "only_existing_pvc": true,
+      "baseline_unfilled": true
+    }
+  },
+  "build_auto_triggers": [],
+  "context_local_sha256": {
+    "Dockerfile": "b9d722871c3531220b0e894133b2ec843d46d189f89a339949161e5976b17b5d",
+    "orders-warehouse": "b218061568667aed340608fdc0db10876dd20c39b125f44d731d3f271e569047",
+    "source-lock.json": "ebc0c9f2216ad508fd7c452b1f662bddfa12fe491b2904efb201bb3821a1c443"
+  },
+  "abi_inspection": {
+    "needed": [
+      "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+      "0x0000000000000001 (NEEDED)             Shared library: [libresolv.so.2]",
+      "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+      "0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]"
+    ],
+    "max_glibc_symbol_version": "GLIBC_2.34",
+    "built_container_abi": "UNVERIFIED"
+  },
+  "inherited_snapshots": [
+    "docs/testing/tenant-five-minute-2026-12-04/client.disabled.yaml",
+    "kaas-demo/packaging/r2-native/deploy/resources.yaml",
+    "kaas-demo/packaging/r3-payload-runtime/build-inputs.json",
+    "docs/reviews/c8-tenant-five-minute-preparation-2026-12-04/evidence-deployment-reference.json"
+  ],
+  "open": [
+    "Build output digest and content/ABI verification",
+    "Schema owner acceptance/publication/readback",
+    "Approved Registry API-token delivery and Route trust bundle",
+    "Current service/Argo warning/source/identity/group/PVC/admission readiness",
+    "Effective Route egress CIDR/path and narrow policy if needed",
+    "Runtime persistent subdirectory/export/budget/window approval"
+  ],
+  "repo_state": {
+    "kaas": "",
+    "kaas_demo": " M qualification/r3/progress.json\n?? docs/gravitino-scope-decision-2026-11-27.md\n"
+  }
+}

@@ -31,3 +31,5 @@ The source sandbox handover was accepted with A1–A7. Its scoped client/securit
 [Phase 3B completed](docs/cleanup-phase3b-result.md):47unused run ConfigMaps consolidated into two verified immutable namespace archives;26 heldmaps/service/credentials/storage preserved. [Remaining cleanup](docs/cleanup-remaining.md) is optional housekeeping; no further cleanup is required to use KaaS.
 
 [Phase 3C completed](docs/cleanup-phase3c-result.md): required evidence archived and two terminal Build Pods retired, with all Build/image history, credentials and storage preserved. Cleanup can end. [Ready for sandbox use and bounded test cases](docs/sandbox-readiness.md), subject to current health/access, a scoped test plan and an evidence destination.
+
+[Orders/Warehouse image and disabled runtime package](packaging/orders-warehouse/README.md): build instructions, suspended tenant alternatives and credential/storage/network prerequisites. The image is not built, deployment is disabled and no application test has run.

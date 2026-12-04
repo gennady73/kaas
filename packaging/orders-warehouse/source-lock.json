@@ -1,0 +1,18 @@
+{
+  "source_repository": "https://github.com/gennady73/kaas.git",
+  "source_commit": "e90777502e715bf99bad1404089c9ef9a9da9a0e",
+  "source_path": "examples/orders-warehouse",
+  "source_files_sha256": {
+    "main.go": "2ff11d79e10354c52b913f2cd19fca233fb1e0acfcb874da4c0390fee226e8c3",
+    "go.mod": "d25bf3b9c26660691f6178fc50e39d4a66ebd57b83a06a40b3f5e670a120a7d4",
+    "go.sum": "17d84e8424cc25a5c1654d5b3dbd4883e7b41b2e46aacbe6dc107b5bfa74c844",
+    "order-created-v1.avsc": "738331dc4d29e2e6b78933ec271e717cba76e7280176732f8d99a064ecaae3ec"
+  },
+  "binary_sha256": "b218061568667aed340608fdc0db10876dd20c39b125f44d731d3f271e569047",
+  "base_image": "registry.redhat.io/amq-streams/kafka-42-rhel9@sha256:ce7dc91b664600c6f06e1df3d6b56a4684bb779865d9c28b4df648addd89189d",
+  "target": "linux/amd64",
+  "image_built": false,
+  "image_digest": null,
+  "deployment_enabled": false,
+  "execution_enabled": false
+}
