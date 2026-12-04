@@ -1,0 +1,1696 @@
+{
+  "kaas-demo": {
+    "configmaps": [
+      {
+        "name": "kaas-continuity-15m-20261125074735-d966",
+        "uid": "5eeb1ad6-ac52-4525-928f-2e93ea5df3b4",
+        "resourceVersion": "837509",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-continuity-15m-20261125074735-d966-watch",
+        "uid": "b64bc54e-f40a-4b75-952c-cd2ca52133bf",
+        "resourceVersion": "837614",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-continuity-15m-20261125081237-5917",
+        "uid": "46c6df68-4232-449b-935e-a1daa5748964",
+        "resourceVersion": "845428",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-continuity-15m-20261125081237-5917-watch",
+        "uid": "39fb6e79-c0b2-468f-aaf0-6ebce3fad204",
+        "resourceVersion": "845491",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-continuity-24h-20261124170112-1a83",
+        "uid": "b8996680-ed5e-4311-8418-77b0775822bc",
+        "resourceVersion": "565294",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-continuity-24h-20261124170112-1a83-watch",
+        "uid": "d2a83c9a-fb0b-475c-b00a-bd6d8c08739e",
+        "resourceVersion": "567731",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-continuity-24h-20261125083551-5d08",
+        "uid": "7a0666e0-5cd7-49e4-9118-49ee490945d1",
+        "resourceVersion": "852747",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-continuity-24h-20261125083551-5d08-watch",
+        "uid": "6806ae6b-8704-4fc6-8ce1-5aa0aed0688d",
+        "resourceVersion": "852807",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-continuity-collector-ca",
+        "uid": "3441ca86-c952-4660-9b32-3f5c7f4854b8",
+        "resourceVersion": "556799",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-continuity-collector-code",
+        "uid": "defc6dc2-6beb-42a4-b9c5-92dcac968a44",
+        "resourceVersion": "844489",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r2-arming-disabled",
+        "uid": "0e6736fd-577a-4bed-b379-fb661f35f612",
+        "resourceVersion": "1051104",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r2-client-arming-02e2e2f-r2",
+        "uid": "90126cca-4a93-4247-b89e-adacb896feb4",
+        "resourceVersion": "1090412",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r2-client-arming-05a3f2d-r2",
+        "uid": "5d3c227f-9310-4c8a-a0a8-93681c463375",
+        "resourceVersion": "1116116",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r2-client-arming-351528d-r2",
+        "uid": "4356d57c-f927-49ee-8fa6-b4114fb1a801",
+        "resourceVersion": "1103752",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r2-client-bounded-arming-20261126",
+        "uid": "393df751-c7fc-4332-a72c-754cbdf27257",
+        "resourceVersion": "1077455",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r2-cluster-ca",
+        "uid": "d85ef665-9527-4b73-b692-5bd92134a962",
+        "resourceVersion": "1051063",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r2-execution-02e2e2f-r2",
+        "uid": "d4833803-8732-4880-a1de-8a8a3551e8e7",
+        "resourceVersion": "1090445",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r2-execution-05a3f2d-r2",
+        "uid": "43cc90ab-ad79-4899-bd2e-482b5715d9a9",
+        "resourceVersion": "1116137",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r2-execution-351528d-r2",
+        "uid": "7e810f9d-50fd-4434-8afd-0dc75cdd891d",
+        "resourceVersion": "1103776",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r2-execution-bounded-20261126",
+        "uid": "1ea3c0c7-c028-4f18-975e-162ddf298bbd",
+        "resourceVersion": "1077490",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r2-execution-disabled",
+        "uid": "3b72cc43-8558-4ce6-8801-5951543bbf86",
+        "resourceVersion": "1051107",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r2-sink-arming",
+        "uid": "c3e16e94-d67b-4cd7-ab0a-308884854053",
+        "resourceVersion": "1055485",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r2-sink-config",
+        "uid": "96783959-4856-4824-abc6-47ac4ba2d54b",
+        "resourceVersion": "1051110",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r2-sink-config-02e-retest",
+        "uid": "f7b7d972-5355-4f05-9175-121d806d6606",
+        "resourceVersion": "1089940",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r2-sink-config-05a3f2d-retest",
+        "uid": "5d8565b7-533d-4033-b483-1aff97fe2b87",
+        "resourceVersion": "1115730",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r2-sink-config-351528d-retest",
+        "uid": "2bf1683d-5021-42ef-83ac-e054078b4241",
+        "resourceVersion": "1103362",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r2-sink-trust",
+        "uid": "0e1748e8-7f3f-4407-badb-0cf7f78cac59",
+        "resourceVersion": "1051114",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r3-admin-v1-r1-armed-20261201",
+        "uid": "b3e7357f-0415-4b1c-8f60-f8deb682963b",
+        "resourceVersion": "1620760",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r3-auth-96b046d-r1-armed-20261130",
+        "uid": "335a6d80-dff0-4ea2-b7af-89be1440b004",
+        "resourceVersion": "1515267",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r3-hca-v1-r1-armed-20261201",
+        "uid": "a9ab3b59-4c0b-4708-919f-73a5ccd517ac",
+        "resourceVersion": "1628806",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r3-hhost-v1-r1-armed-20261201",
+        "uid": "ec214ff6-8902-494f-92ef-ebd1a8f3621b",
+        "resourceVersion": "1632598",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r3-kca-v1-r1-armed-20261130",
+        "uid": "78ddb048-f265-483e-a827-3f3c1fbc7fcb",
+        "resourceVersion": "1585297",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r3-kca-v2-r1-armed-20261130",
+        "uid": "1614ae8f-0725-4f43-886d-987f23bb9cca",
+        "resourceVersion": "1596709",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r3-khost-v2-r1-armed-20261130",
+        "uid": "d9965e83-f38d-4354-a84b-93a5d9c9de17",
+        "resourceVersion": "1597519",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r3-meta-v1-r1-armed-20261201",
+        "uid": "387fd1ea-a69d-48ff-850f-048f774be24d",
+        "resourceVersion": "1615836",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r3-net-h-negative-v1-armed-20261201",
+        "uid": "a92c3938-62d5-4911-a67a-92ea113ffb04",
+        "resourceVersion": "1638469",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r3-net-h-negative-v2-armed-20261201",
+        "uid": "3108fceb-2869-40b7-9014-b557e3b49b54",
+        "resourceVersion": "1666988",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r3-net-h-positive-after-v1-armed-20261201",
+        "uid": "0f8d587e-2813-45d1-b163-8fb89f5b4c04",
+        "resourceVersion": "1638511",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r3-net-h-positive-after-v2-armed-20261201",
+        "uid": "30a8d5cc-dca1-4d29-b5ab-d23ff2db3357",
+        "resourceVersion": "1667025",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r3-net-h-positive-before-v1-armed-20261201",
+        "uid": "68f81eb8-d0b8-43cc-8892-ee3271a5601f",
+        "resourceVersion": "1638427",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r3-net-h-positive-before-v2-armed-20261201",
+        "uid": "77d46b02-c413-4f5d-ac32-619c94f86394",
+        "resourceVersion": "1666947",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r3-net-k-positive-after-v1-armed-20261201",
+        "uid": "15ae6139-4c6d-4816-904b-54bfe8655a8b",
+        "resourceVersion": "1642522",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r3-net-k-positive-before-v1-armed-20261201",
+        "uid": "4e61c1f3-97cc-484c-874e-54bf3894cef0",
+        "resourceVersion": "1642449",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r304-arm-20261201-1928",
+        "uid": "789e2e50-6ef0-4dc9-8ed7-eb055b0937b2",
+        "resourceVersion": "1850493",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r304-arming-20261201-1646",
+        "uid": "4ce7bb1e-997d-4476-83f9-d9aec02de9fa",
+        "resourceVersion": "1794823",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r304-drain-20261201-1924",
+        "uid": "2647dfe2-dc0a-4775-af33-57c944c485ed",
+        "resourceVersion": "1849112",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r304-drain-arm-20261201-1924",
+        "uid": "d973a405-a079-4273-ac8f-ffddca6efbb8",
+        "resourceVersion": "1849114",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r304-metadata-20261201",
+        "uid": "22460ced-0fd5-4e5d-863d-0d8035f1ecc4",
+        "resourceVersion": "1794394",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r304-runner-20261201-1-ca",
+        "uid": "f30fc337-816e-4e62-93b2-d87801a156b0",
+        "resourceVersion": "1791007",
+        "kind": "ConfigMap",
+        "ownerReferences": [
+          {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "name": "kaas-r304-runner-20261201-1-build",
+            "uid": "80795d73-9b30-4ed0-9de4-af9ab47eee64"
+          }
+        ],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r304-runner-20261201-1-global-ca",
+        "uid": "e234dd1e-15d6-4ca2-9a25-4d82c5232fdd",
+        "resourceVersion": "1791010",
+        "kind": "ConfigMap",
+        "ownerReferences": [
+          {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "name": "kaas-r304-runner-20261201-1-build",
+            "uid": "80795d73-9b30-4ed0-9de4-af9ab47eee64"
+          }
+        ],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r304-runner-20261201-1-sys-config",
+        "uid": "6ba7a4d8-737a-47fc-a807-4f895eff97f4",
+        "resourceVersion": "1791009",
+        "kind": "ConfigMap",
+        "ownerReferences": [
+          {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "name": "kaas-r304-runner-20261201-1-build",
+            "uid": "80795d73-9b30-4ed0-9de4-af9ab47eee64"
+          }
+        ],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r304-runner-20261201-2-ca",
+        "uid": "464230f1-3b02-4450-a374-f70d75dcf1a1",
+        "resourceVersion": "1791886",
+        "kind": "ConfigMap",
+        "ownerReferences": [
+          {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "name": "kaas-r304-runner-20261201-2-build",
+            "uid": "8af888a8-2383-400b-a19f-3ee3383d0ed5"
+          }
+        ],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r304-runner-20261201-2-global-ca",
+        "uid": "afa40411-0efb-437f-b189-4745ee331763",
+        "resourceVersion": "1791889",
+        "kind": "ConfigMap",
+        "ownerReferences": [
+          {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "name": "kaas-r304-runner-20261201-2-build",
+            "uid": "8af888a8-2383-400b-a19f-3ee3383d0ed5"
+          }
+        ],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r304-runner-20261201-2-sys-config",
+        "uid": "fb31bd90-3e67-48cb-81ed-662f29358708",
+        "resourceVersion": "1791888",
+        "kind": "ConfigMap",
+        "ownerReferences": [
+          {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "name": "kaas-r304-runner-20261201-2-build",
+            "uid": "8af888a8-2383-400b-a19f-3ee3383d0ed5"
+          }
+        ],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r304-runtime-20261201-1646",
+        "uid": "b03f8a5c-7974-4bb3-bf10-0f3d82eb85f1",
+        "resourceVersion": "1794821",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r304-runtime-20261201-1928",
+        "uid": "dc5155ec-4576-4f18-8bf5-913ace06380b",
+        "resourceVersion": "1850491",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r305-arm-20261201a",
+        "uid": "c3a28eff-4ecb-45f9-8ba0-2e8165ecac16",
+        "resourceVersion": "1890035",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r305-arm-20261202q1",
+        "uid": "6fc83bad-5799-40e0-967f-9033e5bc64ea",
+        "resourceVersion": "2039654",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r305-run-20261201a",
+        "uid": "8e94047a-56e1-4d70-be41-a74d5639c308",
+        "resourceVersion": "1890030",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r305-run-20261202q1",
+        "uid": "7c829752-3b10-4fde-b47d-a187f4e67d8e",
+        "resourceVersion": "2039651",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r305-topology-20261201",
+        "uid": "970ff1c8-5ae5-42dc-890f-1ef8721f8973",
+        "resourceVersion": "1881065",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r307-r307-20261203a-inspect-after",
+        "uid": "d514869d-bc25-4074-b927-f2fb1ce47e14",
+        "resourceVersion": "2139757",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r307-r307-20261203a-inspect-before",
+        "uid": "202b10fb-c8fb-4854-aa0b-de4b29c7f8ca",
+        "resourceVersion": "2139008",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r307-r307-20261203a-recover",
+        "uid": "6555daa7-4993-492b-babc-f38cd03cde52",
+        "resourceVersion": "2139613",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r307-r307-20261203a-seed",
+        "uid": "46e5455a-6e02-41c6-871b-03a5f9c402ba",
+        "resourceVersion": "2139126",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-smoke-20261123-a",
+        "uid": "bec84bf7-81b2-48b5-8c1a-938aa339505d",
+        "resourceVersion": "465938",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-smoke-20261123-b",
+        "uid": "140ba8ba-1d40-411e-a7a4-f035db6b78aa",
+        "resourceVersion": "469798",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-smoke-20261124-c",
+        "uid": "ed09f25c-ae18-4562-b288-b91434671905",
+        "resourceVersion": "512352",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kube-root-ca.crt",
+        "uid": "1d62b254-9b37-4896-84eb-5029c6d538b0",
+        "resourceVersion": "103668",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "openshift-service-ca.crt",
+        "uid": "ac7fb7ca-a85c-4a41-a49e-b39a10bd4c58",
+        "resourceVersion": "103676",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      }
+    ],
+    "serviceaccounts": [
+      {
+        "name": "builder",
+        "uid": "9a937163-4add-4575-b759-1c9c1076d8d0",
+        "resourceVersion": "103671",
+        "kind": "ServiceAccount",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "default",
+        "uid": "88362591-05a5-44f8-831f-f2da40604617",
+        "resourceVersion": "103675",
+        "kind": "ServiceAccount",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "deployer",
+        "uid": "77ec8d3c-2b00-4b73-b2b3-a43f7989f866",
+        "resourceVersion": "103670",
+        "kind": "ServiceAccount",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r2-evidence",
+        "uid": "ed7a85d1-9c59-49e2-b0a7-7d4ba59c3a99",
+        "resourceVersion": "1051100",
+        "kind": "ServiceAccount",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r2-harness",
+        "uid": "1b71a9ed-4480-4388-9d11-fc6518a53506",
+        "resourceVersion": "1051095",
+        "kind": "ServiceAccount",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r3-admin-v1-r1",
+        "uid": "17178b63-2c43-43e7-8850-77c19bb8ea13",
+        "resourceVersion": "1620754",
+        "kind": "ServiceAccount",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r3-auth-96b046d-r1",
+        "uid": "236ed3b3-74a8-4c20-b4c3-d5a6df43003f",
+        "resourceVersion": "1515259",
+        "kind": "ServiceAccount",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r3-hca-v1-r1",
+        "uid": "cdc4f278-31a5-4629-b6da-950e1a5cf38f",
+        "resourceVersion": "1628802",
+        "kind": "ServiceAccount",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r3-hhost-v1-r1",
+        "uid": "a785d021-9f17-4d22-a842-3818ed7a2233",
+        "resourceVersion": "1632592",
+        "kind": "ServiceAccount",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r3-kca-v1-r1",
+        "uid": "b49e438c-eb3f-4b59-8276-810c6f55f09b",
+        "resourceVersion": "1585291",
+        "kind": "ServiceAccount",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r3-kca-v2-r1",
+        "uid": "6c0b6998-2a7a-4754-bcb8-24b1681bd4ec",
+        "resourceVersion": "1596704",
+        "kind": "ServiceAccount",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r3-khost-v2-r1",
+        "uid": "5e77cad5-b63d-4334-8779-5620df8755c3",
+        "resourceVersion": "1597512",
+        "kind": "ServiceAccount",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r3-meta-v1-r1",
+        "uid": "ebf3575d-3119-4884-9195-3c4520051416",
+        "resourceVersion": "1615832",
+        "kind": "ServiceAccount",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r3-net-h-negative-v1",
+        "uid": "ba898c3f-31f1-49c0-a719-8f8dfa43ba1a",
+        "resourceVersion": "1638465",
+        "kind": "ServiceAccount",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r3-net-h-negative-v2",
+        "uid": "3dd36c7d-2ca3-4d48-83d8-561d5fa5f302",
+        "resourceVersion": "1666978",
+        "kind": "ServiceAccount",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r3-net-h-positive-after-v1",
+        "uid": "5b76c03a-28f7-4522-bd20-468f47a731df",
+        "resourceVersion": "1638503",
+        "kind": "ServiceAccount",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r3-net-h-positive-after-v2",
+        "uid": "b83a6f1e-74f0-4c28-b988-7599f03d3f3b",
+        "resourceVersion": "1667020",
+        "kind": "ServiceAccount",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r3-net-h-positive-before-v1",
+        "uid": "cad69cc7-ed89-435e-aa4a-5b7a4c212127",
+        "resourceVersion": "1638421",
+        "kind": "ServiceAccount",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r3-net-h-positive-before-v2",
+        "uid": "9fcb6089-e5e5-4163-9813-d83493d1b7e8",
+        "resourceVersion": "1666939",
+        "kind": "ServiceAccount",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r3-net-k-positive-after-v1",
+        "uid": "4e29c9b4-fb3d-4679-b2f7-637121b8549e",
+        "resourceVersion": "1642518",
+        "kind": "ServiceAccount",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r3-net-k-positive-before-v1",
+        "uid": "7be77ef4-25e6-4c16-a952-6f678fcfa1c4",
+        "resourceVersion": "1642440",
+        "kind": "ServiceAccount",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      }
+    ],
+    "roles": [
+      {
+        "name": "kaas-dashboard-recordings-writer",
+        "uid": "d2658ab7-d035-45b9-9e94-022bab45a432",
+        "resourceVersion": "1769537",
+        "kind": "Role",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r3-negative-peer-image-pull",
+        "uid": "2d7027ba-a1fd-4e78-bdac-82e67855bfd7",
+        "resourceVersion": "1641733",
+        "kind": "Role",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      }
+    ],
+    "rolebindings": [
+      {
+        "name": "admin",
+        "uid": "0674b5f0-82e4-4350-8c99-8f70cfe1b807",
+        "resourceVersion": "103664",
+        "kind": "RoleBinding",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-dashboard-recordings-writer",
+        "uid": "c6f87ecc-db65-4dab-b98a-22d31af497da",
+        "resourceVersion": "1769545",
+        "kind": "RoleBinding",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r3-negative-peer-image-pull",
+        "uid": "632df749-ca7d-4070-ba2c-08e4d3830d22",
+        "resourceVersion": "1641736",
+        "kind": "RoleBinding",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "system:deployers",
+        "uid": "0ad374be-7795-4ad8-886c-837c3f1f6af6",
+        "resourceVersion": "103690",
+        "kind": "RoleBinding",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "system:image-builders",
+        "uid": "e6a96bb2-2638-4d52-8484-9f21f9599564",
+        "resourceVersion": "103688",
+        "kind": "RoleBinding",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "system:image-pullers",
+        "uid": "5c6eba2e-747e-407e-bd8c-e2ff8cd6f99c",
+        "resourceVersion": "103689",
+        "kind": "RoleBinding",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      }
+    ],
+    "networkpolicies": [
+      {
+        "name": "kaas-continuity-collector-ingress",
+        "uid": "528b9667-7be1-448f-8ff0-b12a141aa2ee",
+        "resourceVersion": "556842",
+        "kind": "NetworkPolicy",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "04d14a1f9cf1cadc15f59ae62c3316b8b09bd9c5f791ca5d98fca832a619b4f4"
+      },
+      {
+        "name": "kaas-r2-evidence",
+        "uid": "9e681840-1cca-44ef-9161-debac8b375ec",
+        "resourceVersion": "1051123",
+        "kind": "NetworkPolicy",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "cd6521e2821bfa1caf7acec91ccf4bbb42e49bfb85d7793bafb8a9ab4ab6666c"
+      },
+      {
+        "name": "kaas-r2-native-client",
+        "uid": "c64acb7f-16d7-4381-b41d-2e1f7f7359da",
+        "resourceVersion": "1062328",
+        "kind": "NetworkPolicy",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "dc92f92e49e16654f45639d6314c1d0d28b17189b217d2425b4c51edaa3fc66d"
+      },
+      {
+        "name": "kaas-r3-admin-v1-r1",
+        "uid": "05ffa2da-f7eb-43a8-b861-e50adab19539",
+        "resourceVersion": "1620765",
+        "kind": "NetworkPolicy",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "978b3c7bccf2796ce9184b0018fe5c01b6fa6c039c60e4195320743e3f164eca"
+      },
+      {
+        "name": "kaas-r3-auth-96b046d-r1",
+        "uid": "bf08d93c-fa5f-4f40-9290-4e9cf2ef5ded",
+        "resourceVersion": "1515276",
+        "kind": "NetworkPolicy",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "a8c4bea8f959852750073349de5cc461fb7388a5a008ce0c6dfa363a99da8a71"
+      },
+      {
+        "name": "kaas-r3-hca-v1-r1",
+        "uid": "a197ae4f-667b-4f44-a9cc-101882a0b7ea",
+        "resourceVersion": "1628812",
+        "kind": "NetworkPolicy",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "c5d9d76245a93667434055872c181224df52b419fd4660391dc914ed5b06c1fe"
+      },
+      {
+        "name": "kaas-r3-hhost-v1-r1",
+        "uid": "73350386-c8c6-49f2-b3da-2c2ee86e2342",
+        "resourceVersion": "1632605",
+        "kind": "NetworkPolicy",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "e6e7d92fd7597b642b513796d0dc16be9f652604a2ed8197c7b00f68bb398d96"
+      },
+      {
+        "name": "kaas-r3-kca-v1-r1",
+        "uid": "5df4d1e5-5e81-4bde-b3fb-4e4b6f4cf610",
+        "resourceVersion": "1585304",
+        "kind": "NetworkPolicy",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "c3957dc81300106596d0dafb12e04b87fa815b957194e8d6b5d71f7872217ca3"
+      },
+      {
+        "name": "kaas-r3-kca-v2-r1",
+        "uid": "5460cfea-2b10-47f6-b0d6-4d5a020b8d32",
+        "resourceVersion": "1596717",
+        "kind": "NetworkPolicy",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "8147b3c47d07cd462567208c12dfa0d8e9de2123a6a801fc05a6f5873a1b59ec"
+      },
+      {
+        "name": "kaas-r3-khost-v2-r1",
+        "uid": "8137080b-d29a-4142-9f26-6a4fb6462604",
+        "resourceVersion": "1597522",
+        "kind": "NetworkPolicy",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "c03e1a33b04bbb6c2955f3a842310b1aad7c0ea76962619b8d77a153a9be332e"
+      },
+      {
+        "name": "kaas-r3-meta-v1-r1",
+        "uid": "87c40b83-528f-4c02-aa0d-986f272b2880",
+        "resourceVersion": "1615843",
+        "kind": "NetworkPolicy",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "ac2ce70fe0d8c56d4fd6960bd537a6854ea60f085eac73a0c9b2a413ba4f8098"
+      },
+      {
+        "name": "kaas-r3-net-h-negative-v1",
+        "uid": "0a74e37c-66f9-4210-907b-5e785cf2878f",
+        "resourceVersion": "1638474",
+        "kind": "NetworkPolicy",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "f0d181c53fa68dd659df3981f92cab4bff051a9a39a497637ba84361c33ad84f"
+      },
+      {
+        "name": "kaas-r3-net-h-negative-v2",
+        "uid": "035595fb-ff44-424a-b198-8006f83c0ada",
+        "resourceVersion": "1666992",
+        "kind": "NetworkPolicy",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "5d784edf797adb6a9ea3dd208222e6a547adb0ad0becbdedb3d07ad05d8dd20a"
+      },
+      {
+        "name": "kaas-r3-net-h-positive-after-v1",
+        "uid": "db1b6712-969e-48b7-a5d9-1945f52db483",
+        "resourceVersion": "1638515",
+        "kind": "NetworkPolicy",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "9da1b0de8e2857d30810239a257a6bcccf649117b4942eece6b02baaaecb4ce1"
+      },
+      {
+        "name": "kaas-r3-net-h-positive-after-v2",
+        "uid": "bb36d9b9-9743-4ff4-a0b5-9b3268b906e3",
+        "resourceVersion": "1667031",
+        "kind": "NetworkPolicy",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "3c350fe6324076bc99e745ab5a860c5b6d7cc52f8de7714b914d2873c1faec5b"
+      },
+      {
+        "name": "kaas-r3-net-h-positive-before-v1",
+        "uid": "cafa9bf1-1f73-486f-8ac2-cf393b41cfc2",
+        "resourceVersion": "1638432",
+        "kind": "NetworkPolicy",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "8399bcbbeede27cf406fc6ab32bcd05f0e196674d5dbc23a840b0951109daeb7"
+      },
+      {
+        "name": "kaas-r3-net-h-positive-before-v2",
+        "uid": "58efe4e3-af70-4057-a783-f6d97a71cd4c",
+        "resourceVersion": "1666950",
+        "kind": "NetworkPolicy",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "027ef62a65217d6be247d072bed5eaa8acc036e735e4409291af90a920553772"
+      },
+      {
+        "name": "kaas-r3-net-k-positive-after-v1",
+        "uid": "0879fb48-8f7b-4ffe-8009-432948da7928",
+        "resourceVersion": "1642526",
+        "kind": "NetworkPolicy",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "9d86d77201e72aeb9e0be3f05ea93a372ad2c4454c477403156e79ae4af50872"
+      },
+      {
+        "name": "kaas-r3-net-k-positive-before-v1",
+        "uid": "fa545302-440c-40f4-8129-92d4dada22c5",
+        "resourceVersion": "1642456",
+        "kind": "NetworkPolicy",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "2f7c59480c9568133a7edf1fa761d994fa1bcf9091e844b7f6a90fa03865a18a"
+      }
+    ],
+    "services": [
+      {
+        "name": "kaas-continuity-collector",
+        "uid": "3184bf90-f161-4f05-a3a8-427c06bd54fc",
+        "resourceVersion": "556811",
+        "kind": "Service",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "901b57031b495fc5241497461122ec8e0600b6d3572f97523159354d9f455888"
+      },
+      {
+        "name": "kaas-r2-evidence",
+        "uid": "e4a211d5-0eb3-455f-9142-b503c7655203",
+        "resourceVersion": "1051122",
+        "kind": "Service",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "362ae8de1a99a6bdaf1daa0a55f7bf9e8ea567d13b2b7fc0ed580826ed630a81"
+      }
+    ],
+    "deployments": [
+      {
+        "name": "kaas-continuity-collector",
+        "uid": "03b0e229-7733-4d6f-93c8-dbf234842afb",
+        "resourceVersion": "2373731",
+        "kind": "Deployment",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "fab08e753b8c6d46f7527962a4eef8d916d5a0afaa8b42a23787fb292b2dc776"
+      },
+      {
+        "name": "kaas-r2-evidence",
+        "uid": "83db3eda-9250-404b-8283-36762b151c56",
+        "resourceVersion": "2373751",
+        "kind": "Deployment",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "3b95b40964eec0587ca56c506ce56a5be6f060bc00ad0544c1ec69581c6e89d2"
+      }
+    ],
+    "statefulsets": [],
+    "daemonsets": [],
+    "replicasets": [
+      {
+        "name": "kaas-continuity-collector-6f59f9897f",
+        "uid": "ce078048-fa2e-411c-86d6-2c987d647f77",
+        "resourceVersion": "2373729",
+        "kind": "ReplicaSet",
+        "ownerReferences": [
+          {
+            "apiVersion": "apps/v1",
+            "blockOwnerDeletion": true,
+            "controller": true,
+            "kind": "Deployment",
+            "name": "kaas-continuity-collector",
+            "uid": "03b0e229-7733-4d6f-93c8-dbf234842afb"
+          }
+        ],
+        "finalizers": [],
+        "spec_sha256": "b5df3e11413281119e785f5a7cd172807cf28a0f17a55026f908a2ef3f878664"
+      },
+      {
+        "name": "kaas-continuity-collector-6f7fd97875",
+        "uid": "158eb959-ca02-4c5e-bc11-0b450c38076a",
+        "resourceVersion": "835051",
+        "kind": "ReplicaSet",
+        "ownerReferences": [
+          {
+            "apiVersion": "apps/v1",
+            "blockOwnerDeletion": true,
+            "controller": true,
+            "kind": "Deployment",
+            "name": "kaas-continuity-collector",
+            "uid": "03b0e229-7733-4d6f-93c8-dbf234842afb"
+          }
+        ],
+        "finalizers": [],
+        "spec_sha256": "e60dc87bcd78f19d8b93e4da1374ed6ad534c771ea0686710df5c25d64a0dd9b"
+      },
+      {
+        "name": "kaas-continuity-collector-7747875c46",
+        "uid": "10f095f7-f25b-4e50-93c4-39ab03d267be",
+        "resourceVersion": "836638",
+        "kind": "ReplicaSet",
+        "ownerReferences": [
+          {
+            "apiVersion": "apps/v1",
+            "blockOwnerDeletion": true,
+            "controller": true,
+            "kind": "Deployment",
+            "name": "kaas-continuity-collector",
+            "uid": "03b0e229-7733-4d6f-93c8-dbf234842afb"
+          }
+        ],
+        "finalizers": [],
+        "spec_sha256": "82418c835f043cef9340c556f5ff2839b57883f965127eed86fd052b123a563f"
+      },
+      {
+        "name": "kaas-continuity-collector-cfcc6c67c",
+        "uid": "8061eea3-60d2-4b15-a75a-4e5bb3aba71f",
+        "resourceVersion": "844510",
+        "kind": "ReplicaSet",
+        "ownerReferences": [
+          {
+            "apiVersion": "apps/v1",
+            "blockOwnerDeletion": true,
+            "controller": true,
+            "kind": "Deployment",
+            "name": "kaas-continuity-collector",
+            "uid": "03b0e229-7733-4d6f-93c8-dbf234842afb"
+          }
+        ],
+        "finalizers": [],
+        "spec_sha256": "7262ea82b350d0b05fe220165849a178e02ba2c1c0aa3d9490d103a8e4c87ef4"
+      },
+      {
+        "name": "kaas-r2-evidence-67f7cc9d77",
+        "uid": "bebbfdfd-950e-4832-b61e-2ed7daf0b1ed",
+        "resourceVersion": "1115749",
+        "kind": "ReplicaSet",
+        "ownerReferences": [
+          {
+            "apiVersion": "apps/v1",
+            "blockOwnerDeletion": true,
+            "controller": true,
+            "kind": "Deployment",
+            "name": "kaas-r2-evidence",
+            "uid": "83db3eda-9250-404b-8283-36762b151c56"
+          }
+        ],
+        "finalizers": [],
+        "spec_sha256": "ae287e7ebbeb6b7a729bd67f73a4be609d570ff90c79bc5745736c1eb99dff6b"
+      },
+      {
+        "name": "kaas-r2-evidence-68fbdb6467",
+        "uid": "d9940284-2e1a-4695-b27b-9fbc32849943",
+        "resourceVersion": "2373750",
+        "kind": "ReplicaSet",
+        "ownerReferences": [
+          {
+            "apiVersion": "apps/v1",
+            "blockOwnerDeletion": true,
+            "controller": true,
+            "kind": "Deployment",
+            "name": "kaas-r2-evidence",
+            "uid": "83db3eda-9250-404b-8283-36762b151c56"
+          }
+        ],
+        "finalizers": [],
+        "spec_sha256": "112aedc6d6b5131e13cb532ebbe67bcd067a6dddcd4b6062b6601bdadaf41ee8"
+      },
+      {
+        "name": "kaas-r2-evidence-6bf796d758",
+        "uid": "15d5b7c0-3a19-431c-807d-99cd807b82aa",
+        "resourceVersion": "1089958",
+        "kind": "ReplicaSet",
+        "ownerReferences": [
+          {
+            "apiVersion": "apps/v1",
+            "blockOwnerDeletion": true,
+            "controller": true,
+            "kind": "Deployment",
+            "name": "kaas-r2-evidence",
+            "uid": "83db3eda-9250-404b-8283-36762b151c56"
+          }
+        ],
+        "finalizers": [],
+        "spec_sha256": "128b253933f7ed5b2c5dcdcc2cda710d7dfd2ba8745cc3c584673a851d7ac901"
+      },
+      {
+        "name": "kaas-r2-evidence-776fc88466",
+        "uid": "ba186378-83eb-42d9-a873-499c0d6ab11d",
+        "resourceVersion": "1103384",
+        "kind": "ReplicaSet",
+        "ownerReferences": [
+          {
+            "apiVersion": "apps/v1",
+            "blockOwnerDeletion": true,
+            "controller": true,
+            "kind": "Deployment",
+            "name": "kaas-r2-evidence",
+            "uid": "83db3eda-9250-404b-8283-36762b151c56"
+          }
+        ],
+        "finalizers": [],
+        "spec_sha256": "aefc554b09b6dc992dfe0bb3f9a524005a9f68f7179f135d9325c4519370ab98"
+      }
+    ],
+    "replicationcontrollers": [],
+    "deploymentconfigs.apps.openshift.io": [],
+    "jobs": [],
+    "cronjobs": [],
+    "pods": [
+      {
+        "name": "kaas-r304-runner-20261201-1-build",
+        "uid": "80795d73-9b30-4ed0-9de4-af9ab47eee64",
+        "resourceVersion": "1900587",
+        "kind": "Pod",
+        "ownerReferences": [
+          {
+            "apiVersion": "build.openshift.io/v1",
+            "controller": true,
+            "kind": "Build",
+            "name": "kaas-r304-runner-20261201-1",
+            "uid": "f5b30919-3bd6-4c9f-84d2-100d137bec37"
+          }
+        ],
+        "finalizers": [],
+        "spec_sha256": "4ed0ae02800727c52606ba9826b7ba9dad34485519e5fcc741d63d62203b26ff"
+      },
+      {
+        "name": "kaas-r304-runner-20261201-2-build",
+        "uid": "8af888a8-2383-400b-a19f-3ee3383d0ed5",
+        "resourceVersion": "1900590",
+        "kind": "Pod",
+        "ownerReferences": [
+          {
+            "apiVersion": "build.openshift.io/v1",
+            "controller": true,
+            "kind": "Build",
+            "name": "kaas-r304-runner-20261201-2",
+            "uid": "9767166d-cd75-4764-b077-89fb8978db50"
+          }
+        ],
+        "finalizers": [],
+        "spec_sha256": "01e88c64f19d73e151bfdd3b5664f90f9b3e0b742ad387fdccbd1c042e42b8ee"
+      }
+    ],
+    "buildconfigs.build.openshift.io": [
+      {
+        "name": "kaas-r2-runner",
+        "uid": "bcdd7454-8a03-4e0c-b67f-7237f9ccac21",
+        "resourceVersion": "1048007",
+        "kind": "BuildConfig",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "54d3d99feca4dc73073f4b708f6945a8a2537e46924db70d0f9c07a33e0f7b17"
+      },
+      {
+        "name": "kaas-r2-runner-02e2e2f",
+        "uid": "1ba80dee-96ad-467a-9545-3667c41c427f",
+        "resourceVersion": "1088372",
+        "kind": "BuildConfig",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "908168e8c95da470a43c18f2a00730c33b0ecd4ef43c6b1491b1955927c73077"
+      },
+      {
+        "name": "kaas-r2-runner-05a3f2d",
+        "uid": "1e1558d0-21d5-4b47-94ee-33554300430a",
+        "resourceVersion": "1114669",
+        "kind": "BuildConfig",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "0b083a9aa0aa5223dc925d550f4a7105fd27aa840b374bbcccc2a216214fe38b"
+      },
+      {
+        "name": "kaas-r2-runner-351528d",
+        "uid": "448e8164-fd26-4885-82ff-eb9c91f391dc",
+        "resourceVersion": "1102216",
+        "kind": "BuildConfig",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "8976ef9080bc2f52639db70e2e5f892ccf396ea8767384c4748be9018a0dc965"
+      },
+      {
+        "name": "kaas-r2-sink",
+        "uid": "90de2a02-1388-4bc0-8afa-6ce8fde941d1",
+        "resourceVersion": "1048829",
+        "kind": "BuildConfig",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "14d57696893038dcda2d69d5461ecf1c0143e1aebdf0cf95ca6864e91564c15b"
+      },
+      {
+        "name": "kaas-r304-runner-20261201",
+        "uid": "93698a02-ae96-4274-80a3-82e8fa532f24",
+        "resourceVersion": "1791883",
+        "kind": "BuildConfig",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "e461e175158a4442d08f845ea553fac377a845e7ff9adbf979e1331b9bf8256d"
+      },
+      {
+        "name": "kaas-xk6-verified-20261124",
+        "uid": "1ad5a431-d546-46b1-8238-e4283def0102",
+        "resourceVersion": "510999",
+        "kind": "BuildConfig",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "7d82d00e03e1cca6637631d07ec23bded34207a6a30d8f9330b06dc995d6af79"
+      }
+    ],
+    "builds.build.openshift.io": [
+      {
+        "name": "kaas-r2-runner-02e2e2f-1",
+        "uid": "f9fbaf51-28b5-4eb2-96ce-128f201dc754",
+        "resourceVersion": "1089059",
+        "kind": "Build",
+        "ownerReferences": [
+          {
+            "apiVersion": "build.openshift.io/v1",
+            "controller": true,
+            "kind": "BuildConfig",
+            "name": "kaas-r2-runner-02e2e2f",
+            "uid": "1ba80dee-96ad-467a-9545-3667c41c427f"
+          }
+        ],
+        "finalizers": [],
+        "spec_sha256": "588148fc7a3d3a2401956258306c72262f817a340269027ae240855b3e85a08c"
+      },
+      {
+        "name": "kaas-r2-runner-05a3f2d-1",
+        "uid": "d3c29012-4687-4276-bfc6-6416ee5caa7f",
+        "resourceVersion": "1115344",
+        "kind": "Build",
+        "ownerReferences": [
+          {
+            "apiVersion": "build.openshift.io/v1",
+            "controller": true,
+            "kind": "BuildConfig",
+            "name": "kaas-r2-runner-05a3f2d",
+            "uid": "1e1558d0-21d5-4b47-94ee-33554300430a"
+          }
+        ],
+        "finalizers": [],
+        "spec_sha256": "d2acf2143f89b03a22072ac2453446e78c5525bcd3de3b543fac196279311830"
+      },
+      {
+        "name": "kaas-r2-runner-1",
+        "uid": "c3eddab4-1695-420e-958f-4b4f2f46a64c",
+        "resourceVersion": "1048708",
+        "kind": "Build",
+        "ownerReferences": [
+          {
+            "apiVersion": "build.openshift.io/v1",
+            "controller": true,
+            "kind": "BuildConfig",
+            "name": "kaas-r2-runner",
+            "uid": "bcdd7454-8a03-4e0c-b67f-7237f9ccac21"
+          }
+        ],
+        "finalizers": [],
+        "spec_sha256": "57654904b03c0dfbd7bfc51cf47e0767a81ed5361257f27524a12556e0665cf0"
+      },
+      {
+        "name": "kaas-r2-runner-351528d-1",
+        "uid": "b2222b31-5d9d-4b22-b615-597d4a41055d",
+        "resourceVersion": "1102912",
+        "kind": "Build",
+        "ownerReferences": [
+          {
+            "apiVersion": "build.openshift.io/v1",
+            "controller": true,
+            "kind": "BuildConfig",
+            "name": "kaas-r2-runner-351528d",
+            "uid": "448e8164-fd26-4885-82ff-eb9c91f391dc"
+          }
+        ],
+        "finalizers": [],
+        "spec_sha256": "4dd259680c9c152ae1ab7c5ac608bc54f62cb59e5bc1da821c2da49821338800"
+      },
+      {
+        "name": "kaas-r2-sink-1",
+        "uid": "ce232eb6-0034-4603-bf0b-18ce3467892a",
+        "resourceVersion": "1049266",
+        "kind": "Build",
+        "ownerReferences": [
+          {
+            "apiVersion": "build.openshift.io/v1",
+            "controller": true,
+            "kind": "BuildConfig",
+            "name": "kaas-r2-sink",
+            "uid": "90de2a02-1388-4bc0-8afa-6ce8fde941d1"
+          }
+        ],
+        "finalizers": [],
+        "spec_sha256": "70d503cf759a9060f92b3b400d72dd68a1584c5128128d127f23485605de3d89"
+      },
+      {
+        "name": "kaas-r304-runner-20261201-1",
+        "uid": "f5b30919-3bd6-4c9f-84d2-100d137bec37",
+        "resourceVersion": "1791562",
+        "kind": "Build",
+        "ownerReferences": [
+          {
+            "apiVersion": "build.openshift.io/v1",
+            "controller": true,
+            "kind": "BuildConfig",
+            "name": "kaas-r304-runner-20261201",
+            "uid": "93698a02-ae96-4274-80a3-82e8fa532f24"
+          }
+        ],
+        "finalizers": [],
+        "spec_sha256": "3ba6181a31810f8fd709942897c9e0847239a7c654b7afa7877444ec75e30654"
+      },
+      {
+        "name": "kaas-r304-runner-20261201-2",
+        "uid": "9767166d-cd75-4764-b077-89fb8978db50",
+        "resourceVersion": "1793007",
+        "kind": "Build",
+        "ownerReferences": [
+          {
+            "apiVersion": "build.openshift.io/v1",
+            "controller": true,
+            "kind": "BuildConfig",
+            "name": "kaas-r304-runner-20261201",
+            "uid": "93698a02-ae96-4274-80a3-82e8fa532f24"
+          }
+        ],
+        "finalizers": [],
+        "spec_sha256": "3ba6181a31810f8fd709942897c9e0847239a7c654b7afa7877444ec75e30654"
+      },
+      {
+        "name": "kaas-xk6-verified-20261124-1",
+        "uid": "f5f74e37-9497-43f7-9f26-13a1d1187e05",
+        "resourceVersion": "511259",
+        "kind": "Build",
+        "ownerReferences": [
+          {
+            "apiVersion": "build.openshift.io/v1",
+            "controller": true,
+            "kind": "BuildConfig",
+            "name": "kaas-xk6-verified-20261124",
+            "uid": "1ad5a431-d546-46b1-8238-e4283def0102"
+          }
+        ],
+        "finalizers": [],
+        "spec_sha256": "408c9528cb89dd2f0c8e6e0310c8bc861920387c0bc7c320ff600e906e64e022"
+      }
+    ],
+    "pvc": [
+      {
+        "name": "kaas-continuity-collector-data",
+        "uid": "6885cc99-edd2-4a16-a0cf-f8e6bbd7c955",
+        "resourceVersion": "556859",
+        "kind": "PersistentVolumeClaim",
+        "ownerReferences": [],
+        "finalizers": [
+          "kubernetes.io/pvc-protection"
+        ],
+        "spec_sha256": "bb857e7f0fcc88418bbc92669dbe17aa36c482717e59bea5ee57754c21b2d4fe"
+      },
+      {
+        "name": "kaas-r2-native-evidence",
+        "uid": "d2cd40eb-6e4b-48d2-a2af-d4b5d10879a2",
+        "resourceVersion": "1057001",
+        "kind": "PersistentVolumeClaim",
+        "ownerReferences": [],
+        "finalizers": [
+          "kubernetes.io/pvc-protection"
+        ],
+        "spec_sha256": "7c1f8da5c448b2b8db084ba4ff895dec6af4c0a78189f10288d88b3121202bd5"
+      }
+    ]
+  },
+  "kaas-r3-negative-peer": {
+    "configmaps": [
+      {
+        "name": "kaas-r3-net-k-negative-v1-armed-20261201",
+        "uid": "bc13576c-e470-441f-b9c7-d3ef29c8dc5c",
+        "resourceVersion": "1642484",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kube-root-ca.crt",
+        "uid": "d152fec2-5ba2-49f5-8463-b982367f691d",
+        "resourceVersion": "1641709",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "openshift-service-ca.crt",
+        "uid": "1f56eff7-c9da-4413-8c9c-e702cb0180ed",
+        "resourceVersion": "1641717",
+        "kind": "ConfigMap",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      }
+    ],
+    "serviceaccounts": [
+      {
+        "name": "builder",
+        "uid": "43ce0576-e7c1-427b-b88f-5fab789606cd",
+        "resourceVersion": "1641710",
+        "kind": "ServiceAccount",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "default",
+        "uid": "bcbf57f7-f54c-4967-b5d4-349ca389e471",
+        "resourceVersion": "1641712",
+        "kind": "ServiceAccount",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "deployer",
+        "uid": "5cef5ad1-b87b-4844-a31a-34ba97bd04df",
+        "resourceVersion": "1641711",
+        "kind": "ServiceAccount",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "kaas-r3-net-k-negative-v1",
+        "uid": "152a517f-5c91-4e7a-b545-a63922318215",
+        "resourceVersion": "1641740",
+        "kind": "ServiceAccount",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      }
+    ],
+    "roles": [],
+    "rolebindings": [
+      {
+        "name": "system:deployers",
+        "uid": "5c8d7894-4be6-4e11-980f-85f4b52aa357",
+        "resourceVersion": "1641728",
+        "kind": "RoleBinding",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "system:image-builders",
+        "uid": "5e91aeaa-9fe0-40c3-b202-569b5460b7af",
+        "resourceVersion": "1641727",
+        "kind": "RoleBinding",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      },
+      {
+        "name": "system:image-pullers",
+        "uid": "5d984855-eb6c-471e-97be-705ca470f0e5",
+        "resourceVersion": "1641726",
+        "kind": "RoleBinding",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+      }
+    ],
+    "networkpolicies": [
+      {
+        "name": "kaas-r3-net-k-negative-v1",
+        "uid": "9bde344d-d949-412c-9726-3afc6626dee7",
+        "resourceVersion": "1642486",
+        "kind": "NetworkPolicy",
+        "ownerReferences": [],
+        "finalizers": [],
+        "spec_sha256": "4929a72e43a8116766c5886854e135bb2df6fd160398e575d64b326c6a8187d7"
+      }
+    ],
+    "services": [],
+    "deployments": [],
+    "statefulsets": [],
+    "daemonsets": [],
+    "replicasets": [],
+    "replicationcontrollers": [],
+    "deploymentconfigs.apps.openshift.io": [],
+    "jobs": [],
+    "cronjobs": [],
+    "pods": [],
+    "buildconfigs.build.openshift.io": [],
+    "builds.build.openshift.io": [],
+    "pvc": []
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "observed_utc": "2026-12-04T07:01:03.793135+00:00",
+  "kafka_ready": true,
+  "Applications_healthy": 10,
+  "ApplicationSets": 0,
+  "evidence_Deployments_replicas": 0,
+  "ConfigMaps": 73,
+  "workload_objects_examined": 27,
+  "other_support_objects_examined": 60,
+  "Jobs_and_CronJobs": 0,
+  "mutations": 0,
+  "tests": 0,
+  "archive_local_hash_verified": true,
+  "sandbox_archive_not_reread": true,
+  "secret_values_requested": false
+}

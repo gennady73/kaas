@@ -1,0 +1,18 @@
+{
+  "kaas_HEAD": "b27faff45bdc28917c4a46cf8b529a06db6633ad",
+  "source_hashes": {
+    "kaas/docs/cleanup-plan.md": "dfc953b2c9df62f8e8961041fd16deb32ec5255895b3971259a38f17702d231c",
+    "kaas/docs/cleanup-inventory-2026-12-03.json": "114cd98c7b132c0221712088266460a69a8b256d8f075f477cbd937706a4ced1",
+    "kaas/docs/cleanup-phase3-result.md": "eb77fffd94207dfd8078df234baf08da742a17e2a9091b4049500ca1fbb11aee",
+    "shared-workspace/docs/current-project-status.md": "ec38e4fe1f88eb4adb89cecb0164a9c6dc673bbcd73dc450a55786475d4ef3c4",
+    "shared-workspace/docs/coordination/prompt-guidance.md": "5541adf555e3a6e67e989f5859b6d9f661d9691f9f990b9c81854dc934be89a5",
+    "shared-workspace/docs/reviews/c8-phase3-execution-2026-12-04/result.json": "8a81ddfbbd1744bf7353ea961f79170a663a26ec0881bc4dd383aea26795177d",
+    "shared-workspace/docs/reviews/c8-phase3-execution-2026-12-04/sha256.json": "8d6981a2a19ef263fcacd45aa8e2451203d016e3d0228d8e96f255c98dcafc8b",
+    "shared-workspace/docs/reviews/kaas-cleanup-phase1-2026-12-03/archive/artifact-manifest.json": "66da65e606b1120f0c0d1dae7ea57594aa157b07ab2f6e24004963d796017313"
+  },
+  "historical_kaas_demo_files_unchanged": 3616,
+  "kaas_clean_worktree_unchanged": true,
+  "current_status_page_is_dated_phase2_routing_not_latest_execution": "Use published Phase3 result for latest cleanup status; C0 owns baseline consolidation",
+  "path_convention": "kaas/ is this repository; shared-workspace/ is separate shared coordinator workspace. Local-only private payloads are not published.",
+  "original_source_inputs_sha256": "9dd5f9fe35effb3e5a2f7d704cf429574c39c244d94fb22cd01059643374ecd7"
+}

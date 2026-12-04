@@ -1,0 +1,44 @@
+{
+  "local_archives_and_decode_readback_checked": true,
+  "archives": [
+    {
+      "kind": "ConfigMap",
+      "namespace": "kaas-demo",
+      "name": "kaas-test-support-archive-20261204-163128d1",
+      "immutable": true,
+      "source_ConfigMaps": 46,
+      "decoded_archive_bytes": 101330,
+      "serialized_candidate_bytes": 135662,
+      "uncompressed_archive_bytes": 559895,
+      "sha256": "163128d12f7f2a8557c2139739535f8121bd41f7629807193adc9b93db7a7e8f",
+      "workspace_archive": "private-restore/kaas-demo-archive.json.gz",
+      "disabled_candidate": "private-restore/kaas-demo-archive-configmap.json.disabled",
+      "sandbox_copy_created": false,
+      "readback_verified_in_sandbox": false,
+      "retention": "at least seven days after successful sandbox archive creation/readback, no automatic deletion"
+    },
+    {
+      "kind": "ConfigMap",
+      "namespace": "kaas-r3-negative-peer",
+      "name": "kaas-test-support-archive-20261204-a12fb413",
+      "immutable": true,
+      "source_ConfigMaps": 1,
+      "decoded_archive_bytes": 3910,
+      "serialized_candidate_bytes": 5781,
+      "uncompressed_archive_bytes": 9400,
+      "sha256": "a12fb413e930863f71c8e7f28f129395018369c62dac35f67b1bba7b7a57621b",
+      "workspace_archive": "private-restore/kaas-r3-negative-peer-archive.json.gz",
+      "disabled_candidate": "private-restore/kaas-r3-negative-peer-archive-configmap.json.disabled",
+      "sandbox_copy_created": false,
+      "readback_verified_in_sandbox": false,
+      "retention": "at least seven days after successful sandbox archive creation/readback, no automatic deletion"
+    }
+  ],
+  "total_candidates": 47,
+  "net_ConfigMap_count_reduction_if_approved": 45,
+  "sandbox_copy_exists": false,
+  "credential_values_exported": false,
+  "new_compute_or_PVCs": false,
+  "tests_run": false,
+  "resource_changes": false
+}

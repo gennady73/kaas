@@ -1,0 +1,22 @@
+{
+  "status": "PREPARED_NOT_APPROVED_NOT_EXECUTED",
+  "ConfigMaps_reviewed": 73,
+  "remove_candidates": 47,
+  "create_archive_candidates": 2,
+  "held_ConfigMaps": 26,
+  "net_ConfigMap_reduction_derived": 45,
+  "local_compressed_archives_verified_against_original_objects": true,
+  "decoded_archive_bytes": 105240,
+  "serialized_preview_bytes": 141443,
+  "sandbox_archive_copy_created_or_checked": false,
+  "read_only_requests": 40,
+  "API_mutations": 0,
+  "tests_run": false,
+  "resource_stops_or_starts": 0,
+  "notifications": false,
+  "source_repositories_unchanged": true,
+  "kaas_demo_files_preserved": 3616,
+  "memory_only_session_closed": true,
+  "runtime_qualification_or_independent_review": false,
+  "execution_gates": "Fresh dependency/health/storage/credential/readiness refresh, nonconfidential review and both sandbox byte-readbacks before any source deletion"
+}

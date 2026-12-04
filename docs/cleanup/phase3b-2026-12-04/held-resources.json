@@ -1,0 +1,242 @@
+{
+  "ConfigMaps": [
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-continuity-collector-ca",
+      "uid": "3441ca86-c952-4660-9b32-3f5c7f4854b8",
+      "reasons": [
+        "trust/certificate material preserved"
+      ]
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-continuity-collector-code",
+      "uid": "defc6dc2-6beb-42a4-b9c5-92dcac968a44",
+      "reasons": [
+        "not proven input of a retired archived Job",
+        "retained workload/controller/Argo reference"
+      ]
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r2-arming-disabled",
+      "uid": "0e6736fd-577a-4bed-b379-fb661f35f612",
+      "reasons": [
+        "not proven input of a retired archived Job"
+      ]
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r2-cluster-ca",
+      "uid": "d85ef665-9527-4b73-b692-5bd92134a962",
+      "reasons": [
+        "trust/certificate material preserved"
+      ]
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r2-execution-disabled",
+      "uid": "3b72cc43-8558-4ce6-8801-5951543bbf86",
+      "reasons": [
+        "not proven input of a retired archived Job"
+      ]
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r2-sink-arming",
+      "uid": "c3e16e94-d67b-4cd7-ab0a-308884854053",
+      "reasons": [
+        "not proven input of a retired archived Job",
+        "retained workload/controller/Argo reference"
+      ]
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r2-sink-config",
+      "uid": "96783959-4856-4824-abc6-47ac4ba2d54b",
+      "reasons": [
+        "not proven input of a retired archived Job",
+        "retained workload/controller/Argo reference"
+      ]
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r2-sink-config-02e-retest",
+      "uid": "f7b7d972-5355-4f05-9175-121d806d6606",
+      "reasons": [
+        "not proven input of a retired archived Job",
+        "retained workload/controller/Argo reference"
+      ]
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r2-sink-config-05a3f2d-retest",
+      "uid": "5d8565b7-533d-4033-b483-1aff97fe2b87",
+      "reasons": [
+        "not proven input of a retired archived Job",
+        "retained workload/controller/Argo reference"
+      ]
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r2-sink-config-351528d-retest",
+      "uid": "2bf1683d-5021-42ef-83ac-e054078b4241",
+      "reasons": [
+        "not proven input of a retired archived Job",
+        "retained workload/controller/Argo reference"
+      ]
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r2-sink-trust",
+      "uid": "0e1748e8-7f3f-4407-badb-0cf7f78cac59",
+      "reasons": [
+        "trust/certificate material preserved"
+      ]
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r3-hca-v1-r1-armed-20261201",
+      "uid": "a9ab3b59-4c0b-4708-919f-73a5ccd517ac",
+      "reasons": [
+        "trust/certificate material preserved"
+      ]
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r3-hhost-v1-r1-armed-20261201",
+      "uid": "ec214ff6-8902-494f-92ef-ebd1a8f3621b",
+      "reasons": [
+        "trust/certificate material preserved"
+      ]
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r3-kca-v1-r1-armed-20261130",
+      "uid": "78ddb048-f265-483e-a827-3f3c1fbc7fcb",
+      "reasons": [
+        "trust/certificate material preserved"
+      ]
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r3-kca-v2-r1-armed-20261130",
+      "uid": "1614ae8f-0725-4f43-886d-987f23bb9cca",
+      "reasons": [
+        "trust/certificate material preserved"
+      ]
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r3-khost-v2-r1-armed-20261130",
+      "uid": "d9965e83-f38d-4354-a84b-93a5d9c9de17",
+      "reasons": [
+        "trust/certificate material preserved"
+      ]
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r304-runner-20261201-1-ca",
+      "uid": "f30fc337-816e-4e62-93b2-d87801a156b0",
+      "reasons": [
+        "not proven input of a retired archived Job",
+        "retained workload/controller/Argo reference",
+        "owner/finalizer present",
+        "trust/certificate material preserved"
+      ]
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r304-runner-20261201-1-global-ca",
+      "uid": "e234dd1e-15d6-4ca2-9a25-4d82c5232fdd",
+      "reasons": [
+        "not proven input of a retired archived Job",
+        "retained workload/controller/Argo reference",
+        "owner/finalizer present",
+        "trust/certificate material preserved"
+      ]
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r304-runner-20261201-1-sys-config",
+      "uid": "6ba7a4d8-737a-47fc-a807-4f895eff97f4",
+      "reasons": [
+        "not proven input of a retired archived Job",
+        "retained workload/controller/Argo reference",
+        "owner/finalizer present"
+      ]
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r304-runner-20261201-2-ca",
+      "uid": "464230f1-3b02-4450-a374-f70d75dcf1a1",
+      "reasons": [
+        "not proven input of a retired archived Job",
+        "retained workload/controller/Argo reference",
+        "owner/finalizer present",
+        "trust/certificate material preserved"
+      ]
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r304-runner-20261201-2-global-ca",
+      "uid": "afa40411-0efb-437f-b189-4745ee331763",
+      "reasons": [
+        "not proven input of a retired archived Job",
+        "retained workload/controller/Argo reference",
+        "owner/finalizer present",
+        "trust/certificate material preserved"
+      ]
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r304-runner-20261201-2-sys-config",
+      "uid": "fb31bd90-3e67-48cb-81ed-662f29358708",
+      "reasons": [
+        "not proven input of a retired archived Job",
+        "retained workload/controller/Argo reference",
+        "owner/finalizer present"
+      ]
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kube-root-ca.crt",
+      "uid": "1d62b254-9b37-4896-84eb-5029c6d538b0",
+      "reasons": [
+        "not proven input of a retired archived Job",
+        "retained workload/controller/Argo reference",
+        "trust/certificate material preserved"
+      ]
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "openshift-service-ca.crt",
+      "uid": "ac7fb7ca-a85c-4a41-a49e-b39a10bd4c58",
+      "reasons": [
+        "not proven input of a retired archived Job",
+        "retained workload/controller/Argo reference",
+        "trust/certificate material preserved"
+      ]
+    },
+    {
+      "namespace": "kaas-r3-negative-peer",
+      "name": "kube-root-ca.crt",
+      "uid": "d152fec2-5ba2-49f5-8463-b982367f691d",
+      "reasons": [
+        "not proven input of a retired archived Job",
+        "trust/certificate material preserved"
+      ]
+    },
+    {
+      "namespace": "kaas-r3-negative-peer",
+      "name": "openshift-service-ca.crt",
+      "uid": "1f56eff7-c9da-4413-8c9c-e702cb0180ed",
+      "reasons": [
+        "not proven input of a retired archived Job",
+        "trust/certificate material preserved"
+      ]
+    }
+  ],
+  "other_resources": "All Secrets/service accounts/RBAC/network policies/Services/Deployments/ReplicaSets/builds/images/PVCs/PVs remain out of removal scope",
+  "held_ConfigMap_count": 26
+}

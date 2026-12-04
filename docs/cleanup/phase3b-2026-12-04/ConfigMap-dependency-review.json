@@ -1,0 +1,2596 @@
+[
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-continuity-15m-20261125074735-d966",
+    "uid": "5eeb1ad6-ac52-4525-928f-2e93ea5df3b4",
+    "resourceVersion": "837509",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "c1563935ab103f6d2d70ef2439ecbd1156774a8b4c93442b29ae829e1b8c2539",
+    "content": [
+      {
+        "key": "InitialGroups.java",
+        "bytes": 1608,
+        "sha256": "bb43944afd7d842d5eaf4bfbf758ef2972f30d62bcf8f3fc5d170f593e9dacee",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "continuity-core.mjs",
+        "bytes": 6245,
+        "sha256": "5651bce19cbdb9e9023e98fec624748ce959743135a9467d05dfced01b435620",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "continuity-engine.mjs",
+        "bytes": 6994,
+        "sha256": "a4abaa0fe9ba971df5569bb96297f5855129f5c63bdfc450d08bed1712c99b25",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "continuity-entrypoint.sh",
+        "bytes": 683,
+        "sha256": "7c449164ab1b81aec8283a0f8a13982580aa7b39c82a2213b6410b85d5c58497",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "continuity.js",
+        "bytes": 4488,
+        "sha256": "f6cddd09437c8e3cd6aab5d9a92a252c6bde9ffbb122cda311a9ac82a1c60989",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "core.mjs",
+        "bytes": 2613,
+        "sha256": "afae5cc4378a22a182448bc69f9e08a26e463e213c86d9fb3df4ad62c9974183",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "kafka-client-limits.txt",
+        "bytes": 8,
+        "sha256": "3db4b4013cd32745f81105a57d6d480fd9eaf583fb9378f956fc876bceffd55d",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "log4j2.xml",
+        "bytes": 83,
+        "sha256": "cfe3b4639106cce2dd0d670f695e2a4269f24721bb1a30443c5cf8c24e08fd9b",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "worker-0.json",
+        "bytes": 8056,
+        "sha256": "32e88412a494ad436e537d3f3c9b473b217fa3e8babe40a64d3d23183ac0f2b5",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-continuity-15m-20261125074735-d966"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-continuity-15m-20261125074735-d966-watch",
+    "uid": "b64bc54e-f40a-4b75-952c-cd2ca52133bf",
+    "resourceVersion": "837614",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "1cab5b544e5e291f37825c92fe9a5e6e6a047a17209a86bd88d6e413b4ff7213",
+    "content": [
+      {
+        "key": "continuity_reconcile.py",
+        "bytes": 12042,
+        "sha256": "65cd5a6d37a67c165111724b61278f7e2cf344b5e5987092270e2528938018ab",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "watch.py",
+        "bytes": 4542,
+        "sha256": "d5fb5ea4de6b3cdc10c2828e9e232e0c2198620d32462906c8b76b6fe6c56bcc",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "worker-0.json",
+        "bytes": 8056,
+        "sha256": "32e88412a494ad436e537d3f3c9b473b217fa3e8babe40a64d3d23183ac0f2b5",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-continuity-15m-20261125074735-d966-watch"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-continuity-15m-20261125081237-5917",
+    "uid": "46c6df68-4232-449b-935e-a1daa5748964",
+    "resourceVersion": "845428",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "0406feff341073b65bcc40386aed7069ddf4a7fabd45fa7b63956dc6f2ba2168",
+    "content": [
+      {
+        "key": "InitialGroups.java",
+        "bytes": 1608,
+        "sha256": "bb43944afd7d842d5eaf4bfbf758ef2972f30d62bcf8f3fc5d170f593e9dacee",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "continuity-core.mjs",
+        "bytes": 6245,
+        "sha256": "5651bce19cbdb9e9023e98fec624748ce959743135a9467d05dfced01b435620",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "continuity-engine.mjs",
+        "bytes": 6994,
+        "sha256": "a4abaa0fe9ba971df5569bb96297f5855129f5c63bdfc450d08bed1712c99b25",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "continuity-entrypoint.sh",
+        "bytes": 683,
+        "sha256": "7c449164ab1b81aec8283a0f8a13982580aa7b39c82a2213b6410b85d5c58497",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "continuity.js",
+        "bytes": 4488,
+        "sha256": "f6cddd09437c8e3cd6aab5d9a92a252c6bde9ffbb122cda311a9ac82a1c60989",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "core.mjs",
+        "bytes": 2613,
+        "sha256": "afae5cc4378a22a182448bc69f9e08a26e463e213c86d9fb3df4ad62c9974183",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "kafka-client-limits.txt",
+        "bytes": 8,
+        "sha256": "3db4b4013cd32745f81105a57d6d480fd9eaf583fb9378f956fc876bceffd55d",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "log4j2.xml",
+        "bytes": 83,
+        "sha256": "cfe3b4639106cce2dd0d670f695e2a4269f24721bb1a30443c5cf8c24e08fd9b",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "worker-0.json",
+        "bytes": 8056,
+        "sha256": "c75fb1e6f8c6db6307828b22ec7b68ebaec7ac3f525c73b2deb0bd4bfbea9089",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-continuity-15m-20261125081237-5917"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-continuity-15m-20261125081237-5917-watch",
+    "uid": "39fb6e79-c0b2-468f-aaf0-6ebce3fad204",
+    "resourceVersion": "845491",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "f235352a77fe1d6625d8aab5c0de60fa86a3b9509f23da98761919163b983323",
+    "content": [
+      {
+        "key": "continuity_reconcile.py",
+        "bytes": 12042,
+        "sha256": "65cd5a6d37a67c165111724b61278f7e2cf344b5e5987092270e2528938018ab",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "watch.py",
+        "bytes": 4542,
+        "sha256": "d5fb5ea4de6b3cdc10c2828e9e232e0c2198620d32462906c8b76b6fe6c56bcc",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "worker-0.json",
+        "bytes": 8056,
+        "sha256": "c75fb1e6f8c6db6307828b22ec7b68ebaec7ac3f525c73b2deb0bd4bfbea9089",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-continuity-15m-20261125081237-5917-watch"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-continuity-24h-20261124170112-1a83",
+    "uid": "b8996680-ed5e-4311-8418-77b0775822bc",
+    "resourceVersion": "565294",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "946341973ee50130d90b7ef07cc7dbf5ab06cc76232dd6dde46cc10cf51b9f96",
+    "content": [
+      {
+        "key": "InitialGroups.java",
+        "bytes": 1608,
+        "sha256": "bb43944afd7d842d5eaf4bfbf758ef2972f30d62bcf8f3fc5d170f593e9dacee",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "continuity-core.mjs",
+        "bytes": 6245,
+        "sha256": "5651bce19cbdb9e9023e98fec624748ce959743135a9467d05dfced01b435620",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "continuity-engine.mjs",
+        "bytes": 6994,
+        "sha256": "a4abaa0fe9ba971df5569bb96297f5855129f5c63bdfc450d08bed1712c99b25",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "continuity-entrypoint.sh",
+        "bytes": 683,
+        "sha256": "7c449164ab1b81aec8283a0f8a13982580aa7b39c82a2213b6410b85d5c58497",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "continuity.js",
+        "bytes": 4488,
+        "sha256": "f6cddd09437c8e3cd6aab5d9a92a252c6bde9ffbb122cda311a9ac82a1c60989",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "core.mjs",
+        "bytes": 2613,
+        "sha256": "afae5cc4378a22a182448bc69f9e08a26e463e213c86d9fb3df4ad62c9974183",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "kafka-client-limits.txt",
+        "bytes": 8,
+        "sha256": "3db4b4013cd32745f81105a57d6d480fd9eaf583fb9378f956fc876bceffd55d",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "log4j2.xml",
+        "bytes": 83,
+        "sha256": "cfe3b4639106cce2dd0d670f695e2a4269f24721bb1a30443c5cf8c24e08fd9b",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "worker-0.json",
+        "bytes": 8094,
+        "sha256": "70db532a78fb8c35619771ac43dcddca6738ca5b6f33e72f69e27fbf413d5be1",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-continuity-24h-20261124170112-1a83"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-continuity-24h-20261124170112-1a83-watch",
+    "uid": "d2a83c9a-fb0b-475c-b00a-bd6d8c08739e",
+    "resourceVersion": "567731",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "2d9bbb37b19983feae4d8602602775be51aa90a148dc7b5497b5dfb5c1b5630a",
+    "content": [
+      {
+        "key": "continuity_reconcile.py",
+        "bytes": 12042,
+        "sha256": "65cd5a6d37a67c165111724b61278f7e2cf344b5e5987092270e2528938018ab",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "watch.py",
+        "bytes": 4542,
+        "sha256": "d5fb5ea4de6b3cdc10c2828e9e232e0c2198620d32462906c8b76b6fe6c56bcc",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "worker-0.json",
+        "bytes": 8094,
+        "sha256": "70db532a78fb8c35619771ac43dcddca6738ca5b6f33e72f69e27fbf413d5be1",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-continuity-24h-20261124170112-1a83-watch"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-continuity-24h-20261125083551-5d08",
+    "uid": "7a0666e0-5cd7-49e4-9118-49ee490945d1",
+    "resourceVersion": "852747",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "34b09b3d712243830b44d2bbd98374da7b41cce755e26387e3508a24b503df26",
+    "content": [
+      {
+        "key": "InitialGroups.java",
+        "bytes": 1608,
+        "sha256": "bb43944afd7d842d5eaf4bfbf758ef2972f30d62bcf8f3fc5d170f593e9dacee",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "continuity-core.mjs",
+        "bytes": 6245,
+        "sha256": "5651bce19cbdb9e9023e98fec624748ce959743135a9467d05dfced01b435620",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "continuity-engine.mjs",
+        "bytes": 6994,
+        "sha256": "a4abaa0fe9ba971df5569bb96297f5855129f5c63bdfc450d08bed1712c99b25",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "continuity-entrypoint.sh",
+        "bytes": 683,
+        "sha256": "7c449164ab1b81aec8283a0f8a13982580aa7b39c82a2213b6410b85d5c58497",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "continuity.js",
+        "bytes": 4488,
+        "sha256": "f6cddd09437c8e3cd6aab5d9a92a252c6bde9ffbb122cda311a9ac82a1c60989",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "core.mjs",
+        "bytes": 2613,
+        "sha256": "afae5cc4378a22a182448bc69f9e08a26e463e213c86d9fb3df4ad62c9974183",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "kafka-client-limits.txt",
+        "bytes": 8,
+        "sha256": "3db4b4013cd32745f81105a57d6d480fd9eaf583fb9378f956fc876bceffd55d",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "log4j2.xml",
+        "bytes": 83,
+        "sha256": "cfe3b4639106cce2dd0d670f695e2a4269f24721bb1a30443c5cf8c24e08fd9b",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "worker-0.json",
+        "bytes": 8083,
+        "sha256": "0bc991ccdbd548a11e3ec1b210e17d96690d095659a283c7213f2821ca3b6a9f",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-continuity-24h-20261125083551-5d08"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-continuity-24h-20261125083551-5d08-watch",
+    "uid": "6806ae6b-8704-4fc6-8ce1-5aa0aed0688d",
+    "resourceVersion": "852807",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "1b05b1c5b2f7c0a280c19be5ed46e1d23bace94dbf66d3e31a3ad34bf86e5ff2",
+    "content": [
+      {
+        "key": "continuity_reconcile.py",
+        "bytes": 12042,
+        "sha256": "65cd5a6d37a67c165111724b61278f7e2cf344b5e5987092270e2528938018ab",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "watch.py",
+        "bytes": 4542,
+        "sha256": "d5fb5ea4de6b3cdc10c2828e9e232e0c2198620d32462906c8b76b6fe6c56bcc",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "worker-0.json",
+        "bytes": 8083,
+        "sha256": "0bc991ccdbd548a11e3ec1b210e17d96690d095659a283c7213f2821ca3b6a9f",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-continuity-24h-20261125083551-5d08-watch"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-continuity-collector-ca",
+    "uid": "3441ca86-c952-4660-9b32-3f5c7f4854b8",
+    "resourceVersion": "556799",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "c8d751d3671a5e4acd395392a28524e6ac8b05be9dceaadee39731ffdebd7a92",
+    "content": [
+      {
+        "key": "service-ca.crt",
+        "bytes": 1212,
+        "sha256": "face8bd9faa46890ecee20d8548b148437c39b556a96054850966871ba154b25",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-continuity-15m-20261125074735-d966-watch",
+      "kaas-demo/kaas-continuity-15m-20261125074735-d966",
+      "kaas-demo/kaas-continuity-15m-20261125081237-5917-watch",
+      "kaas-demo/kaas-continuity-15m-20261125081237-5917",
+      "kaas-demo/kaas-continuity-24h-20261124170112-1a83-watch",
+      "kaas-demo/kaas-continuity-24h-20261124170112-1a83",
+      "kaas-demo/kaas-continuity-24h-20261125083551-5d08-watch",
+      "kaas-demo/kaas-continuity-24h-20261125083551-5d08"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-continuity-collector-code",
+    "uid": "defc6dc2-6beb-42a4-b9c5-92dcac968a44",
+    "resourceVersion": "844489",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "0104aa7be259c5430ecc35d1085f8158f326dbf71d149bfe7b156c63c4f92875",
+    "content": [
+      {
+        "key": "server.py",
+        "bytes": 12758,
+        "sha256": "02f58ea213a7f2c40bf2173ce1b349ad314b8bef87780ffc2cb911d478926308",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [
+      "Deployment/kaas-continuity-collector",
+      "ReplicaSet/kaas-continuity-collector-6f59f9897f",
+      "ReplicaSet/kaas-continuity-collector-6f7fd97875",
+      "ReplicaSet/kaas-continuity-collector-7747875c46",
+      "ReplicaSet/kaas-continuity-collector-cfcc6c67c"
+    ],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": []
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r2-arming-disabled",
+    "uid": "0e6736fd-577a-4bed-b379-fb661f35f612",
+    "resourceVersion": "1051104",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "5fe13cdf2b4bd0a69c861c7633708370f59f20b91c349157845f9bda4d2a10d1",
+    "content": [
+      {
+        "key": "enabled",
+        "bytes": 5,
+        "sha256": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": []
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r2-client-arming-02e2e2f-r2",
+    "uid": "90126cca-4a93-4247-b89e-adacb896feb4",
+    "resourceVersion": "1090412",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "45275bf159735ed53a6a2c1522f207f969312d2814880ce5853ee9e58bc2592d",
+    "content": [
+      {
+        "key": "enabled",
+        "bytes": 4,
+        "sha256": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r2-native-client-02e2e2f-r2"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r2-client-arming-05a3f2d-r2",
+    "uid": "5d3c227f-9310-4c8a-a0a8-93681c463375",
+    "resourceVersion": "1116116",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "45275bf159735ed53a6a2c1522f207f969312d2814880ce5853ee9e58bc2592d",
+    "content": [
+      {
+        "key": "enabled",
+        "bytes": 4,
+        "sha256": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r2-native-client-05a3f2d-r2"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r2-client-arming-351528d-r2",
+    "uid": "4356d57c-f927-49ee-8fa6-b4114fb1a801",
+    "resourceVersion": "1103752",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "45275bf159735ed53a6a2c1522f207f969312d2814880ce5853ee9e58bc2592d",
+    "content": [
+      {
+        "key": "enabled",
+        "bytes": 4,
+        "sha256": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r2-native-client-351528d-r2"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r2-client-bounded-arming-20261126",
+    "uid": "393df751-c7fc-4332-a72c-754cbdf27257",
+    "resourceVersion": "1077455",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "45275bf159735ed53a6a2c1522f207f969312d2814880ce5853ee9e58bc2592d",
+    "content": [
+      {
+        "key": "enabled",
+        "bytes": 4,
+        "sha256": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r2-native-client"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r2-cluster-ca",
+    "uid": "d85ef665-9527-4b73-b692-5bd92134a962",
+    "resourceVersion": "1051063",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "c72eff3f1cbbe163431ebdfd98f5a0403bb8b429bec3f89e02d25aec1a2d7434",
+    "content": [
+      {
+        "key": "ca.crt",
+        "bytes": 1854,
+        "sha256": "be02ed41422ce6af7a6aa734573bdb514168e3e87118b19d2e27ad58e5fdcb46",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r2-native-client-02e2e2f-r2",
+      "kaas-demo/kaas-r2-native-client-05a3f2d-r2",
+      "kaas-demo/kaas-r2-native-client-351528d-r2",
+      "kaas-demo/kaas-r2-native-client",
+      "kaas-demo/kaas-r3-admin-v1-r1",
+      "kaas-demo/kaas-r3-auth-96b046d-r1",
+      "kaas-demo/kaas-r3-kca-v1-r1",
+      "kaas-demo/kaas-r3-kca-v2-r1",
+      "kaas-demo/kaas-r3-khost-v2-r1",
+      "kaas-demo/kaas-r3-meta-v1-r1",
+      "kaas-demo/kaas-r304-drain-20261201-1924",
+      "kaas-demo/kaas-r304-drain-offset-after-20261201",
+      "kaas-demo/kaas-r304-fresh-offset-after-20261201",
+      "kaas-demo/kaas-r304-offset-after-20261201",
+      "kaas-demo/kaas-r304-offset-before-20261201",
+      "kaas-demo/kaas-r304-payload-20261201-1646",
+      "kaas-demo/kaas-r304-payload-20261201-1928",
+      "kaas-demo/kaas-r305-meta-after-20261202q1",
+      "kaas-demo/kaas-r305-meta-before-20261202q1",
+      "kaas-demo/kaas-r305-metadata-after-20261201",
+      "kaas-demo/kaas-r305-metadata-after-v2-20261201",
+      "kaas-demo/kaas-r305-offset-before-20261201",
+      "kaas-demo/kaas-r305-quota-20261201a",
+      "kaas-demo/kaas-r305-quota-20261202q1",
+      "kaas-demo/kaas-r305-topology-before-20261201",
+      "kaas-demo/kaas-r307-r307-20261203a-inspect-after",
+      "kaas-demo/kaas-r307-r307-20261203a-inspect-before",
+      "kaas-demo/kaas-r307-r307-20261203a-recover",
+      "kaas-demo/kaas-r307-r307-20261203a-seed"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r2-execution-02e2e2f-r2",
+    "uid": "d4833803-8732-4880-a1de-8a8a3551e8e7",
+    "resourceVersion": "1090445",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "a34ca6197557d811cc369d0d5cafc417cfbb0eb2221789f11a248c87d564ff45",
+    "content": [
+      {
+        "key": "runtime.json",
+        "bytes": 1299,
+        "sha256": "f90664477e5d063e76f482279ff3799760355d29439c14ecd6389484aff8f11b",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r2-native-client-02e2e2f-r2"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r2-execution-05a3f2d-r2",
+    "uid": "43cc90ab-ad79-4899-bd2e-482b5715d9a9",
+    "resourceVersion": "1116137",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "e721dfa1f2ed6df60020ab5f9433e547bc7a285894d7473059980050e31c435f",
+    "content": [
+      {
+        "key": "runtime.json",
+        "bytes": 1299,
+        "sha256": "54886a2a4fb4b4471488676a262a1c5a4bfeeba188710d79c4389d45c10eb85f",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r2-native-client-05a3f2d-r2"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r2-execution-351528d-r2",
+    "uid": "7e810f9d-50fd-4434-8afd-0dc75cdd891d",
+    "resourceVersion": "1103776",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "573fc9117e05cb1913bbc7f43c4dfabf8fd3a4cca64db3454fb6bc9c191abca4",
+    "content": [
+      {
+        "key": "runtime.json",
+        "bytes": 1299,
+        "sha256": "bf2289f6aa15f3c85e9a702bdd247aad543a20f32745c678d63edc93d01e5bb3",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r2-native-client-351528d-r2"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r2-execution-bounded-20261126",
+    "uid": "1ea3c0c7-c028-4f18-975e-162ddf298bbd",
+    "resourceVersion": "1077490",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "064b7d6c236f1fde1e243a733f8a179d0e1dfde3fd53fa9615309df926c7f548",
+    "content": [
+      {
+        "key": "runtime.json",
+        "bytes": 1299,
+        "sha256": "6386537e22bceacbdf4886e97cb0630e3142c77ef7d661b800fb079347ab691f",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r2-native-client"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r2-execution-disabled",
+    "uid": "3b72cc43-8558-4ce6-8801-5951543bbf86",
+    "resourceVersion": "1051107",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "e1f362fec994a6d52f0c1213fbb13284212afd36f2a27ad19aba4be321310cd7",
+    "content": [
+      {
+        "key": "runtime.json",
+        "bytes": 1071,
+        "sha256": "a3caa5ce3cd931e581a4495edd6d4b64678fe5293afc64023f168a9882df9a95",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": []
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r2-sink-arming",
+    "uid": "c3e16e94-d67b-4cd7-ab0a-308884854053",
+    "resourceVersion": "1055485",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "45275bf159735ed53a6a2c1522f207f969312d2814880ce5853ee9e58bc2592d",
+    "content": [
+      {
+        "key": "enabled",
+        "bytes": 4,
+        "sha256": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [
+      "Deployment/kaas-r2-evidence",
+      "ReplicaSet/kaas-r2-evidence-67f7cc9d77",
+      "ReplicaSet/kaas-r2-evidence-68fbdb6467",
+      "ReplicaSet/kaas-r2-evidence-6bf796d758",
+      "ReplicaSet/kaas-r2-evidence-776fc88466"
+    ],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": []
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r2-sink-config",
+    "uid": "96783959-4856-4824-abc6-47ac4ba2d54b",
+    "resourceVersion": "1051110",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "7bca92b57da536226263cf37502348e3d74eac215a5d3ddbf713fa79deaa7908",
+    "content": [
+      {
+        "key": "config.json",
+        "bytes": 330,
+        "sha256": "9f4075b98bd0692b1bb837aa8c4a07d30f95fe45a2051c7f6739735a875f0fee",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [
+      "Deployment/kaas-r2-evidence",
+      "ReplicaSet/kaas-r2-evidence-67f7cc9d77",
+      "ReplicaSet/kaas-r2-evidence-68fbdb6467",
+      "ReplicaSet/kaas-r2-evidence-6bf796d758",
+      "ReplicaSet/kaas-r2-evidence-776fc88466"
+    ],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": []
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r2-sink-config-02e-retest",
+    "uid": "f7b7d972-5355-4f05-9175-121d806d6606",
+    "resourceVersion": "1089940",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "c1a9968b37dd8275e914b59762bf94352d46afc7b3d7638e7c9efb73c7dd534a",
+    "content": [
+      {
+        "key": "config.json",
+        "bytes": 345,
+        "sha256": "560cbc6cbdac1767616824ceb4547081e9c265f0f941c2993d94d3c260d3b9f0",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [
+      "ReplicaSet/kaas-r2-evidence-776fc88466"
+    ],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": []
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r2-sink-config-05a3f2d-retest",
+    "uid": "5d8565b7-533d-4033-b483-1aff97fe2b87",
+    "resourceVersion": "1115730",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "07b61ee53b48da3fb6db8c440793ffdbb10acca2b768f8b5122d6d5366474e53",
+    "content": [
+      {
+        "key": "config.json",
+        "bytes": 345,
+        "sha256": "b3e6eca6d209eec56f64ec1bdc4b0fff67d8ae89317b0e26e75e3a3565d19a02",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [
+      "Deployment/kaas-r2-evidence",
+      "ReplicaSet/kaas-r2-evidence-68fbdb6467"
+    ],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": []
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r2-sink-config-351528d-retest",
+    "uid": "2bf1683d-5021-42ef-83ac-e054078b4241",
+    "resourceVersion": "1103362",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "c7e3771bfe0ebb2ef7e963b23f571a4bf0addf5ba1bfeecad43b020c152651f8",
+    "content": [
+      {
+        "key": "config.json",
+        "bytes": 345,
+        "sha256": "97b5c7399e0af053f4494a74fa947a3b508e8913bbf781e70c2dc8521bd75b36",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [
+      "ReplicaSet/kaas-r2-evidence-67f7cc9d77"
+    ],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": []
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r2-sink-trust",
+    "uid": "0e1748e8-7f3f-4407-badb-0cf7f78cac59",
+    "resourceVersion": "1051114",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "c8d751d3671a5e4acd395392a28524e6ac8b05be9dceaadee39731ffdebd7a92",
+    "content": [
+      {
+        "key": "service-ca.crt",
+        "bytes": 1212,
+        "sha256": "face8bd9faa46890ecee20d8548b148437c39b556a96054850966871ba154b25",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r2-native-client-02e2e2f-r2",
+      "kaas-demo/kaas-r2-native-client-05a3f2d-r2",
+      "kaas-demo/kaas-r2-native-client-351528d-r2",
+      "kaas-demo/kaas-r2-native-client",
+      "kaas-demo/kaas-r3-hca-v1-r1",
+      "kaas-demo/kaas-r3-hhost-v1-r1"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r3-admin-v1-r1-armed-20261201",
+    "uid": "b3e7357f-0415-4b1c-8f60-f8deb682963b",
+    "resourceVersion": "1620760",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "f337d6bbcfbdcaaad6d35214057d2f418095c5162b494d9ef1c9504ae335c3c0",
+    "content": [
+      {
+        "key": "KafkaAuthorizationProbe.java",
+        "bytes": 14161,
+        "sha256": "762953bebccb75d8d6f6e24411d03dffd0586eee13a116f66867756189679966",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "log4j2.properties",
+        "bytes": 36,
+        "sha256": "a10f28bc03e2804ca55bfe6e7ca17be4d0c7763b822bf37d01a120e77b4bb576",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "profile.json",
+        "bytes": 1788,
+        "sha256": "ebaf0419e9d5c4f9cda0eafe929f3c394224a2356fa8a7ee0049d0ec7550a8ea",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "run_probe.py",
+        "bytes": 13563,
+        "sha256": "85af4fae46787c2318a9534c2309d32ffc94e51801570e6c981d1054c2aa085a",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "source-lock.json",
+        "bytes": 349,
+        "sha256": "7d21eb96309deb386896f63d7a833d4f023676d614af38c23c64d1e252058e86",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r3-admin-v1-r1"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r3-auth-96b046d-r1-armed-20261130",
+    "uid": "335a6d80-dff0-4ea2-b7af-89be1440b004",
+    "resourceVersion": "1515267",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "c19a1cf2feb1162252c2c531aaac9338ef2ec1ea28688701860323eaaaa5e714",
+    "content": [
+      {
+        "key": "AuthMetadataProbe.java",
+        "bytes": 11011,
+        "sha256": "3ba175ee740fc7d991b29a776a6c416fde360269fb6b31fb4cb73857a224564c",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "log4j2.properties",
+        "bytes": 36,
+        "sha256": "a10f28bc03e2804ca55bfe6e7ca17be4d0c7763b822bf37d01a120e77b4bb576",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "profile.json",
+        "bytes": 2732,
+        "sha256": "653b35c5f1bbd0d17eaaaa25cb8645f13613774bf0c6377cc4c5547c2fceeb9a",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "run_probe.py",
+        "bytes": 14929,
+        "sha256": "18dd220f1999c2ce6a6f2a3942c5243e3e5041f2b131b982cdaca8ceb5e4a1fe",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "source-lock.json",
+        "bytes": 342,
+        "sha256": "e556bee685013f2db0fdf09bd5fb86e9bc878e84e41a10fb266e1f08092fe0ca",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r3-auth-96b046d-r1"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r3-hca-v1-r1-armed-20261201",
+    "uid": "a9ab3b59-4c0b-4708-919f-73a5ccd517ac",
+    "resourceVersion": "1628806",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "8b82b7a03e970bdba87879af374cbae662acc6b9106ff4fcf7c3049b427cb829",
+    "content": [
+      {
+        "key": "http_phase.js",
+        "bytes": 2262,
+        "sha256": "97d0b9f9bf529136d497181715a9e29fbc8426ef98f0aaac59803c70cc6f219d",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "profile.json",
+        "bytes": 2008,
+        "sha256": "946c2353e2bd484ebdce7c9c2ce95b33c5afc831a78a7176eca5e1cfb323cef3",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "source-lock.json",
+        "bytes": 332,
+        "sha256": "7939b05c48a9fb90226be4b0df14b894d6dfd6fc709bdc587d7e40636ac9f0bc",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "supervise.py",
+        "bytes": 9967,
+        "sha256": "03a2e75a4c1a450091dc52c408220b000bb5d268e6267d7450f08c9ad8dfe8f1",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "wrong-ca.crt",
+        "bytes": 1127,
+        "sha256": "a2fd6cc61269886bf61488917de7384a8e4f7f15b0fff39df9bfd4e3e7cf716f",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r3-hca-v1-r1"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r3-hhost-v1-r1-armed-20261201",
+    "uid": "ec214ff6-8902-494f-92ef-ebd1a8f3621b",
+    "resourceVersion": "1632598",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "b10779c9a3625249f6a6da92521c9524f1b266a66bf3361abc84b6018d4ee769",
+    "content": [
+      {
+        "key": "http_phase.js",
+        "bytes": 2262,
+        "sha256": "97d0b9f9bf529136d497181715a9e29fbc8426ef98f0aaac59803c70cc6f219d",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "profile.json",
+        "bytes": 2023,
+        "sha256": "102a1c6b9b166d3fdb6e3be8f5aabf16d49aee343e1426c73bbba301175fa249",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "source-lock.json",
+        "bytes": 332,
+        "sha256": "7939b05c48a9fb90226be4b0df14b894d6dfd6fc709bdc587d7e40636ac9f0bc",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "supervise.py",
+        "bytes": 9967,
+        "sha256": "03a2e75a4c1a450091dc52c408220b000bb5d268e6267d7450f08c9ad8dfe8f1",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "wrong-ca.crt",
+        "bytes": 1127,
+        "sha256": "a2fd6cc61269886bf61488917de7384a8e4f7f15b0fff39df9bfd4e3e7cf716f",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r3-hhost-v1-r1"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r3-kca-v1-r1-armed-20261130",
+    "uid": "78ddb048-f265-483e-a827-3f3c1fbc7fcb",
+    "resourceVersion": "1585297",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "a457736ee64eb671be6a1460943c40fc71e41661faaac042947ed24c1d56fb01",
+    "content": [
+      {
+        "key": "TlsBoundaryProbe.java",
+        "bytes": 10204,
+        "sha256": "ec0cce685db205d0ad6611c00ce20441babe05488257e432865cde33f3e6cc2a",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "profile.json",
+        "bytes": 1741,
+        "sha256": "7ca2ec2b0436ce1603344aa627023e300d25d5b8396bb0a7a02de508cd70e34f",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "run_probe.py",
+        "bytes": 13482,
+        "sha256": "3e61e54d033139cdf54d19a056df3ece2aeb9ea3fe9b8648c5682bffe25e637d",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "source-lock.json",
+        "bytes": 341,
+        "sha256": "fc6fff920822452a8f28eb7c7f6485dc0b3fbd6d9b6727f5b24bdda8c828a9f7",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "wrong-ca.crt",
+        "bytes": 1127,
+        "sha256": "a2fd6cc61269886bf61488917de7384a8e4f7f15b0fff39df9bfd4e3e7cf716f",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r3-kca-v1-r1"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r3-kca-v2-r1-armed-20261130",
+    "uid": "1614ae8f-0725-4f43-886d-987f23bb9cca",
+    "resourceVersion": "1596709",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "e16ef831c55af799ec9b89819899b62c8924e46196497e30d614ae093e815740",
+    "content": [
+      {
+        "key": "TlsBoundaryProbe.java",
+        "bytes": 11459,
+        "sha256": "04562bd3614935cb5c8d8be86d9925cfc51f5553a397aca34a4406604ed6f0fe",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "profile.json",
+        "bytes": 2406,
+        "sha256": "30f27026fe6055d738d4def80e32ad2a489151c3129de344685ee5c6b4758c63",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "run_probe.py",
+        "bytes": 19325,
+        "sha256": "8b53434ffa9411dcc4d729ac54c3d3161a953952c2404919ce0aed6736fc183c",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "source-lock.json",
+        "bytes": 341,
+        "sha256": "c12e65ca6ca90f1935dd150936c2adb13ea29efb27b1e51789236246bd0d9f5d",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "wrong-ca.crt",
+        "bytes": 1127,
+        "sha256": "a2fd6cc61269886bf61488917de7384a8e4f7f15b0fff39df9bfd4e3e7cf716f",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r3-kca-v2-r1"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r3-khost-v2-r1-armed-20261130",
+    "uid": "d9965e83-f38d-4354-a84b-93a5d9c9de17",
+    "resourceVersion": "1597519",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "4a9cfd0df302cf6acccb35d77384e43fe3e1e23ced94d08152d7102d11cca9e0",
+    "content": [
+      {
+        "key": "TlsBoundaryProbe.java",
+        "bytes": 11459,
+        "sha256": "04562bd3614935cb5c8d8be86d9925cfc51f5553a397aca34a4406604ed6f0fe",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "profile.json",
+        "bytes": 2424,
+        "sha256": "7483c0e36d0f591e4057bc3b6f2c512cc20927a98adc8eb50bcab1edbb7dc7b5",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "run_probe.py",
+        "bytes": 19325,
+        "sha256": "8b53434ffa9411dcc4d729ac54c3d3161a953952c2404919ce0aed6736fc183c",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "source-lock.json",
+        "bytes": 341,
+        "sha256": "c12e65ca6ca90f1935dd150936c2adb13ea29efb27b1e51789236246bd0d9f5d",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "wrong-ca.crt",
+        "bytes": 1127,
+        "sha256": "a2fd6cc61269886bf61488917de7384a8e4f7f15b0fff39df9bfd4e3e7cf716f",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r3-khost-v2-r1"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r3-meta-v1-r1-armed-20261201",
+    "uid": "387fd1ea-a69d-48ff-850f-048f774be24d",
+    "resourceVersion": "1615836",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "5cab52abe5165ba25da5d843049f15adbd11a3e12cc9d2aad856e28557723be1",
+    "content": [
+      {
+        "key": "KafkaAuthorizationProbe.java",
+        "bytes": 14161,
+        "sha256": "762953bebccb75d8d6f6e24411d03dffd0586eee13a116f66867756189679966",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "log4j2.properties",
+        "bytes": 36,
+        "sha256": "a10f28bc03e2804ca55bfe6e7ca17be4d0c7763b822bf37d01a120e77b4bb576",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "profile.json",
+        "bytes": 1733,
+        "sha256": "198561b40adf0fcbdf924ba0e1a2dd6f2be3806d97a993b14e4c036a79d2cf2f",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "run_probe.py",
+        "bytes": 13563,
+        "sha256": "85af4fae46787c2318a9534c2309d32ffc94e51801570e6c981d1054c2aa085a",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "source-lock.json",
+        "bytes": 349,
+        "sha256": "7d21eb96309deb386896f63d7a833d4f023676d614af38c23c64d1e252058e86",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r3-meta-v1-r1"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r3-net-h-negative-v1-armed-20261201",
+    "uid": "a92c3938-62d5-4911-a67a-92ea113ffb04",
+    "resourceVersion": "1638469",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "c1aecfb19b733f480144a290995b586d9f311082374c033afae485e077c181e9",
+    "content": [
+      {
+        "key": "observe.py",
+        "bytes": 6704,
+        "sha256": "519f9541fc511e181afc98f3a813772ac38da38ef8ed14913632498e75353e92",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "profile.json",
+        "bytes": 1521,
+        "sha256": "51def791e723a84096037dbc11d04304cdd6b822bfee6606c2829fe3d8f9e5ce",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "source-lock.json",
+        "bytes": 152,
+        "sha256": "85f90b4f09de5196f11653583b5b625b7d7824920a73f9022b06eaff8fb66d3e",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r3-net-h-negative-v1"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r3-net-h-negative-v2-armed-20261201",
+    "uid": "3108fceb-2869-40b7-9014-b557e3b49b54",
+    "resourceVersion": "1666988",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "e674b4789489fe2dc9bac4e908a6c7dc2f0165484b026ea8747cb5e06ba4dffa",
+    "content": [
+      {
+        "key": "observe.py",
+        "bytes": 6704,
+        "sha256": "519f9541fc511e181afc98f3a813772ac38da38ef8ed14913632498e75353e92",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "profile.json",
+        "bytes": 1537,
+        "sha256": "dc39945924c3d1a78aa1e417e4c57f18710e3183505da4d45132f211193041fa",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "source-lock.json",
+        "bytes": 152,
+        "sha256": "85f90b4f09de5196f11653583b5b625b7d7824920a73f9022b06eaff8fb66d3e",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r3-net-h-negative-v2"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r3-net-h-positive-after-v1-armed-20261201",
+    "uid": "0f8d587e-2813-45d1-b163-8fb89f5b4c04",
+    "resourceVersion": "1638511",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "c5f46a69506aa25202a4980f71803ab59791b1c5dfcd7f07f55fc1ff72a945e1",
+    "content": [
+      {
+        "key": "observe.py",
+        "bytes": 6704,
+        "sha256": "519f9541fc511e181afc98f3a813772ac38da38ef8ed14913632498e75353e92",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "profile.json",
+        "bytes": 1527,
+        "sha256": "cdf12eee6f35e84906f3e8a75f8b8483c6c83daeb9352645f1abad07928a5eb6",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "source-lock.json",
+        "bytes": 152,
+        "sha256": "85f90b4f09de5196f11653583b5b625b7d7824920a73f9022b06eaff8fb66d3e",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r3-net-h-positive-after-v1"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r3-net-h-positive-after-v2-armed-20261201",
+    "uid": "30a8d5cc-dca1-4d29-b5ab-d23ff2db3357",
+    "resourceVersion": "1667025",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "1c0c9f04d2a386d793e3cd7afb60bcf3e79b9441482eb58e086d48e0fd1e7be0",
+    "content": [
+      {
+        "key": "observe.py",
+        "bytes": 6704,
+        "sha256": "519f9541fc511e181afc98f3a813772ac38da38ef8ed14913632498e75353e92",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "profile.json",
+        "bytes": 1543,
+        "sha256": "988072de45cd75ffdfc092ca5734d8afc87e484e1b3db7510e36b222048c2086",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "source-lock.json",
+        "bytes": 152,
+        "sha256": "85f90b4f09de5196f11653583b5b625b7d7824920a73f9022b06eaff8fb66d3e",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r3-net-h-positive-after-v2"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r3-net-h-positive-before-v1-armed-20261201",
+    "uid": "68f81eb8-d0b8-43cc-8892-ee3271a5601f",
+    "resourceVersion": "1638427",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "80eba19e0b4cefbfd1dba180e209939e9e8dc2d1186cf648ad375eb83a7c3542",
+    "content": [
+      {
+        "key": "observe.py",
+        "bytes": 6704,
+        "sha256": "519f9541fc511e181afc98f3a813772ac38da38ef8ed14913632498e75353e92",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "profile.json",
+        "bytes": 1528,
+        "sha256": "8b6b7d83f6dc1c08d49064da643f7cb31057a71b2050fba473becaf1425fe720",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "source-lock.json",
+        "bytes": 152,
+        "sha256": "85f90b4f09de5196f11653583b5b625b7d7824920a73f9022b06eaff8fb66d3e",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r3-net-h-positive-before-v1"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r3-net-h-positive-before-v2-armed-20261201",
+    "uid": "77d46b02-c413-4f5d-ac32-619c94f86394",
+    "resourceVersion": "1666947",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "762bbb1ee1068a872d068a33d04639791f6b292308d98a1a16b668dacdb086a8",
+    "content": [
+      {
+        "key": "observe.py",
+        "bytes": 6704,
+        "sha256": "519f9541fc511e181afc98f3a813772ac38da38ef8ed14913632498e75353e92",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "profile.json",
+        "bytes": 1544,
+        "sha256": "3dfdedd4cc9f279e703fb08a9944db946ef1e7a32f86fc9a4cdbc793ffe643e6",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "source-lock.json",
+        "bytes": 152,
+        "sha256": "85f90b4f09de5196f11653583b5b625b7d7824920a73f9022b06eaff8fb66d3e",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r3-net-h-positive-before-v2"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r3-net-k-positive-after-v1-armed-20261201",
+    "uid": "15ae6139-4c6d-4816-904b-54bfe8655a8b",
+    "resourceVersion": "1642522",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "e5302fc94c1dcbdb6651e6c2f83ee5d43d502170773f0f50b6babe5c0d1fe8e1",
+    "content": [
+      {
+        "key": "observe.py",
+        "bytes": 6704,
+        "sha256": "519f9541fc511e181afc98f3a813772ac38da38ef8ed14913632498e75353e92",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "profile.json",
+        "bytes": 1524,
+        "sha256": "4bbf129f089133062ca188da2d9b8c7ef14ede9ebd8dc767e57543f3610809a4",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "source-lock.json",
+        "bytes": 152,
+        "sha256": "85f90b4f09de5196f11653583b5b625b7d7824920a73f9022b06eaff8fb66d3e",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r3-net-k-positive-after-v1"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r3-net-k-positive-before-v1-armed-20261201",
+    "uid": "4e61c1f3-97cc-484c-874e-54bf3894cef0",
+    "resourceVersion": "1642449",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "f3cd3fa14c16c32cf02e300988a87fb9e873a6022d1ebf228078cc65d2d0a145",
+    "content": [
+      {
+        "key": "observe.py",
+        "bytes": 6704,
+        "sha256": "519f9541fc511e181afc98f3a813772ac38da38ef8ed14913632498e75353e92",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "profile.json",
+        "bytes": 1525,
+        "sha256": "8f363b2e43aa4e8094b48db7417a09775dbef6729d8c4567d8e4e1bc7167b276",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "source-lock.json",
+        "bytes": 152,
+        "sha256": "85f90b4f09de5196f11653583b5b625b7d7824920a73f9022b06eaff8fb66d3e",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r3-net-k-positive-before-v1"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r304-arm-20261201-1928",
+    "uid": "789e2e50-6ef0-4dc9-8ed7-eb055b0937b2",
+    "resourceVersion": "1850493",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "45275bf159735ed53a6a2c1522f207f969312d2814880ce5853ee9e58bc2592d",
+    "content": [
+      {
+        "key": "enabled",
+        "bytes": 4,
+        "sha256": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r304-payload-20261201-1928"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r304-arming-20261201-1646",
+    "uid": "4ce7bb1e-997d-4476-83f9-d9aec02de9fa",
+    "resourceVersion": "1794823",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "45275bf159735ed53a6a2c1522f207f969312d2814880ce5853ee9e58bc2592d",
+    "content": [
+      {
+        "key": "enabled",
+        "bytes": 4,
+        "sha256": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r304-payload-20261201-1646"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r304-drain-20261201-1924",
+    "uid": "2647dfe2-dc0a-4775-af33-57c944c485ed",
+    "resourceVersion": "1849112",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "05caa67dce5602deff900728e6b9e209b5495302a920307f50a9e02bbe6a3d61",
+    "content": [
+      {
+        "key": "config.json",
+        "bytes": 903,
+        "sha256": "c50e7b0bf6488c8fe292ec1df036e979327e823e7e1943d4d07acdde2a0463c1",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "drain-core.mjs",
+        "bytes": 4581,
+        "sha256": "334924f44c39a58d938b6d68e5590ecdf5c5c69528aca5abe21a31de8572f63e",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "drain-launcher.py",
+        "bytes": 988,
+        "sha256": "ebd137386164d54bb693b1a5ff930653370c4fd0d85184446f099e85f1ae6bf8",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "drain.js",
+        "bytes": 860,
+        "sha256": "c165c26619ace7a1ba0d30b20c8d91523b60f0206b37b3509ccbf8d77c0a81d8",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "old-plan.json",
+        "bytes": 2821,
+        "sha256": "11576e69308724479b60e56b464567c7fe01e5329f2bf0417bcb348e90854080",
+        "exact_archive_matches": [
+          "references/kaas-demo/qualification/r3/r3-04/bounded-run-2026-12-01/plan.json"
+        ]
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r304-drain-20261201-1924"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r304-drain-arm-20261201-1924",
+    "uid": "d973a405-a079-4273-ac8f-ffddca6efbb8",
+    "resourceVersion": "1849114",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "45275bf159735ed53a6a2c1522f207f969312d2814880ce5853ee9e58bc2592d",
+    "content": [
+      {
+        "key": "enabled",
+        "bytes": 4,
+        "sha256": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r304-drain-20261201-1924"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r304-metadata-20261201",
+    "uid": "22460ced-0fd5-4e5d-863d-0d8035f1ecc4",
+    "resourceVersion": "1794394",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "150d0ceb1149a0eb1504b9dbcc88abe390f628ee152d8c20f7c32f1cfd145b91",
+    "content": [
+      {
+        "key": "observe.js",
+        "bytes": 846,
+        "sha256": "f956d12bc3b27e84e3db02cfa5ca3a1bf73e0fb4eaeb2d39c25ae3e4e6b6b3c6",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r304-drain-offset-after-20261201",
+      "kaas-demo/kaas-r304-fresh-offset-after-20261201",
+      "kaas-demo/kaas-r304-offset-after-20261201",
+      "kaas-demo/kaas-r304-offset-before-20261201",
+      "kaas-demo/kaas-r305-meta-after-20261202q1",
+      "kaas-demo/kaas-r305-meta-before-20261202q1",
+      "kaas-demo/kaas-r305-metadata-after-20261201",
+      "kaas-demo/kaas-r305-metadata-after-v2-20261201",
+      "kaas-demo/kaas-r305-offset-before-20261201"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r304-runner-20261201-1-ca",
+    "uid": "f30fc337-816e-4e62-93b2-d87801a156b0",
+    "resourceVersion": "1791007",
+    "ownerReferences": [
+      {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "kaas-r304-runner-20261201-1-build",
+        "uid": "80795d73-9b30-4ed0-9de4-af9ab47eee64"
+      }
+    ],
+    "finalizers": [],
+    "data_sha256": "c8d751d3671a5e4acd395392a28524e6ac8b05be9dceaadee39731ffdebd7a92",
+    "content": [
+      {
+        "key": "service-ca.crt",
+        "bytes": 1212,
+        "sha256": "face8bd9faa46890ecee20d8548b148437c39b556a96054850966871ba154b25",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [
+      "Pod/kaas-r304-runner-20261201-1-build"
+    ],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": []
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r304-runner-20261201-1-global-ca",
+    "uid": "e234dd1e-15d6-4ca2-9a25-4d82c5232fdd",
+    "resourceVersion": "1791010",
+    "ownerReferences": [
+      {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "kaas-r304-runner-20261201-1-build",
+        "uid": "80795d73-9b30-4ed0-9de4-af9ab47eee64"
+      }
+    ],
+    "finalizers": [],
+    "data_sha256": "55ad2d665acf5fde4b02d8e184609638b69a8f6a2234db5ac361d7cf4597a885",
+    "content": [
+      {
+        "key": "ca-bundle.crt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [
+      "Pod/kaas-r304-runner-20261201-1-build"
+    ],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": []
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r304-runner-20261201-1-sys-config",
+    "uid": "6ba7a4d8-737a-47fc-a807-4f895eff97f4",
+    "resourceVersion": "1791009",
+    "ownerReferences": [
+      {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "kaas-r304-runner-20261201-1-build",
+        "uid": "80795d73-9b30-4ed0-9de4-af9ab47eee64"
+      }
+    ],
+    "finalizers": [],
+    "data_sha256": "f11eb61678e9d4645cb617df544ee787e59f4ad9a605b0c6f61a6ca4d7a06dee",
+    "content": [],
+    "kept_workload_or_Argo_references": [
+      "Pod/kaas-r304-runner-20261201-1-build"
+    ],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": []
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r304-runner-20261201-2-ca",
+    "uid": "464230f1-3b02-4450-a374-f70d75dcf1a1",
+    "resourceVersion": "1791886",
+    "ownerReferences": [
+      {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "kaas-r304-runner-20261201-2-build",
+        "uid": "8af888a8-2383-400b-a19f-3ee3383d0ed5"
+      }
+    ],
+    "finalizers": [],
+    "data_sha256": "c8d751d3671a5e4acd395392a28524e6ac8b05be9dceaadee39731ffdebd7a92",
+    "content": [
+      {
+        "key": "service-ca.crt",
+        "bytes": 1212,
+        "sha256": "face8bd9faa46890ecee20d8548b148437c39b556a96054850966871ba154b25",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [
+      "Pod/kaas-r304-runner-20261201-2-build"
+    ],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": []
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r304-runner-20261201-2-global-ca",
+    "uid": "afa40411-0efb-437f-b189-4745ee331763",
+    "resourceVersion": "1791889",
+    "ownerReferences": [
+      {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "kaas-r304-runner-20261201-2-build",
+        "uid": "8af888a8-2383-400b-a19f-3ee3383d0ed5"
+      }
+    ],
+    "finalizers": [],
+    "data_sha256": "55ad2d665acf5fde4b02d8e184609638b69a8f6a2234db5ac361d7cf4597a885",
+    "content": [
+      {
+        "key": "ca-bundle.crt",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [
+      "Pod/kaas-r304-runner-20261201-2-build"
+    ],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": []
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r304-runner-20261201-2-sys-config",
+    "uid": "fb31bd90-3e67-48cb-81ed-662f29358708",
+    "resourceVersion": "1791888",
+    "ownerReferences": [
+      {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "kaas-r304-runner-20261201-2-build",
+        "uid": "8af888a8-2383-400b-a19f-3ee3383d0ed5"
+      }
+    ],
+    "finalizers": [],
+    "data_sha256": "f11eb61678e9d4645cb617df544ee787e59f4ad9a605b0c6f61a6ca4d7a06dee",
+    "content": [],
+    "kept_workload_or_Argo_references": [
+      "Pod/kaas-r304-runner-20261201-2-build"
+    ],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": []
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r304-runtime-20261201-1646",
+    "uid": "b03f8a5c-7974-4bb3-bf10-0f3d82eb85f1",
+    "resourceVersion": "1794821",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "29332918e1035426b9d0b3717366bdbf3be784ecfde9b71c38cbeb5b18bd8b85",
+    "content": [
+      {
+        "key": "runtime.json",
+        "bytes": 2178,
+        "sha256": "3c8e02f350a0209719607519ce7df9f8883c6349b4ce703d7d47086f203183d0",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r304-payload-20261201-1646"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r304-runtime-20261201-1928",
+    "uid": "dc5155ec-4576-4f18-8bf5-913ace06380b",
+    "resourceVersion": "1850491",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "066f066716c5a44c5efe27aff8fc7db80974f5030dbdb3d02e9c30fd7b1d5ffa",
+    "content": [
+      {
+        "key": "runtime.json",
+        "bytes": 2204,
+        "sha256": "5fe1ee22f01bde5df924c349a7aba3e4da9cb099ea0faf33f31c069194408076",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r304-payload-20261201-1928"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r305-arm-20261201a",
+    "uid": "c3a28eff-4ecb-45f9-8ba0-2e8165ecac16",
+    "resourceVersion": "1890035",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "45275bf159735ed53a6a2c1522f207f969312d2814880ce5853ee9e58bc2592d",
+    "content": [
+      {
+        "key": "enabled",
+        "bytes": 4,
+        "sha256": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r305-quota-20261201a"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r305-arm-20261202q1",
+    "uid": "6fc83bad-5799-40e0-967f-9033e5bc64ea",
+    "resourceVersion": "2039654",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "45275bf159735ed53a6a2c1522f207f969312d2814880ce5853ee9e58bc2592d",
+    "content": [
+      {
+        "key": "enabled",
+        "bytes": 4,
+        "sha256": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r305-quota-20261202q1"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r305-run-20261201a",
+    "uid": "8e94047a-56e1-4d70-be41-a74d5639c308",
+    "resourceVersion": "1890030",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "8e3d1a895977b6457ab516c74b7c88521960816ac4c92606a98fb3c33c34bcff",
+    "content": [
+      {
+        "key": "Topology.java",
+        "bytes": 1987,
+        "sha256": "b68727a02ddd1eafbc28532189afcd323d9124116d90831acdf090506ff42fb6",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "core.mjs",
+        "bytes": 9020,
+        "sha256": "b3af402e094eafb6b1802dd0d565be65bbc39cad58412b1303637b6dd9441dba",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "launcher.py",
+        "bytes": 2498,
+        "sha256": "ad82dedc0ab8205c7e4bb78908e4607dc92a70e775f7cb3db46a89dabdf92893",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "log4j2.properties",
+        "bytes": 32,
+        "sha256": "da852de93f47c369d4ab4481276a6b417be7b1459c097d3d77ae57956e78fe25",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "plan.json",
+        "bytes": 2848,
+        "sha256": "06ec4a332b863d84dd5e01270a54048fc065f502e65b9b373d8c06702e4d1d26",
+        "exact_archive_matches": [
+          "references/kaas-demo/qualification/r3/r3-05/run-2026-12-01/plan.json"
+        ]
+      },
+      {
+        "key": "quota.js",
+        "bytes": 1853,
+        "sha256": "5ece45d904888f63c7ff1bbb34e22ec2ed30a29027c3f814c7da11b0c687894d",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "runtime.json",
+        "bytes": 722,
+        "sha256": "6e9b864c11e959240d4de907b680325bd2333a266d8f20bf2b8f24ca43d0e433",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "sources.json",
+        "bytes": 487,
+        "sha256": "e4b6016c1c28ea8b00a7d4142ef5b64c3f862dc45b44c6679c2e004aa23bd612",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r305-quota-20261201a"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r305-run-20261202q1",
+    "uid": "7c829752-3b10-4fde-b47d-a187f4e67d8e",
+    "resourceVersion": "2039651",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "f66edb777ec10403d248677b74d7a20387ae9c9e5c49f97de20bfa1f2b00da53",
+    "content": [
+      {
+        "key": "Topology.java",
+        "bytes": 1987,
+        "sha256": "b68727a02ddd1eafbc28532189afcd323d9124116d90831acdf090506ff42fb6",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "core.mjs",
+        "bytes": 9044,
+        "sha256": "099ce3a54358cf48c06880a6f86573606fe3d58769eb498a7fd63065fc48489c",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "launcher.py",
+        "bytes": 2498,
+        "sha256": "ad82dedc0ab8205c7e4bb78908e4607dc92a70e775f7cb3db46a89dabdf92893",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "log4j2.properties",
+        "bytes": 32,
+        "sha256": "da852de93f47c369d4ab4481276a6b417be7b1459c097d3d77ae57956e78fe25",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "plan.json",
+        "bytes": 4502,
+        "sha256": "8e5525f1c62935e852d44d70a828a78df2696df7d8f59dba737132352d843bb7",
+        "exact_archive_matches": [
+          "references/kaas-demo/qualification/r3/r3-05/followup-2026-12-02/plan.json"
+        ]
+      },
+      {
+        "key": "quota.js",
+        "bytes": 1853,
+        "sha256": "5ece45d904888f63c7ff1bbb34e22ec2ed30a29027c3f814c7da11b0c687894d",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "runtime.json",
+        "bytes": 791,
+        "sha256": "8038133dedfb7c05d998cf477209270be64318a9f1c58eebfa3aa3cb11ba6fc8",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "sources.json",
+        "bytes": 487,
+        "sha256": "b4f2d4464eca9d515e7cebf18ff3b8373b27648a530bbe468d7d650d4ae031f7",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r305-quota-20261202q1"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r305-topology-20261201",
+    "uid": "970ff1c8-5ae5-42dc-890f-1ef8721f8973",
+    "resourceVersion": "1881065",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "f5eb5c0f09fc139f6b3016f7ce6887b8885f5df00b5847139161d0f26d7cc330",
+    "content": [
+      {
+        "key": "Topology.java",
+        "bytes": 1987,
+        "sha256": "b68727a02ddd1eafbc28532189afcd323d9124116d90831acdf090506ff42fb6",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "log4j2.properties",
+        "bytes": 32,
+        "sha256": "da852de93f47c369d4ab4481276a6b417be7b1459c097d3d77ae57956e78fe25",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r305-meta-after-20261202q1",
+      "kaas-demo/kaas-r305-meta-before-20261202q1",
+      "kaas-demo/kaas-r305-metadata-after-20261201",
+      "kaas-demo/kaas-r305-metadata-after-v2-20261201",
+      "kaas-demo/kaas-r305-topology-before-20261201"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r307-r307-20261203a-inspect-after",
+    "uid": "d514869d-bc25-4074-b927-f2fb1ce47e14",
+    "resourceVersion": "2139757",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "d9a02dd1984b709653b607845ae65867e72b5cc73d1618b400e1c56265c08fd5",
+    "content": [
+      {
+        "key": "Topology.java",
+        "bytes": 1987,
+        "sha256": "b68727a02ddd1eafbc28532189afcd323d9124116d90831acdf090506ff42fb6",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "core.mjs",
+        "bytes": 4558,
+        "sha256": "3b988fd6477bd3212c6ddef37f0f4b3561e39148eb214e16b4306f6f15194c6b",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "inspect.js",
+        "bytes": 899,
+        "sha256": "1bcca836e44ae84be3587041fa6eb6ff0dcc4f0d28c974de55df224523278001",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "launcher.py",
+        "bytes": 2587,
+        "sha256": "ff1e6f7d9d3b032d56bbc57415ab27c87c83a8982aa69d2ebeab41a3d679d01c",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "log4j2.properties",
+        "bytes": 32,
+        "sha256": "da852de93f47c369d4ab4481276a6b417be7b1459c097d3d77ae57956e78fe25",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "plan.json",
+        "bytes": 394,
+        "sha256": "316b4f4b7e687820604bd27b41fbe0dc45d5b03debde1a0d6372f2ffd0f84209",
+        "exact_archive_matches": [
+          "references/kaas-demo/qualification/r3/r3-07/run-r307-20261203a/plan.json"
+        ]
+      },
+      {
+        "key": "runtime.json",
+        "bytes": 422,
+        "sha256": "a49e39e85c0cfc31a00642c81a3feb3281824cdd1a88775665d303e0e9fb0f17",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "sources.json",
+        "bytes": 515,
+        "sha256": "ca54480626d8100ed3f19b83278e2b91b520b04e2942e0b2384f9eccc86e49da",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "worker.js",
+        "bytes": 1430,
+        "sha256": "3843a17ac6736bd369e7797444899f088b1e649dd2410bca3d2ee16196db8de2",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r307-r307-20261203a-inspect-after"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r307-r307-20261203a-inspect-before",
+    "uid": "202b10fb-c8fb-4854-aa0b-de4b29c7f8ca",
+    "resourceVersion": "2139008",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "ce9b14354a2e5d3c891f50365d9e41a1cde2328aea5d2d5e802d9f8df227b3fe",
+    "content": [
+      {
+        "key": "Topology.java",
+        "bytes": 1987,
+        "sha256": "b68727a02ddd1eafbc28532189afcd323d9124116d90831acdf090506ff42fb6",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "core.mjs",
+        "bytes": 4558,
+        "sha256": "3b988fd6477bd3212c6ddef37f0f4b3561e39148eb214e16b4306f6f15194c6b",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "inspect.js",
+        "bytes": 899,
+        "sha256": "1bcca836e44ae84be3587041fa6eb6ff0dcc4f0d28c974de55df224523278001",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "launcher.py",
+        "bytes": 2587,
+        "sha256": "ff1e6f7d9d3b032d56bbc57415ab27c87c83a8982aa69d2ebeab41a3d679d01c",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "log4j2.properties",
+        "bytes": 32,
+        "sha256": "da852de93f47c369d4ab4481276a6b417be7b1459c097d3d77ae57956e78fe25",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "plan.json",
+        "bytes": 394,
+        "sha256": "ec4af636821d99c31c3256ef3a11b4bdc79e797ee64b93d3872066b583284731",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "runtime.json",
+        "bytes": 422,
+        "sha256": "9756793d15d7ec2d054887729c77312e40942852f2fc1a393b8a82090619c732",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "sources.json",
+        "bytes": 515,
+        "sha256": "ca54480626d8100ed3f19b83278e2b91b520b04e2942e0b2384f9eccc86e49da",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "worker.js",
+        "bytes": 1430,
+        "sha256": "3843a17ac6736bd369e7797444899f088b1e649dd2410bca3d2ee16196db8de2",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r307-r307-20261203a-inspect-before"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r307-r307-20261203a-recover",
+    "uid": "6555daa7-4993-492b-babc-f38cd03cde52",
+    "resourceVersion": "2139613",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "8fe4b886daa3f2f1218ca1b38912e37fce1590597bb9a8d10393ae4be95461fc",
+    "content": [
+      {
+        "key": "Topology.java",
+        "bytes": 1987,
+        "sha256": "b68727a02ddd1eafbc28532189afcd323d9124116d90831acdf090506ff42fb6",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "core.mjs",
+        "bytes": 4558,
+        "sha256": "3b988fd6477bd3212c6ddef37f0f4b3561e39148eb214e16b4306f6f15194c6b",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "inspect.js",
+        "bytes": 899,
+        "sha256": "1bcca836e44ae84be3587041fa6eb6ff0dcc4f0d28c974de55df224523278001",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "launcher.py",
+        "bytes": 2587,
+        "sha256": "ff1e6f7d9d3b032d56bbc57415ab27c87c83a8982aa69d2ebeab41a3d679d01c",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "log4j2.properties",
+        "bytes": 32,
+        "sha256": "da852de93f47c369d4ab4481276a6b417be7b1459c097d3d77ae57956e78fe25",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "plan.json",
+        "bytes": 394,
+        "sha256": "316b4f4b7e687820604bd27b41fbe0dc45d5b03debde1a0d6372f2ffd0f84209",
+        "exact_archive_matches": [
+          "references/kaas-demo/qualification/r3/r3-07/run-r307-20261203a/plan.json"
+        ]
+      },
+      {
+        "key": "runtime.json",
+        "bytes": 422,
+        "sha256": "aa2c679e2bb3ffe04b12a66fbbc4b2e459302aebc72b285d59681ff436af3cc1",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "sources.json",
+        "bytes": 515,
+        "sha256": "ca54480626d8100ed3f19b83278e2b91b520b04e2942e0b2384f9eccc86e49da",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "worker.js",
+        "bytes": 1430,
+        "sha256": "3843a17ac6736bd369e7797444899f088b1e649dd2410bca3d2ee16196db8de2",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r307-r307-20261203a-recover"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-r307-r307-20261203a-seed",
+    "uid": "46e5455a-6e02-41c6-871b-03a5f9c402ba",
+    "resourceVersion": "2139126",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "3fac2e7b5f443beeb7818cb4c4335e166e0e55656ed1f7fc4b43d2d1515b1ef9",
+    "content": [
+      {
+        "key": "Topology.java",
+        "bytes": 1987,
+        "sha256": "b68727a02ddd1eafbc28532189afcd323d9124116d90831acdf090506ff42fb6",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "core.mjs",
+        "bytes": 4558,
+        "sha256": "3b988fd6477bd3212c6ddef37f0f4b3561e39148eb214e16b4306f6f15194c6b",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "inspect.js",
+        "bytes": 899,
+        "sha256": "1bcca836e44ae84be3587041fa6eb6ff0dcc4f0d28c974de55df224523278001",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "launcher.py",
+        "bytes": 2587,
+        "sha256": "ff1e6f7d9d3b032d56bbc57415ab27c87c83a8982aa69d2ebeab41a3d679d01c",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "log4j2.properties",
+        "bytes": 32,
+        "sha256": "da852de93f47c369d4ab4481276a6b417be7b1459c097d3d77ae57956e78fe25",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "plan.json",
+        "bytes": 394,
+        "sha256": "316b4f4b7e687820604bd27b41fbe0dc45d5b03debde1a0d6372f2ffd0f84209",
+        "exact_archive_matches": [
+          "references/kaas-demo/qualification/r3/r3-07/run-r307-20261203a/plan.json"
+        ]
+      },
+      {
+        "key": "runtime.json",
+        "bytes": 419,
+        "sha256": "79a855660219b38442eb2b2d4e7438e939b6d0bd7a6a84d73d41165901b59025",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "sources.json",
+        "bytes": 515,
+        "sha256": "ca54480626d8100ed3f19b83278e2b91b520b04e2942e0b2384f9eccc86e49da",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "worker.js",
+        "bytes": 1430,
+        "sha256": "3843a17ac6736bd369e7797444899f088b1e649dd2410bca3d2ee16196db8de2",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-r307-r307-20261203a-seed"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-smoke-20261123-a",
+    "uid": "bec84bf7-81b2-48b5-8c1a-938aa339505d",
+    "resourceVersion": "465938",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "820d1fe6313e8d0dbb35a13412860fe50e602358a33ab9e9f4c1a6dd3301e24d",
+    "content": [
+      {
+        "key": "expected.json",
+        "bytes": 5151,
+        "sha256": "f21c66baeee5ee9b8c9e496a916afc946ba69060cfbcb5556fc3e93acacdd857",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "kafka-client-limits.txt",
+        "bytes": 8,
+        "sha256": "3db4b4013cd32745f81105a57d6d480fd9eaf583fb9378f956fc876bceffd55d",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "smoke.js",
+        "bytes": 5180,
+        "sha256": "cba5d1b356248b9744d66a556dd9fa689338cf1a6d1b0811e38f7ba47e288536",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-smoke-20261123-a"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-smoke-20261123-b",
+    "uid": "140ba8ba-1d40-411e-a7a4-f035db6b78aa",
+    "resourceVersion": "469798",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "94892bd5fb2031da8aaaadf8536f3bcef0a3686324cbf9f78ce6235e1d9687bb",
+    "content": [
+      {
+        "key": "Smoke.java",
+        "bytes": 7499,
+        "sha256": "a7af981979a47715e51e5ae9a9e86818b8eea1895dc980733b176de0664e00ee",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "cases.tsv",
+        "bytes": 2556,
+        "sha256": "a9241a5cec8a2bde4c9fe3e2195ded18560a0d18ddb8119672b92b42b946136c",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "log4j2.xml",
+        "bytes": 83,
+        "sha256": "cfe3b4639106cce2dd0d670f695e2a4269f24721bb1a30443c5cf8c24e08fd9b",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-smoke-20261123-b"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-smoke-20261124-c",
+    "uid": "ed09f25c-ae18-4562-b288-b91434671905",
+    "resourceVersion": "512352",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "34d8c1d1633ed7a672d1b866c4f286d99474b49b9bd9b7656407c86b656f23fe",
+    "content": [
+      {
+        "key": "expected.json",
+        "bytes": 5250,
+        "sha256": "d8a8213df05e8708119d25601222b72ef640afa765dc0374df3fea0a5a1e0f5b",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "kafka-client-limits.txt",
+        "bytes": 8,
+        "sha256": "3db4b4013cd32745f81105a57d6d480fd9eaf583fb9378f956fc876bceffd55d",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "probe.js",
+        "bytes": 304,
+        "sha256": "c6e94faf3783c54aa6814927db384e10934840cf4ec1093838b0c67e8c87339a",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "smoke.js",
+        "bytes": 5180,
+        "sha256": "cba5d1b356248b9744d66a556dd9fa689338cf1a6d1b0811e38f7ba47e288536",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-demo/kaas-smoke-20261124-c",
+      "kaas-demo/kaas-xk6-config-probe-20261124"
+    ]
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "kube-root-ca.crt",
+    "uid": "1d62b254-9b37-4896-84eb-5029c6d538b0",
+    "resourceVersion": "103668",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "6f50c4c4d4f6c4c867d00d8b5c2cfe27f49bdfec2149c45e25a56da03a77dffa",
+    "content": [
+      {
+        "key": "ca.crt",
+        "bytes": 11509,
+        "sha256": "bcc9771f388952c81139e609e21f4cc18262588c28372121a3739b7743879275",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [
+      "Pod/kaas-r304-runner-20261201-1-build",
+      "Pod/kaas-r304-runner-20261201-2-build"
+    ],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": []
+  },
+  {
+    "namespace": "kaas-demo",
+    "name": "openshift-service-ca.crt",
+    "uid": "ac7fb7ca-a85c-4a41-a49e-b39a10bd4c58",
+    "resourceVersion": "103676",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "c8d751d3671a5e4acd395392a28524e6ac8b05be9dceaadee39731ffdebd7a92",
+    "content": [
+      {
+        "key": "service-ca.crt",
+        "bytes": 1212,
+        "sha256": "face8bd9faa46890ecee20d8548b148437c39b556a96054850966871ba154b25",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [
+      "Pod/kaas-r304-runner-20261201-1-build",
+      "Pod/kaas-r304-runner-20261201-2-build"
+    ],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": []
+  },
+  {
+    "namespace": "kaas-r3-negative-peer",
+    "name": "kaas-r3-net-k-negative-v1-armed-20261201",
+    "uid": "bc13576c-e470-441f-b9c7-d3ef29c8dc5c",
+    "resourceVersion": "1642484",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "d10bd63d675266be711e61deb985217779b2138f2377e92bf14ecae4327df99e",
+    "content": [
+      {
+        "key": "observe.py",
+        "bytes": 6704,
+        "sha256": "519f9541fc511e181afc98f3a813772ac38da38ef8ed14913632498e75353e92",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "profile.json",
+        "bytes": 1518,
+        "sha256": "07ceb967b197c16531af53df561ad2f1490c28e6077473b4c714b61f09cbe6a7",
+        "exact_archive_matches": []
+      },
+      {
+        "key": "source-lock.json",
+        "bytes": 152,
+        "sha256": "85f90b4f09de5196f11653583b5b625b7d7824920a73f9022b06eaff8fb66d3e",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": [
+      "kaas-r3-negative-peer/kaas-r3-net-k-negative-v1"
+    ]
+  },
+  {
+    "namespace": "kaas-r3-negative-peer",
+    "name": "kube-root-ca.crt",
+    "uid": "d152fec2-5ba2-49f5-8463-b982367f691d",
+    "resourceVersion": "1641709",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "6f50c4c4d4f6c4c867d00d8b5c2cfe27f49bdfec2149c45e25a56da03a77dffa",
+    "content": [
+      {
+        "key": "ca.crt",
+        "bytes": 11509,
+        "sha256": "bcc9771f388952c81139e609e21f4cc18262588c28372121a3739b7743879275",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": []
+  },
+  {
+    "namespace": "kaas-r3-negative-peer",
+    "name": "openshift-service-ca.crt",
+    "uid": "1f56eff7-c9da-4413-8c9c-e702cb0180ed",
+    "resourceVersion": "1641717",
+    "ownerReferences": [],
+    "finalizers": [],
+    "data_sha256": "c8d751d3671a5e4acd395392a28524e6ac8b05be9dceaadee39731ffdebd7a92",
+    "content": [
+      {
+        "key": "service-ca.crt",
+        "bytes": 1212,
+        "sha256": "face8bd9faa46890ecee20d8548b148437c39b556a96054850966871ba154b25",
+        "exact_archive_matches": []
+      }
+    ],
+    "kept_workload_or_Argo_references": [],
+    "literal_references_from_other_ConfigMaps": [],
+    "retired_job_references": []
+  }
+]

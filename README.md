@@ -27,3 +27,5 @@ The source sandbox handover was accepted with A1–A7. Its scoped client/securit
 [Phase 1 cleanup](docs/cleanup-phase1-result.md) retired obsolete Jobs/owned Pods. [Phase 2](docs/cleanup-phase2-result.md) stopped the two evidence Deployments after archive verification. KaaS, Services/configuration/credentials and all PVCs/PVs remain; no later cleanup is active.
 
 [Phase 3 completed](docs/cleanup-phase3-result.md): one test Argo Application and two unused AppProjects retired; observer credentials, KaaS, evidence and all PVCs/PVs preserved. No further cleanup is enabled.
+
+[Phase 3B proposal](docs/cleanup-phase3b-approval.md) is published with execution disabled: archive two namespace copies before any of the 47 proposed ConfigMap removals. [Remaining cleanup](docs/cleanup-remaining.md) separates this optional next step from intentionally retained service, credential and storage assets.
