@@ -1,79 +1,88 @@
-# Orders → Warehouse: schema-aware example
+# Orders to Warehouse schema aware example
 
-**Order-ID source update:** current source generates `orderId` as `DEMO-<tenant>-<runId>-<sequence>` (for example, `DEMO-a-demo-20261204-01-0`). Use unique run IDs so separate runs represent new orders. Event-ID generation is unchanged. The recorded successful image and its receipts used tenant/sequence-only order IDs; those historical results and image pins remain unchanged. The updated source compiled offline with Go 1.27.3 (`GOTOOLCHAIN=local GOPROXY=off GOSUMDB=off go build -mod=readonly`); the binary was not executed and no image was built. A future image requires a reviewed source lock/build and separate execution authorization; existing templates stay disabled. Historical preparation/checksum/build records describe their original snapshots, not this new source.
+**Reviewed for the bounded demonstration; deferred items remain open.** Follow the [reviewed worksheet](../../docs/customer-journey/orders-warehouse-onboarding-worksheet.md) and [conversation example](../../docs/customer-journey/conversation-example.md) for the agreed roles, settings and handoffs. This directory contains application source and disabled profiles; [packaging](../../packaging/orders-warehouse/README.md) contains the image/runtime references. Neither document review nor publication authorizes execution.
 
-**The bounded sandbox demo passed:** four schema-aware events, 1212 value bytes, 10 seconds, final lag0. [Results, receipts and screenshots](../../docs/demos/orders-warehouse-owfix1-2026-12-04/README.md). Both live Jobs are suspended and source templates stay disabled; no additional run is enabled. This example reuses the existing KaaS service and installs no Kafka, Registry, Keycloak, operator, topic or user.
+## Tested result and current source
 
-The example represents **Orders and Warehouse as two logical application roles inside one bounded executable**, using separate Kafka credentials and separate Registry-token files. It is an inspectable integration demonstration, not two production microservices or a user portal. The Warehouse business effect is a durable JSON receipt, not an actual inventory system.
+The bounded sandbox demo passed: four schema-aware events, 1,212 Kafka value bytes, 10 seconds, final lag zero; offsets advanced from 6029 to 6033, with no missing, duplicate or unresolved records. [Recorded results, receipts and screenshots](../../docs/demos/orders-warehouse-owfix1-2026-12-04/README.md) preserve that scope. Both demo Jobs are suspended in the recorded end state; checked-in runtime/approval templates remain disabled. No fresh live-state claim is made here.
 
-```mermaid
-sequenceDiagram
-  participant Owner as Application/domain owners
-  participant R as Apicurio Registry
-  participant O as Orders role
-  participant K as Existing tenant Kafka topic
-  participant W as Warehouse role
-  participant D as Persistent Warehouse receipts
-  Owner->>R: Agree and publish OrderCreated v1 (future approved action)
-  Note over O,W: Keycloak-issued Registry tokens; separate Kafka SCRAM identities
-  O->>R: HTTPS GET exact version; verify schema hash
-  W->>R: Independent HTTPS GET; verify same hash
-  O->>O: Serialize OrderCreated as Avro
-  O->>K: TLS/SCRAM publish; stable event ID; acks=all
-  K-->>O: Delivery ACK with partition/offset
-  W->>K: Read assigned partition and exact expected offset
-  W->>W: Validate reference; deserialize and verify event
-  W->>D: Store receipt and fsync before offset commit
-  W->>K: Commit next offset explicitly
-  Note over O,D: Record stages, bytes, hashes and offsets locally for reconciliation
-```
+Current source generates `orderId` as `DEMO-<tenant>-<runId>-<sequence>`, for example `DEMO-a-demo-20261204-01-0`. Unique run IDs make separate runs represent new orders; event IDs remain run-ID plus sequence. This source change compiled offline with Go 1.27.3, but was not executed or built into an image. The recorded successful image and receipts used tenant/sequence-only order IDs. Existing image pins and historical results remain unchanged. A future image needs a reviewed source lock/build before a separately authorized run; original preparation/checksum/build records describe their historical snapshots.
 
-## What the developer gets
+Orders and Warehouse are two logical roles in one executable/Pod in `kaas-demo`, using separate Kafka accounts and separate Registry-token files. Warehouse's business effect is a durable JSON receipt, not an inventory database. The demo reuses tenant A and creates no Kafka cluster, topic, user, Registry or identity provider. It did not exercise new tenant onboarding.
 
-| Asset | Purpose |
+## Responsibilities
+
+| Role | Agreed responsibility |
 |---|---|
-| `main.go`, `go.mod`, `go.sum` | Publisher, Registry-aware codec, consumer, bounded coordinator and durable local receipt implementation. Kafka Go SDK 2.14.0 and hamba/avro 2.31.0 reuse the local dependency baseline. |
-| `order-created-v1.avsc` | Unchanged proposed schema from the clean `kaas` example: eventId, orderId, occurredAt. No customer/payment data. |
-| `registry-publication.disabled.json` | Exact proposed v3 API bodies for group/artifact and artifact-only FULL validity/BACKWARD compatibility. A request document, not an executable publisher. Nothing was registered. |
-| `sandbox-a.disabled.json` | Default journey on tenant A's existing events topic, producer, consumer and literal group. |
-| `sandbox-b.disabled.json` | Alternative isolated journey on B's own resources. It does not read A's topic. Run separately only if later approved. |
-| `RUNBOOK.md` | Required handoff inputs, future activation order, stop/reconcile rules and screenshot points. |
-| `preparation-record.json` | Source provenance, offline compilation and limits; no behavioral or live acceptance claim. |
+| Orders application team | Owns `OrderCreated` and producer behavior; proposes changes and obtains Warehouse review for consumption impact. |
+| Warehouse application team | Reviews consumption impact and owns processing adjustments and durable receipts. Application owners reconcile outcomes before separately authorized retry/replay. |
+| Platform owner | Technical configuration review and authorization of manual Argo CD sync; network/trust configuration; controlled credential delivery and authorized renewal/replacement. |
+| Operations | Routine observation, first response and incident coordination; combines application evidence with service health and involves Platform/applications as needed. |
+| Architect / service owner | Service scope, operating agreement and service-level decisions. |
 
-There are no deployable Kubernetes manifests, active GitOps roots, container builds or automatically installed Jobs here. The retired validation Jobs remain absent. This directory replaces the earlier design-only example with disabled application source. No deployed service configuration is changed.
+Contacts, named custodians, support hours, backup/escalation, access arrangements and the exact request/approval route remain open. Role assignments grant no new permissions. Applications protect supplied credentials and provide sanitized journal, receipts, errors and offsets; Platform supplies service/configuration findings to Operations.
 
-## Schema and wire agreement
+## Assets
 
-The proposed Registry reference is group `orders-warehouse-sandbox`, artifact `order-created`, version `1`. Version 1 is now [published for this sandbox demonstration](../../packaging/orders-warehouse/SCHEMA-DELIVERY.md) under the owner’s instruction; production domain-contract acceptance remains separate. An authorized writer must review collisions, publish it and the two artifact rules, then verify a reader can retrieve it. Never overwrite the existing qualification artifacts or change global rules.
+| Asset | Purpose and status |
+|---|---|
+| [main.go](main.go), [client_init.go](client_init.go), [go.mod](go.mod), [go.sum](go.sum) | Publisher, schema codec, consumer, bounded coordinator, durable receipts and sanitized initialization diagnostics. Dependency pins remain Kafka Go SDK 2.14.0 / hamba Avro 2.31.0. |
+| [order-created-v1.avsc](order-created-v1.avsc) | Agreed v1 definition: eventId, orderId, occurredAt. |
+| [registry-publication.disabled.json](registry-publication.disabled.json) | Historical disabled publication request bodies. V1 and artifact rules were published; this is not an instruction to publish again. |
+| [sandbox-a.disabled.json](sandbox-a.disabled.json) | Existing tenant-A topic/group/accounts, schema pin and credential-file references; execution remains false with authority/readiness/baselines absent. |
+| [sandbox-b.disabled.json](sandbox-b.disabled.json) | Separate tenant-B alternative, also disabled; not Warehouse access to A or an automatic second run. |
+| [RUNBOOK.md](RUNBOOK.md) | Role handoffs, future-run prerequisites and stop/reconciliation procedure, requiring separate authorization. |
+| [preparation-record.json](preparation-record.json), [sha256.json](sha256.json) | Historical preparation/checksum snapshots, not a current build lock or runtime-readiness assertion. |
 
-Orders and Warehouse each retrieve the schema once at startup, verify the canonical JSON SHA-256 in their connection package, then use the retrieved schema for Avro binary serialization/deserialization. Canonicalization here means Go JSON decode/re-encode (sorted object keys); it is an application content pin, **not Avro parsing canonical form or a cryptographic Registry signature**. No `latest` version lookup or schema auto-registration occurs in the event path. Version evolution requires a reviewed configuration change; this candidate does not demonstrate a v2 rollout.
+No Job is installed or enabled by these files. The [runtime package](../../packaging/orders-warehouse/README.md) supplies suspended templates and historical image/build records; do not apply them as part of reading this example.
 
-Kafka values use the explicit **`kaas-avro-envelope-v1` application format**:
+## Event and wire contract
+
+`OrderCreated` means Orders has successfully saved a new order and accepted it for further processing. It asserts no payment completion, stock reservation or shipment readiness. Orders owns this meaning; Warehouse reviews changes affecting consumption. No separate domain-owner approval role is assigned.
+
+`eventId` identifies one business event and stays stable across retries/redelivery/replay. `orderId` identifies the order; its different business events have distinct event IDs. `occurredAt` means the saved-and-accepted transition time in RFC3339 UTC, separate from publication/consumption time. The synthetic demo constructs its timestamp locally; it does not integrate with a real Orders database. Corrections/cancellations preserve the original event and use separate events/new event IDs, the same order ID and their own transition time; their implementation remains deferred.
+
+Retain Registry group `orders-warehouse-sandbox`, artifact `order-created`, version `1`, artifact-only FULL validity/BACKWARD compatibility and content hash `f08db9122ec7daca094ec164403f1611af554a792779922f326ff43a36084c50`. V1/rules publication is complete. Each role independently retrieves exact v1 content once at startup and verifies its Go JSON decode/re-encode hash. This is an application content pin, not Avro parsing canonical form or a Registry signature. No schema auto-registration or `latest` lookup occurs.
+
+The full Kafka value uses the agreed `kaas-avro-envelope-v1` format:
 
 ```json
 {"format":"kaas-avro-envelope-v1","schema":{"group":"orders-warehouse-sandbox","artifact":"order-created","version":"1","canonical_schema_sha256":"<agreed-hash>"},"payload":"<base64 Avro binary>"}
 ```
 
-The full JSON envelope is the Kafka value. Schema identifiers travel with the event; Warehouse accepts only the configured reference and hash. Base64/JSON overhead counts against the wire budget. This is a deliberately explicit teaching format, **not the native Apicurio or Confluent SerDes framing**; a Java or other client must implement this same envelope or use a separately agreed standard serializer implementation. Compatibility rules govern Registry version publication, not arbitrary Kafka writes. Schema validation is performed by application code.
+The application serializes/deserializes and validates the record; Registry does not inspect arbitrary Kafka writes. JSON/base64 overhead counts against the value budget. This is not native Apicurio or Confluent SerDes framing. Standard serializer migration and detailed rollout/compatibility/replay procedures remain separate decisions. Orders proposes future versions; an authorized Registry writer publishes approved versions after the required consumer review.
 
-## Operating contract for this example
+## Bounded processing path
 
-- **Owners:** Orders and Warehouse owners agree field meaning, timestamp convention (RFC3339 UTC), stable IDs and compatibility. A domain/architecture steward participates where organizational policy requires. Operations runs the service and supplies access, not business event semantics.
-- **Access:** Keycloak-backed Registry read permissions and Kafka TLS/SCRAM permissions remain independent. Token files contain a short-lived Registry API-audience token obtained through an approved flow; the executable does not scrape a browser, use a password grant, assume a service-account grant exists, or retrieve cluster Secrets. Orders/Warehouse need only Registry reads after publication. `c5-writer` and `c5-reader` are the existing sandbox role references, not new users. Token expiry fails closed; there is no token refresh loop.
-- **Tenant boundary:** Warehouse belongs to the same tenant as Orders for this demonstration. Existing ACLs do not permit B's consumer to read A's stream. A later cross-tenant business flow needs a separately reviewed access contract.
-- **Offsets:** The existing events group must be empty/inactive, exclusively reserved and caught up. Fresh expected end/committed offsets are required. The code rechecks the group's Empty state, one-partition metadata, committed offset and end before sending. It uses manual assignment to partition 0 and does not join a subscription group. Operator exclusivity is still required: these checks are not a distributed lock. No offset reset, seek past backlog, auto-commit or topic creation.
-- **Delivery:** Four events, exactly one application send each, native producer retries disabled, acks=all. No automatic retry after timeout/ambiguous ACK. An error may occur after Kafka accepted a record; reconcile the evidence and offsets before any retry. Unrelated/malformed/out-of-order data stops processing without committing that record.
-- **Warehouse effect:** Each verified event is saved under its stable ID using exclusive file creation, fsync and directory sync, followed by explicit offset commit. A crash between receipt and commit requires owner reconciliation. **Automated crash replay/resume and exactly-once inventory processing are not implemented.** Do not rerun under a new ID to conceal unresolved records. Production needs a transactional/deduplicating business store or equivalent design.
-- **Retention/support:** Existing six-hour retention, RF2/minISR2 and quotas remain unchanged. No capacity, fault recovery, retention or production qualification follows from compilation or a later demonstration. Platform supports service incidents; application owners own processing and replay decisions.
+```mermaid
+sequenceDiagram
+  participant R as Existing Registry v1
+  participant O as Orders role
+  participant K as Tenant A Kafka stream
+  participant W as Warehouse role
+  participant D as Durable receipts
+  Note over O,W: Agreed schema and published rules; independent schema reads
+  O->>R: HTTPS GET v1 and check content hash
+  W->>R: HTTPS GET v1 and check same hash
+  O->>K: TLS/SCRAM send agreed Avro envelope
+  K-->>O: ACK with partition and offset
+  W->>K: Fetch expected record from partition 0
+  W->>W: Verify envelope, decode and validate event
+  W->>D: Exclusive receipt write, file and directory sync
+  W->>K: Explicitly commit next offset
+  Note over O,D: Journal intent, ACK, receipt and commit for reconciliation
+```
 
-## Proposed bounded envelope (not authorized)
+Retain `acks=all`, producer idempotence disabled, zero native retries and one application send per event. Retain one consumer manually assigned to partition 0, with exclusive inactive/caught-up group use, auto-commit/store disabled and no offset reset. Fresh group/baseline checks are not a distributed lock; the responsible owner must arrange exclusivity. Unexpected records or ambiguous results stop processing for reconciliation, not automatic retry.
 
-Per selected tenant: four records; each full Kafka value <=4,096 bytes; total full Kafka values <=16,384 bytes, plus short event-ID keys and Kafka/TLS/replication overhead. These are **not wire-network-byte caps**. The payload is intentionally tiny; this is not the separate up-to-2 MiB raw smoke test. If both tenant alternatives are later approved, total value ceiling is 32,768 bytes over two separate runs, not one automatic doubled run.
+Kafka TLS/SCRAM credentials and Registry OIDC permissions remain independent. The successful demo used two short-lived tokens issued to the same existing reader identity; separate files do not imply independently scoped tenant identities. Tokens are used at startup; no refresh loop is implemented. Platform controls approved delivery, trust and network reachability; the executable does not retrieve Kubernetes Secrets. Ongoing placement and outside-cluster access remain separate decisions.
 
-The process has a 240-second cooperative deadline and 285-second hard exit, below 300 seconds including native client close. Registry requests timeout at 10 seconds with no redirects/retries; Kafka delivery waits <=12 seconds and each consume wait <=10 seconds. The hard exit can interrupt writes and requires reconciliation; it is containment, not a guarantee of clean shutdown. Setup, publication, evidence export and human screenshots are outside that client execution cap. There is no steady load, periodic scheduler, fault injection, deletion or external notification.
+## Limits evidence and deferred work
 
-Artifacts per run: `journey.jsonl` (schema resolution, intent, ACK, receipt, commit and final reconciliation) plus four `<eventId>.warehouse.json` files. Paths must be on an approved persistent filesystem, isolated from archived evidence. A new run directory is required; no overwrite, cleanup or old-sink restart happens automatically. Export files and hashes to the shared workspace before release; preserve at least seven days per the sandbox custody contract. A final `journey_reconciled` is provisional until process exit, exports and operator reconciliation are checked; no qualification PASS is emitted.
+Retain four events, each full Kafka value at most 4,096 bytes and at most 16,384 total value bytes, excluding keys and Kafka/TLS/replication overhead. This tiny demo does not exercise the broader up-to-2 MiB original-value envelope. Ongoing workload, ID generation, buffering/retry/idempotence, partitioning/subscriptions/rebalances/scaling, real business persistence and automated recovery remain deferred.
 
-## Validation performed
+The process has a 240-second cooperative deadline and 285-second hard exit; the Job deadline is 295 seconds within the maximum 300-second client-test envelope. A hard exit can interrupt evidence writes and requires reconciliation. Setup, image build, publication and human/export work are outside the client execution cap. No steady traffic, scheduler, fault injection or notification is selected.
 
-The OW-LIVE-01 correction passed three focused offline buffer/redaction/journal checks and compilation. The corrected image then passed the single bounded schema-aware sandbox demo: four events acknowledged, Avro-decoded, stored durably and committed, offsets6029→6033 and lag0. See the linked result for exact source/image hashes, limitations and evidence. The initial failed attempt remains preserved separately. No production capacity, broader recovery or exactly-once business-database claim follows.
+Keep receipts and `journey.jsonl` on the existing evidence PVC, with exported copies and hashes in the shared workspace, under the minimum seven-day hold. Expiry grants no deletion authority. Preserve partial outcomes; application owners reconcile, coordinated by Operations, before separately authorized retry/replay. Do not reuse completed run directories or overwrite receipts. Named custody/access and longer-term telemetry/retention remain open.
+
+Six-hour retention, RF2/minISR2 and existing quotas remain reference settings, not no-loss or availability guarantees. `acks=all` writes can be unavailable with one in-sync replica. Account for unread age, outage and catch-up. A green Job or Healthy Argo Application alone does not establish delivery; the recorded successful result reconciled ACKs, decoded receipts and commits. Real database transactions, exactly-once business processing, broader recovery and production capacity are not established by this demonstration. See the [operating contract](../../docs/operating-contract.md) and [operations guide](../../docs/operations.md).
