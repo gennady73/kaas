@@ -1,0 +1,62 @@
+{
+  "status": "PREPARED_BLOCKED_LOG_COVERAGE_NOT_APPROVED",
+  "execution_enabled": false,
+  "deletion_enabled": false,
+  "approval": null,
+  "source_kaas_commit": "155b48a707ef9e0847c8f97f4c94ec92b12e7a05",
+  "create_archive": {
+    "namespace": "kaas-demo",
+    "name": "kaas-build-pod-archive-20261204-e4ae75fe",
+    "archive_sha256": "e4ae75fee66c415a293ae4f71f703dad7c9f2e3cd375b8ceb8a605ce2adc51d3",
+    "compressed_bytes": 5696,
+    "local_file": "publication-workspace/private-evidence/revised-archive.json.gz",
+    "disabled_preview": "publication-workspace/private-evidence/archive-configmap.json.disabled",
+    "sandbox_copy_created": false,
+    "not_ready_for_execution": "C8-3C-LOG-01 unresolved"
+  },
+  "remove_exact_Pods": [
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r304-runner-20261201-1-build",
+      "uid": "80795d73-9b30-4ed0-9de4-af9ab47eee64",
+      "resourceVersion": "1900587",
+      "phase": "Failed",
+      "ownerReferences": [
+        {
+          "apiVersion": "build.openshift.io/v1",
+          "controller": true,
+          "kind": "Build",
+          "name": "kaas-r304-runner-20261201-1",
+          "uid": "f5b30919-3bd6-4c9f-84d2-100d137bec37"
+        }
+      ],
+      "finalizers": []
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r304-runner-20261201-2-build",
+      "uid": "8af888a8-2383-400b-a19f-3ee3383d0ed5",
+      "resourceVersion": "1900590",
+      "phase": "Succeeded",
+      "ownerReferences": [
+        {
+          "apiVersion": "build.openshift.io/v1",
+          "controller": true,
+          "kind": "Build",
+          "name": "kaas-r304-runner-20261201-2",
+          "uid": "9767166d-cd75-4764-b077-89fb8978db50"
+        }
+      ],
+      "finalizers": []
+    }
+  ],
+  "preserve_Builds": 8,
+  "preserve_BuildConfigs": 7,
+  "preserve_ImageStreams": 7,
+  "preserve_support_SA_RBAC_NetworkPolicies": 56,
+  "all_credentials_evidence_PVCs_PVs_protected": true,
+  "before_delete_gate": "Fresh terminal identities/status/owners and stable parent Builds; sanitized archive in workspace+new namespace copy with API byte-readback and seven-day custody before either Pod deletion; resolve missing init-log required-evidence disposition first",
+  "no_Pod_recreation_or_build_restart_as_rollback": true,
+  "no_image_tag_or_registry_pruning": true,
+  "blocking_finding": "C8-3C-LOG-01"
+}

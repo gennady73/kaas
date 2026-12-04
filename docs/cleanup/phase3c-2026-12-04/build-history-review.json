@@ -1,0 +1,274 @@
+[
+  {
+    "name": "kaas-r2-runner-02e2e2f-1",
+    "namespace": "kaas-demo",
+    "uid": "f9fbaf51-28b5-4eb2-96ce-128f201dc754",
+    "resourceVersion": "1089059",
+    "ownerReferences": [
+      {
+        "apiVersion": "build.openshift.io/v1",
+        "controller": true,
+        "kind": "BuildConfig",
+        "name": "kaas-r2-runner-02e2e2f",
+        "uid": "1ba80dee-96ad-467a-9545-3667c41c427f"
+      }
+    ],
+    "finalizers": null,
+    "phase": "Complete",
+    "output_reference": {
+      "kind": "ImageStreamTag",
+      "name": "kaas-r2-runner-02e2e2f:verified-02e2e2f"
+    },
+    "output_image": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-r2-runner-02e2e2f:verified-02e2e2f",
+    "output_digest": "sha256:d82a1444de832a824a135d66eef9c7486d8587299b54b5c490bccc194c42dabe",
+    "BuildConfig_owner": [
+      {
+        "apiVersion": "build.openshift.io/v1",
+        "controller": true,
+        "kind": "BuildConfig",
+        "name": "kaas-r2-runner-02e2e2f",
+        "uid": "1ba80dee-96ad-467a-9545-3667c41c427f"
+      }
+    ],
+    "spec_sha256": "588148fc7a3d3a2401956258306c72262f817a340269027ae240855b3e85a08c",
+    "disposition": "KEEP_ALL_BUILD_HISTORY_FOR_NOW"
+  },
+  {
+    "name": "kaas-r2-runner-05a3f2d-1",
+    "namespace": "kaas-demo",
+    "uid": "d3c29012-4687-4276-bfc6-6416ee5caa7f",
+    "resourceVersion": "1115344",
+    "ownerReferences": [
+      {
+        "apiVersion": "build.openshift.io/v1",
+        "controller": true,
+        "kind": "BuildConfig",
+        "name": "kaas-r2-runner-05a3f2d",
+        "uid": "1e1558d0-21d5-4b47-94ee-33554300430a"
+      }
+    ],
+    "finalizers": null,
+    "phase": "Complete",
+    "output_reference": {
+      "kind": "ImageStreamTag",
+      "name": "kaas-r2-runner-05a3f2d:verified-05a3f2d"
+    },
+    "output_image": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-r2-runner-05a3f2d:verified-05a3f2d",
+    "output_digest": "sha256:41f328c85ee3d3e9d8834ce12e516b5ef52506067117b1c4f1145511b493998a",
+    "BuildConfig_owner": [
+      {
+        "apiVersion": "build.openshift.io/v1",
+        "controller": true,
+        "kind": "BuildConfig",
+        "name": "kaas-r2-runner-05a3f2d",
+        "uid": "1e1558d0-21d5-4b47-94ee-33554300430a"
+      }
+    ],
+    "spec_sha256": "d2acf2143f89b03a22072ac2453446e78c5525bcd3de3b543fac196279311830",
+    "disposition": "KEEP_ALL_BUILD_HISTORY_FOR_NOW"
+  },
+  {
+    "name": "kaas-r2-runner-1",
+    "namespace": "kaas-demo",
+    "uid": "c3eddab4-1695-420e-958f-4b4f2f46a64c",
+    "resourceVersion": "1048708",
+    "ownerReferences": [
+      {
+        "apiVersion": "build.openshift.io/v1",
+        "controller": true,
+        "kind": "BuildConfig",
+        "name": "kaas-r2-runner",
+        "uid": "bcdd7454-8a03-4e0c-b67f-7237f9ccac21"
+      }
+    ],
+    "finalizers": null,
+    "phase": "Complete",
+    "output_reference": {
+      "kind": "ImageStreamTag",
+      "name": "kaas-r2-runner:candidate-20261126"
+    },
+    "output_image": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-r2-runner:candidate-20261126",
+    "output_digest": "sha256:dec50714130f1244403f8bb1a79847dc28821b7e87a02507bbd923d081fe2d8d",
+    "BuildConfig_owner": [
+      {
+        "apiVersion": "build.openshift.io/v1",
+        "controller": true,
+        "kind": "BuildConfig",
+        "name": "kaas-r2-runner",
+        "uid": "bcdd7454-8a03-4e0c-b67f-7237f9ccac21"
+      }
+    ],
+    "spec_sha256": "57654904b03c0dfbd7bfc51cf47e0767a81ed5361257f27524a12556e0665cf0",
+    "disposition": "KEEP_ALL_BUILD_HISTORY_FOR_NOW"
+  },
+  {
+    "name": "kaas-r2-runner-351528d-1",
+    "namespace": "kaas-demo",
+    "uid": "b2222b31-5d9d-4b22-b615-597d4a41055d",
+    "resourceVersion": "1102912",
+    "ownerReferences": [
+      {
+        "apiVersion": "build.openshift.io/v1",
+        "controller": true,
+        "kind": "BuildConfig",
+        "name": "kaas-r2-runner-351528d",
+        "uid": "448e8164-fd26-4885-82ff-eb9c91f391dc"
+      }
+    ],
+    "finalizers": null,
+    "phase": "Complete",
+    "output_reference": {
+      "kind": "ImageStreamTag",
+      "name": "kaas-r2-runner-351528d:verified-351528d"
+    },
+    "output_image": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-r2-runner-351528d:verified-351528d",
+    "output_digest": "sha256:7773f3ed708cbf8ab07703ed978afd478f05d9afcb13f888a27ef4159124b1af",
+    "BuildConfig_owner": [
+      {
+        "apiVersion": "build.openshift.io/v1",
+        "controller": true,
+        "kind": "BuildConfig",
+        "name": "kaas-r2-runner-351528d",
+        "uid": "448e8164-fd26-4885-82ff-eb9c91f391dc"
+      }
+    ],
+    "spec_sha256": "4dd259680c9c152ae1ab7c5ac608bc54f62cb59e5bc1da821c2da49821338800",
+    "disposition": "KEEP_ALL_BUILD_HISTORY_FOR_NOW"
+  },
+  {
+    "name": "kaas-r2-sink-1",
+    "namespace": "kaas-demo",
+    "uid": "ce232eb6-0034-4603-bf0b-18ce3467892a",
+    "resourceVersion": "1049266",
+    "ownerReferences": [
+      {
+        "apiVersion": "build.openshift.io/v1",
+        "controller": true,
+        "kind": "BuildConfig",
+        "name": "kaas-r2-sink",
+        "uid": "90de2a02-1388-4bc0-8afa-6ce8fde941d1"
+      }
+    ],
+    "finalizers": null,
+    "phase": "Complete",
+    "output_reference": {
+      "kind": "ImageStreamTag",
+      "name": "kaas-r2-sink:candidate-20261126"
+    },
+    "output_image": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-r2-sink:candidate-20261126",
+    "output_digest": "sha256:f730c89baceda0f8a536ab9c94696b768c996fe55d60202300095b4d450efa25",
+    "BuildConfig_owner": [
+      {
+        "apiVersion": "build.openshift.io/v1",
+        "controller": true,
+        "kind": "BuildConfig",
+        "name": "kaas-r2-sink",
+        "uid": "90de2a02-1388-4bc0-8afa-6ce8fde941d1"
+      }
+    ],
+    "spec_sha256": "70d503cf759a9060f92b3b400d72dd68a1584c5128128d127f23485605de3d89",
+    "disposition": "KEEP_ALL_BUILD_HISTORY_FOR_NOW"
+  },
+  {
+    "name": "kaas-r304-runner-20261201-1",
+    "namespace": "kaas-demo",
+    "uid": "f5b30919-3bd6-4c9f-84d2-100d137bec37",
+    "resourceVersion": "1791562",
+    "ownerReferences": [
+      {
+        "apiVersion": "build.openshift.io/v1",
+        "controller": true,
+        "kind": "BuildConfig",
+        "name": "kaas-r304-runner-20261201",
+        "uid": "93698a02-ae96-4274-80a3-82e8fa532f24"
+      }
+    ],
+    "finalizers": null,
+    "phase": "Failed",
+    "output_reference": {
+      "kind": "ImageStreamTag",
+      "name": "kaas-r304-runner:prepared-20261201"
+    },
+    "output_image": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-r304-runner:prepared-20261201",
+    "output_digest": null,
+    "BuildConfig_owner": [
+      {
+        "apiVersion": "build.openshift.io/v1",
+        "controller": true,
+        "kind": "BuildConfig",
+        "name": "kaas-r304-runner-20261201",
+        "uid": "93698a02-ae96-4274-80a3-82e8fa532f24"
+      }
+    ],
+    "spec_sha256": "3ba6181a31810f8fd709942897c9e0847239a7c654b7afa7877444ec75e30654",
+    "disposition": "KEEP_ALL_BUILD_HISTORY_FOR_NOW"
+  },
+  {
+    "name": "kaas-r304-runner-20261201-2",
+    "namespace": "kaas-demo",
+    "uid": "9767166d-cd75-4764-b077-89fb8978db50",
+    "resourceVersion": "1793007",
+    "ownerReferences": [
+      {
+        "apiVersion": "build.openshift.io/v1",
+        "controller": true,
+        "kind": "BuildConfig",
+        "name": "kaas-r304-runner-20261201",
+        "uid": "93698a02-ae96-4274-80a3-82e8fa532f24"
+      }
+    ],
+    "finalizers": null,
+    "phase": "Complete",
+    "output_reference": {
+      "kind": "ImageStreamTag",
+      "name": "kaas-r304-runner:prepared-20261201"
+    },
+    "output_image": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-r304-runner:prepared-20261201",
+    "output_digest": "sha256:02c732c28fcc233d5ae2f3a9de8f76662cfbd8960ebe9bf172bb33528410bcfb",
+    "BuildConfig_owner": [
+      {
+        "apiVersion": "build.openshift.io/v1",
+        "controller": true,
+        "kind": "BuildConfig",
+        "name": "kaas-r304-runner-20261201",
+        "uid": "93698a02-ae96-4274-80a3-82e8fa532f24"
+      }
+    ],
+    "spec_sha256": "3ba6181a31810f8fd709942897c9e0847239a7c654b7afa7877444ec75e30654",
+    "disposition": "KEEP_ALL_BUILD_HISTORY_FOR_NOW"
+  },
+  {
+    "name": "kaas-xk6-verified-20261124-1",
+    "namespace": "kaas-demo",
+    "uid": "f5f74e37-9497-43f7-9f26-13a1d1187e05",
+    "resourceVersion": "511259",
+    "ownerReferences": [
+      {
+        "apiVersion": "build.openshift.io/v1",
+        "controller": true,
+        "kind": "BuildConfig",
+        "name": "kaas-xk6-verified-20261124",
+        "uid": "1ad5a431-d546-46b1-8238-e4283def0102"
+      }
+    ],
+    "finalizers": null,
+    "phase": "Complete",
+    "output_reference": {
+      "kind": "ImageStreamTag",
+      "name": "kaas-xk6-verified-20261124:verified"
+    },
+    "output_image": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-xk6-verified-20261124:verified",
+    "output_digest": "sha256:f66c3f86f2365b219c590d1d3c580ea41fcc4ab2ba74fc1efb2ae72d93be0df2",
+    "BuildConfig_owner": [
+      {
+        "apiVersion": "build.openshift.io/v1",
+        "controller": true,
+        "kind": "BuildConfig",
+        "name": "kaas-xk6-verified-20261124",
+        "uid": "1ad5a431-d546-46b1-8238-e4283def0102"
+      }
+    ],
+    "spec_sha256": "408c9528cb89dd2f0c8e6e0310c8bc861920387c0bc7c320ff600e906e64e022",
+    "disposition": "KEEP_ALL_BUILD_HISTORY_FOR_NOW"
+  }
+]

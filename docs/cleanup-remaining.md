@@ -21,3 +21,7 @@ Phase 3B archive minimum holds are December 11 08:15:47/50 UTC (10:15:47/50 Isra
 Ten required Argo Applications,26 clean service objects and generated dependencies, Kafka/Registry/Keycloak/monitoring, credentials/trust and all storage remain protected. Production/full SRS acceptance, target infrastructure and application integration are separate scopes, not cleanup phases reopened by this document. C0 stays coordination-only; no specialist/chat/task/test/notification is dispatched.
 
 See [completed Phase 3B](cleanup-phase3b-result.md), [completed Phase 3](cleanup-phase3-result.md) and [overall cleanup plan](cleanup-plan.md).
+
+## Latest optional review
+
+Phase 3C now proposes only two terminal Build Pods; all 56 support objects and 8/7/7 Build/BuildConfig/ImageStream histories are retained. The package remains disabled and held on C8-3C-LOG-01 (missing init-log disposition), as detailed in the [proposal](cleanup-phase3c-approval.md). No additional mandatory cleanup phase is introduced.

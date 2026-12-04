@@ -1,0 +1,128 @@
+[
+  {
+    "name": "kaas-r2-runner",
+    "namespace": "kaas-demo",
+    "uid": "bcdd7454-8a03-4e0c-b67f-7237f9ccac21",
+    "resourceVersion": "1048007",
+    "ownerReferences": null,
+    "finalizers": null,
+    "serviceAccount": "builder",
+    "source_type": "Binary",
+    "output_reference": {
+      "kind": "ImageStreamTag",
+      "name": "kaas-r2-runner:candidate-20261126"
+    },
+    "strategy_from": null,
+    "triggers": [],
+    "spec_sha256": "54d3d99feca4dc73073f4b708f6945a8a2537e46924db70d0f9c07a33e0f7b17",
+    "disposition": "KEEP_NO_BUILD_TRIGGER_OR_CONFIG_CHANGES"
+  },
+  {
+    "name": "kaas-r2-runner-02e2e2f",
+    "namespace": "kaas-demo",
+    "uid": "1ba80dee-96ad-467a-9545-3667c41c427f",
+    "resourceVersion": "1088372",
+    "ownerReferences": null,
+    "finalizers": null,
+    "serviceAccount": "builder",
+    "source_type": "Binary",
+    "output_reference": {
+      "kind": "ImageStreamTag",
+      "name": "kaas-r2-runner-02e2e2f:verified-02e2e2f"
+    },
+    "strategy_from": null,
+    "triggers": [],
+    "spec_sha256": "908168e8c95da470a43c18f2a00730c33b0ecd4ef43c6b1491b1955927c73077",
+    "disposition": "KEEP_NO_BUILD_TRIGGER_OR_CONFIG_CHANGES"
+  },
+  {
+    "name": "kaas-r2-runner-05a3f2d",
+    "namespace": "kaas-demo",
+    "uid": "1e1558d0-21d5-4b47-94ee-33554300430a",
+    "resourceVersion": "1114669",
+    "ownerReferences": null,
+    "finalizers": null,
+    "serviceAccount": "builder",
+    "source_type": "Binary",
+    "output_reference": {
+      "kind": "ImageStreamTag",
+      "name": "kaas-r2-runner-05a3f2d:verified-05a3f2d"
+    },
+    "strategy_from": null,
+    "triggers": [],
+    "spec_sha256": "0b083a9aa0aa5223dc925d550f4a7105fd27aa840b374bbcccc2a216214fe38b",
+    "disposition": "KEEP_NO_BUILD_TRIGGER_OR_CONFIG_CHANGES"
+  },
+  {
+    "name": "kaas-r2-runner-351528d",
+    "namespace": "kaas-demo",
+    "uid": "448e8164-fd26-4885-82ff-eb9c91f391dc",
+    "resourceVersion": "1102216",
+    "ownerReferences": null,
+    "finalizers": null,
+    "serviceAccount": "builder",
+    "source_type": "Binary",
+    "output_reference": {
+      "kind": "ImageStreamTag",
+      "name": "kaas-r2-runner-351528d:verified-351528d"
+    },
+    "strategy_from": null,
+    "triggers": [],
+    "spec_sha256": "8976ef9080bc2f52639db70e2e5f892ccf396ea8767384c4748be9018a0dc965",
+    "disposition": "KEEP_NO_BUILD_TRIGGER_OR_CONFIG_CHANGES"
+  },
+  {
+    "name": "kaas-r2-sink",
+    "namespace": "kaas-demo",
+    "uid": "90de2a02-1388-4bc0-8afa-6ce8fde941d1",
+    "resourceVersion": "1048829",
+    "ownerReferences": null,
+    "finalizers": null,
+    "serviceAccount": "builder",
+    "source_type": "Binary",
+    "output_reference": {
+      "kind": "ImageStreamTag",
+      "name": "kaas-r2-sink:candidate-20261126"
+    },
+    "strategy_from": null,
+    "triggers": [],
+    "spec_sha256": "14d57696893038dcda2d69d5461ecf1c0143e1aebdf0cf95ca6864e91564c15b",
+    "disposition": "KEEP_NO_BUILD_TRIGGER_OR_CONFIG_CHANGES"
+  },
+  {
+    "name": "kaas-r304-runner-20261201",
+    "namespace": "kaas-demo",
+    "uid": "93698a02-ae96-4274-80a3-82e8fa532f24",
+    "resourceVersion": "1791883",
+    "ownerReferences": null,
+    "finalizers": null,
+    "serviceAccount": "builder",
+    "source_type": "Binary",
+    "output_reference": {
+      "kind": "ImageStreamTag",
+      "name": "kaas-r304-runner:prepared-20261201"
+    },
+    "strategy_from": null,
+    "triggers": [],
+    "spec_sha256": "e461e175158a4442d08f845ea553fac377a845e7ff9adbf979e1331b9bf8256d",
+    "disposition": "KEEP_NO_BUILD_TRIGGER_OR_CONFIG_CHANGES"
+  },
+  {
+    "name": "kaas-xk6-verified-20261124",
+    "namespace": "kaas-demo",
+    "uid": "1ad5a431-d546-46b1-8238-e4283def0102",
+    "resourceVersion": "510999",
+    "ownerReferences": null,
+    "finalizers": null,
+    "serviceAccount": "builder",
+    "source_type": "Binary",
+    "output_reference": {
+      "kind": "ImageStreamTag",
+      "name": "kaas-xk6-verified-20261124:verified"
+    },
+    "strategy_from": null,
+    "triggers": [],
+    "spec_sha256": "7d82d00e03e1cca6637631d07ec23bded34207a6a30d8f9330b06dc995d6af79",
+    "disposition": "KEEP_NO_BUILD_TRIGGER_OR_CONFIG_CHANGES"
+  }
+]

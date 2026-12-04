@@ -1,0 +1,15 @@
+{
+  "support-dispositions.json": "a45528c2dbbc1c8d5dcf526f97f781d579320fc8239a541db543ca0b50bc48e4",
+  "build-history-review.json": "c75985fb2ab2576cff17f3b1e7cb2f784aab0853e88f81f3d9c30f8365d7439b",
+  "BuildConfig-review.json": "efc3abdd6bbceb16c5cb3af9dceed4630b1ad98201e7228d722e60aa4facad2b",
+  "image-reference-review.json": "db3927f3ba2c55cb2de6f15f981e1b59f3b4751f65395e6cd1f89fbf921532b6",
+  "terminal-Build-Pod-review.json": "022b0aec732284de48cb1091dd2e31bc220f4059e72efae25f60e0c90e9d9419",
+  "read-only-observation.json": "b99a03f6186e895e606ec27e465635360913665ab0c046056e5680ff4e581b8d",
+  "parent-Build-terminal-guard.json": "e8a2043bf78510c85a6b8c179323f84eca489fbd99f3caaca77da9f7b8aa0c06",
+  "session-closeout.json": "274490bfe928b4990a2ece98e0879fdc8d29e4d2e88058bbfa7b484f63d616ea",
+  "approval.disabled.json": "cd3808d130bd87c40e864adcea6c53ec68cd5f810bc8b5580e546922d19925c2",
+  "log-coverage-correction.json": "378a386835dd44c5e39986b05e5a6c73a07401dc05e0f8d59b4b9a5e91ecf535",
+  "log-response-ledger.json": "30954198cdf0efa0fbc835c78990853352d43da25aef0cfdd7461bfd2888df1a",
+  "historical-Build-log-provenance.json": "18cb64f9bf1da3918d1582963b4f3818a526851d047aea0b1a4fe9287c0e4282",
+  "source-records.json": "a701b7ec3dac4f35424ad5b85fcfc2f559d2d5f6a4b2824338a1dc327be20af1"
+}

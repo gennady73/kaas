@@ -1,0 +1,24 @@
+[
+  {
+    "file": "kaas-demo/qualification/r3/r3-04/runtime-preparation-2026-12-01/image-build-1-failed.log",
+    "second_copy": "docs/reviews/r3-04-2026-12-01/runtime-preparation-2026-12-01/image-build-1-failed.log",
+    "sha256": "2a099eb26663834c912168e5c837e68e2b6e9772ea3b9e0323c84ca230bc80b9",
+    "bytes": 2079,
+    "Build": "kaas-r304-runner-20261201-1",
+    "Build_uid": "f5b30919-3bd6-4c9f-84d2-100d137bec37",
+    "both_copies_equal": true,
+    "in_existing_integrity_manifest": true,
+    "coverage": "Historical Build output; not proof of separate init-container log coverage"
+  },
+  {
+    "file": "kaas-demo/qualification/r3/r3-04/runtime-preparation-2026-12-01/image-build.log",
+    "second_copy": "docs/reviews/r3-04-2026-12-01/runtime-preparation-2026-12-01/image-build.log",
+    "sha256": "3988c3c0765a9ca80db38b006f94023d05fd33f0d9cbdafaa233f48438c03373",
+    "bytes": 3191,
+    "Build": "kaas-r304-runner-20261201-2",
+    "Build_uid": "9767166d-cd75-4764-b077-89fb8978db50",
+    "both_copies_equal": true,
+    "in_existing_integrity_manifest": true,
+    "coverage": "Historical Build output; not proof of separate init-container log coverage"
+  }
+]

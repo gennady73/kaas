@@ -1,0 +1,164 @@
+[
+  {
+    "name": "kaas-r2-runner",
+    "namespace": "kaas-demo",
+    "uid": "34da0244-fafd-4f98-aba3-4c23901c475e",
+    "resourceVersion": "1048689",
+    "ownerReferences": null,
+    "finalizers": null,
+    "spec_sha256": "00936c3d244a2aca054990ae4901e4c0d2616bef08db4b252231154c6f4819ac",
+    "tags": [
+      {
+        "tag": "candidate-20261126",
+        "image": "sha256:dec50714130f1244403f8bb1a79847dc28821b7e87a02507bbd923d081fe2d8d",
+        "dockerImageReference": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-r2-runner@sha256:dec50714130f1244403f8bb1a79847dc28821b7e87a02507bbd923d081fe2d8d"
+      }
+    ],
+    "known_live_or_retained_controller_refs": [],
+    "disposition": "KEEP_ALL_NO_TAG_OR_IMAGE_PRUNING"
+  },
+  {
+    "name": "kaas-r2-runner-02e2e2f",
+    "namespace": "kaas-demo",
+    "uid": "36a2ec01-79a9-4c85-91ed-5f319ed65d44",
+    "resourceVersion": "1089037",
+    "ownerReferences": null,
+    "finalizers": null,
+    "spec_sha256": "00936c3d244a2aca054990ae4901e4c0d2616bef08db4b252231154c6f4819ac",
+    "tags": [
+      {
+        "tag": "verified-02e2e2f",
+        "image": "sha256:d82a1444de832a824a135d66eef9c7486d8587299b54b5c490bccc194c42dabe",
+        "dockerImageReference": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-r2-runner-02e2e2f@sha256:d82a1444de832a824a135d66eef9c7486d8587299b54b5c490bccc194c42dabe"
+      }
+    ],
+    "known_live_or_retained_controller_refs": [],
+    "disposition": "KEEP_ALL_NO_TAG_OR_IMAGE_PRUNING"
+  },
+  {
+    "name": "kaas-r2-runner-05a3f2d",
+    "namespace": "kaas-demo",
+    "uid": "ee03e270-920c-4937-a84d-21b2313de978",
+    "resourceVersion": "1115324",
+    "ownerReferences": null,
+    "finalizers": null,
+    "spec_sha256": "00936c3d244a2aca054990ae4901e4c0d2616bef08db4b252231154c6f4819ac",
+    "tags": [
+      {
+        "tag": "verified-05a3f2d",
+        "image": "sha256:41f328c85ee3d3e9d8834ce12e516b5ef52506067117b1c4f1145511b493998a",
+        "dockerImageReference": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-r2-runner-05a3f2d@sha256:41f328c85ee3d3e9d8834ce12e516b5ef52506067117b1c4f1145511b493998a"
+      }
+    ],
+    "known_live_or_retained_controller_refs": [],
+    "disposition": "KEEP_ALL_NO_TAG_OR_IMAGE_PRUNING"
+  },
+  {
+    "name": "kaas-r2-runner-351528d",
+    "namespace": "kaas-demo",
+    "uid": "cfd3aedd-a4f8-484b-bfa8-eab28e569d18",
+    "resourceVersion": "1102896",
+    "ownerReferences": null,
+    "finalizers": null,
+    "spec_sha256": "00936c3d244a2aca054990ae4901e4c0d2616bef08db4b252231154c6f4819ac",
+    "tags": [
+      {
+        "tag": "verified-351528d",
+        "image": "sha256:7773f3ed708cbf8ab07703ed978afd478f05d9afcb13f888a27ef4159124b1af",
+        "dockerImageReference": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-r2-runner-351528d@sha256:7773f3ed708cbf8ab07703ed978afd478f05d9afcb13f888a27ef4159124b1af"
+      }
+    ],
+    "known_live_or_retained_controller_refs": [],
+    "disposition": "KEEP_ALL_NO_TAG_OR_IMAGE_PRUNING"
+  },
+  {
+    "name": "kaas-r2-sink",
+    "namespace": "kaas-demo",
+    "uid": "18343abd-c166-43fe-96a4-e54e0d5fe652",
+    "resourceVersion": "1049252",
+    "ownerReferences": null,
+    "finalizers": null,
+    "spec_sha256": "00936c3d244a2aca054990ae4901e4c0d2616bef08db4b252231154c6f4819ac",
+    "tags": [
+      {
+        "tag": "candidate-20261126",
+        "image": "sha256:f730c89baceda0f8a536ab9c94696b768c996fe55d60202300095b4d450efa25",
+        "dockerImageReference": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-r2-sink@sha256:f730c89baceda0f8a536ab9c94696b768c996fe55d60202300095b4d450efa25"
+      }
+    ],
+    "known_live_or_retained_controller_refs": [
+      {
+        "kind": "Deployment",
+        "namespace": "kaas-demo",
+        "name": "kaas-r2-evidence",
+        "path": "/template/spec/containers/0/image",
+        "image": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-r2-sink@sha256:f730c89baceda0f8a536ab9c94696b768c996fe55d60202300095b4d450efa25"
+      },
+      {
+        "kind": "ReplicaSet",
+        "namespace": "kaas-demo",
+        "name": "kaas-r2-evidence-67f7cc9d77",
+        "path": "/template/spec/containers/0/image",
+        "image": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-r2-sink@sha256:f730c89baceda0f8a536ab9c94696b768c996fe55d60202300095b4d450efa25"
+      },
+      {
+        "kind": "ReplicaSet",
+        "namespace": "kaas-demo",
+        "name": "kaas-r2-evidence-68fbdb6467",
+        "path": "/template/spec/containers/0/image",
+        "image": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-r2-sink@sha256:f730c89baceda0f8a536ab9c94696b768c996fe55d60202300095b4d450efa25"
+      },
+      {
+        "kind": "ReplicaSet",
+        "namespace": "kaas-demo",
+        "name": "kaas-r2-evidence-6bf796d758",
+        "path": "/template/spec/containers/0/image",
+        "image": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-r2-sink@sha256:f730c89baceda0f8a536ab9c94696b768c996fe55d60202300095b4d450efa25"
+      },
+      {
+        "kind": "ReplicaSet",
+        "namespace": "kaas-demo",
+        "name": "kaas-r2-evidence-776fc88466",
+        "path": "/template/spec/containers/0/image",
+        "image": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-r2-sink@sha256:f730c89baceda0f8a536ab9c94696b768c996fe55d60202300095b4d450efa25"
+      }
+    ],
+    "disposition": "KEEP_ALL_NO_TAG_OR_IMAGE_PRUNING"
+  },
+  {
+    "name": "kaas-r304-runner",
+    "namespace": "kaas-demo",
+    "uid": "5427ef91-08f0-4f89-861f-e92b33b0fcf6",
+    "resourceVersion": "1792989",
+    "ownerReferences": null,
+    "finalizers": null,
+    "spec_sha256": "00936c3d244a2aca054990ae4901e4c0d2616bef08db4b252231154c6f4819ac",
+    "tags": [
+      {
+        "tag": "prepared-20261201",
+        "image": "sha256:02c732c28fcc233d5ae2f3a9de8f76662cfbd8960ebe9bf172bb33528410bcfb",
+        "dockerImageReference": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-r304-runner@sha256:02c732c28fcc233d5ae2f3a9de8f76662cfbd8960ebe9bf172bb33528410bcfb"
+      }
+    ],
+    "known_live_or_retained_controller_refs": [],
+    "disposition": "KEEP_ALL_NO_TAG_OR_IMAGE_PRUNING"
+  },
+  {
+    "name": "kaas-xk6-verified-20261124",
+    "namespace": "kaas-demo",
+    "uid": "93516753-8540-4f4a-9b54-d4105baa2071",
+    "resourceVersion": "511249",
+    "ownerReferences": null,
+    "finalizers": null,
+    "spec_sha256": "00936c3d244a2aca054990ae4901e4c0d2616bef08db4b252231154c6f4819ac",
+    "tags": [
+      {
+        "tag": "verified",
+        "image": "sha256:f66c3f86f2365b219c590d1d3c580ea41fcc4ab2ba74fc1efb2ae72d93be0df2",
+        "dockerImageReference": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-xk6-verified-20261124@sha256:f66c3f86f2365b219c590d1d3c580ea41fcc4ab2ba74fc1efb2ae72d93be0df2"
+      }
+    ],
+    "known_live_or_retained_controller_refs": [],
+    "disposition": "KEEP_ALL_NO_TAG_OR_IMAGE_PRUNING"
+  }
+]

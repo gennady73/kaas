@@ -1,0 +1,17 @@
+{
+  "observed_utc": "2026-12-04T07:28:15.986635+00:00",
+  "kafka_ready": true,
+  "Applications_healthy": 10,
+  "evidence_replicas": 0,
+  "support_ConfigMaps": 28,
+  "Builds_terminal": 8,
+  "BuildConfigs": 7,
+  "ImageStreams": 7,
+  "Build_Pods_terminal": 2,
+  "support_SA_RBAC_NetworkPolicies_reviewed": 56,
+  "mutations": 0,
+  "tests_run": false,
+  "secret_values_requested": false,
+  "clusterwide_standard_controller_image_references_examined": 1256,
+  "image_reference_scope": "Current standard controller/Pod specs, including old ReplicaSets; not registry garbage-collection reachability or external users"
+}

@@ -29,3 +29,5 @@ The source sandbox handover was accepted with A1–A7. Its scoped client/securit
 [Phase 3 completed](docs/cleanup-phase3-result.md): one test Argo Application and two unused AppProjects retired; observer credentials, KaaS, evidence and all PVCs/PVs preserved. No further cleanup is enabled.
 
 [Phase 3B completed](docs/cleanup-phase3b-result.md):47unused run ConfigMaps consolidated into two verified immutable namespace archives;26 heldmaps/service/credentials/storage preserved. [Remaining cleanup](docs/cleanup-remaining.md) is optional housekeeping; no further cleanup is required to use KaaS.
+
+[Phase 3C proposal](docs/cleanup-phase3c-approval.md) is published disabled: two terminal Build Pods only, after verified archival. An offline correction identified missing init-container log coverage; deletion remains held under C8-3C-LOG-01. All support/build/image history is retained.

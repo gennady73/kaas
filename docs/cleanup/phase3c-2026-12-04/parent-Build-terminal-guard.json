@@ -1,0 +1,29 @@
+{
+  "rows": [
+    {
+      "Pod": "kaas-r304-runner-20261201-1-build",
+      "Build": "kaas-r304-runner-20261201-1",
+      "Build_uid": "f5b30919-3bd6-4c9f-84d2-100d137bec37",
+      "phase": "Failed",
+      "completionTimestamp": "2026-12-01T16:36:04Z",
+      "has_logSnippet": true,
+      "release_4_21_shouldIgnore_predicate_satisfied": true
+    },
+    {
+      "Pod": "kaas-r304-runner-20261201-2-build",
+      "Build": "kaas-r304-runner-20261201-2",
+      "Build_uid": "9767166d-cd75-4764-b077-89fb8978db50",
+      "phase": "Complete",
+      "completionTimestamp": "2026-12-01T16:38:55Z",
+      "has_logSnippet": false,
+      "release_4_21_shouldIgnore_predicate_satisfied": true
+    }
+  ],
+  "primary_source": "https://github.com/openshift/openshift-controller-manager/blob/release-4.21/pkg/build/controller/build/build_controller.go",
+  "source_functions": [
+    "handleBuild",
+    "shouldIgnore"
+  ],
+  "not_a_runtime_deletion_test": true,
+  "installed_binary_digest_equivalence_not_asserted": true
+}

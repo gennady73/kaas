@@ -1,0 +1,56 @@
+[
+  {
+    "name": "kaas-r304-runner-20261201-1-build",
+    "namespace": "kaas-demo",
+    "uid": "80795d73-9b30-4ed0-9de4-af9ab47eee64",
+    "resourceVersion": "1900587",
+    "ownerReferences": [
+      {
+        "apiVersion": "build.openshift.io/v1",
+        "controller": true,
+        "kind": "Build",
+        "name": "kaas-r304-runner-20261201-1",
+        "uid": "f5b30919-3bd6-4c9f-84d2-100d137bec37"
+      }
+    ],
+    "finalizers": null,
+    "phase": "Failed",
+    "containers": [
+      {
+        "name": "docker-build",
+        "image": "quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:ce79b69b8b8093b52f0b851d0975cb297b5128d8a72adf07c96ee233d956aaff",
+        "imageID": "quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:ce79b69b8b8093b52f0b851d0975cb297b5128d8a72adf07c96ee233d956aaff",
+        "exitCode": 1,
+        "finishedAt": "2026-12-01T16:36:04Z"
+      }
+    ],
+    "disposition": "PROPOSE_ONLY_AFTER_UNIQUE_LOG_ARCHIVE_AND_APPROVAL"
+  },
+  {
+    "name": "kaas-r304-runner-20261201-2-build",
+    "namespace": "kaas-demo",
+    "uid": "8af888a8-2383-400b-a19f-3ee3383d0ed5",
+    "resourceVersion": "1900590",
+    "ownerReferences": [
+      {
+        "apiVersion": "build.openshift.io/v1",
+        "controller": true,
+        "kind": "Build",
+        "name": "kaas-r304-runner-20261201-2",
+        "uid": "9767166d-cd75-4764-b077-89fb8978db50"
+      }
+    ],
+    "finalizers": null,
+    "phase": "Succeeded",
+    "containers": [
+      {
+        "name": "docker-build",
+        "image": "quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:ce79b69b8b8093b52f0b851d0975cb297b5128d8a72adf07c96ee233d956aaff",
+        "imageID": "quay.io/openshift-release-dev/ocp-v4.0-art-dev@sha256:ce79b69b8b8093b52f0b851d0975cb297b5128d8a72adf07c96ee233d956aaff",
+        "exitCode": 0,
+        "finishedAt": "2026-12-01T16:38:53Z"
+      }
+    ],
+    "disposition": "PROPOSE_ONLY_AFTER_UNIQUE_LOG_ARCHIVE_AND_APPROVAL"
+  }
+]

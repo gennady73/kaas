@@ -39,3 +39,5 @@ Retirement and cleanup require an explicit resource inventory, ownership/data-re
 [Phase 3 completed](cleanup-phase3-result.md): observer Application retired without cascading and both unused AppProjects removed. Observer credentials, all service/evidence dependencies and every PVC/PV retained. Other support/access/storage disposition remains outside this completed scope.
 
 [Phase 3B completed](cleanup-phase3b-result.md):two immutable archives created/read back before 47exact ConfigMap removals. All26 heldmaps, service/evidence/credential/storage dependencies retained. Raw archives remain local plus approved namespace custody copies, not Git. [Remaining housekeeping](cleanup-remaining.md) is optional; no automatic follow-on action.
+
+[Phase 3C](cleanup-phase3c-approval.md) is disabled and blocked on the documented log-coverage disposition. No test, build, image pruning, credential/storage change or Pod recreation is authorized.
