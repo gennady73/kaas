@@ -1,0 +1,12 @@
+{
+  "name": "kaas-build-pod-archive-20261204-5c95ceac",
+  "namespace": "kaas-demo",
+  "sha256": "5c95ceac6e6124b3cf9c257272670d7f518487445c3c22e204c8675b61a24386",
+  "compressed_bytes": 8947,
+  "serialized_preview_bytes": 12430,
+  "workspace_file": "docs/reviews/c8-3c-log-disposition-2026-12-04/private-evidence/archive.json.gz",
+  "disabled_preview": "docs/reviews/c8-3c-log-disposition-2026-12-04/private-evidence/archive-configmap.json.disabled",
+  "sandbox_copy_created": false,
+  "must_verify_remote_copy_before_Pod_delete": true,
+  "minimum_custody": "at least seven days from eventual successful sandbox readback; no automatic deletion"
+}

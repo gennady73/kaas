@@ -24,4 +24,4 @@ See [completed Phase 3B](cleanup-phase3b-result.md), [completed Phase 3](cleanup
 
 ## Latest optional review
 
-Phase 3C now proposes only two terminal Build Pods; all 56 support objects and 8/7/7 Build/BuildConfig/ImageStream histories are retained. The package remains disabled and held on C8-3C-LOG-01 (missing init-log disposition), as detailed in the [proposal](cleanup-phase3c-approval.md). No additional mandatory cleanup phase is introduced.
+Phase 3C now proposes only two terminal Build Pods; all 56 support objects and 8/7/7 Build/BuildConfig/ImageStream histories are retained. The package remains disabled pending exact owner cleanup approval; C8-3C-LOG-01 is closed by offline not-required disposition, as detailed in the [proposal](cleanup-phase3c-approval.md). No additional mandatory cleanup phase is introduced.

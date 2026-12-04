@@ -1,18 +1,17 @@
 {
-  "status": "PREPARED_BLOCKED_LOG_COVERAGE_NOT_APPROVED",
+  "status": "READY_FOR_EXACT_APPROVAL_OFFLINE_LOG_DISPOSITION_COMPLETE",
   "execution_enabled": false,
   "deletion_enabled": false,
   "approval": null,
   "source_kaas_commit": "155b48a707ef9e0847c8f97f4c94ec92b12e7a05",
   "create_archive": {
     "namespace": "kaas-demo",
-    "name": "kaas-build-pod-archive-20261204-e4ae75fe",
-    "archive_sha256": "e4ae75fee66c415a293ae4f71f703dad7c9f2e3cd375b8ceb8a605ce2adc51d3",
-    "compressed_bytes": 5696,
-    "local_file": "publication-workspace/private-evidence/revised-archive.json.gz",
-    "disabled_preview": "publication-workspace/private-evidence/archive-configmap.json.disabled",
-    "sandbox_copy_created": false,
-    "not_ready_for_execution": "C8-3C-LOG-01 unresolved"
+    "name": "kaas-build-pod-archive-20261204-5c95ceac",
+    "archive_sha256": "5c95ceac6e6124b3cf9c257272670d7f518487445c3c22e204c8675b61a24386",
+    "compressed_bytes": 8947,
+    "local_file": "docs/reviews/c8-3c-log-disposition-2026-12-04/private-evidence/archive.json.gz",
+    "disabled_preview": "docs/reviews/c8-3c-log-disposition-2026-12-04/private-evidence/archive-configmap.json.disabled",
+    "sandbox_copy_created": false
   },
   "remove_exact_Pods": [
     {
@@ -55,8 +54,15 @@
   "preserve_ImageStreams": 7,
   "preserve_support_SA_RBAC_NetworkPolicies": 56,
   "all_credentials_evidence_PVCs_PVs_protected": true,
-  "before_delete_gate": "Fresh terminal identities/status/owners and stable parent Builds; sanitized archive in workspace+new namespace copy with API byte-readback and seven-day custody before either Pod deletion; resolve missing init-log required-evidence disposition first",
+  "before_delete_gate": "Exact owner approval; fresh terminal Pod/parent/identity/health/dependency/storage/credential checks; finalized diagnostic archive byte-readback in sandbox before either Pod removal, seven-day minimum custody; no new specific retention/investigation hold",
   "no_Pod_recreation_or_build_restart_as_rollback": true,
   "no_image_tag_or_registry_pruning": true,
-  "blocking_finding": "C8-3C-LOG-01"
+  "blocking_finding": null,
+  "log_disposition": {
+    "finding": "C8-3C-LOG-01",
+    "status": "CLOSED_DISPOSITIONED_NOT_REQUIRED_FOR_SCOPED_CLEANUP",
+    "init_logs_recovered": 0,
+    "owner_evidence_waiver_required": false,
+    "disposition_file": "init-log-disposition.json"
+  }
 }

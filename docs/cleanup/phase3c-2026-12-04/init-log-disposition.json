@@ -1,0 +1,81 @@
+{
+  "finding": "C8-3C-LOG-01",
+  "status": "CLOSED_DISPOSITIONED_NOT_REQUIRED_FOR_SCOPED_CLEANUP",
+  "scope": "Only the two exact terminal Build Pods; no full forensic/transcript retention claim or new service qualification",
+  "actual_init_logs_recovered": 0,
+  "missing_init_log_dispositions_closed": 4,
+  "six_HTTP200_failure_bodies_still_not_logs": true,
+  "required_evidence_sufficient_offline": true,
+  "owner_evidence_waiver_required": false,
+  "owner_cleanup_approval_still_required": true,
+  "init_containers": [
+    {
+      "Pod": "kaas-r304-runner-20261201-1-build",
+      "Pod_uid": "80795d73-9b30-4ed0-9de4-af9ab47eee64",
+      "Build_uid": "f5b30919-3bd6-4c9f-84d2-100d137bec37",
+      "container": "git-clone",
+      "exitCode": 0,
+      "reason": "Completed",
+      "startedAt": "2026-12-01T16:34:28Z",
+      "finishedAt": "2026-12-01T16:34:53Z",
+      "actual_log_available": false,
+      "classification": "NOT_REQUIRED_FOR_SCOPED_BUILD_POD_CLEANUP",
+      "rationale": "Successful build-helper status is preserved; authoritative source/outcome/failure/output evidence is retained elsewhere. No per-init-transcript criterion in reviewed scope."
+    },
+    {
+      "Pod": "kaas-r304-runner-20261201-1-build",
+      "Pod_uid": "80795d73-9b30-4ed0-9de4-af9ab47eee64",
+      "Build_uid": "f5b30919-3bd6-4c9f-84d2-100d137bec37",
+      "container": "manage-dockerfile",
+      "exitCode": 0,
+      "reason": "Completed",
+      "startedAt": "2026-12-01T16:34:54Z",
+      "finishedAt": "2026-12-01T16:34:54Z",
+      "actual_log_available": false,
+      "classification": "NOT_REQUIRED_FOR_SCOPED_BUILD_POD_CLEANUP",
+      "rationale": "Successful build-helper status is preserved; authoritative source/outcome/failure/output evidence is retained elsewhere. No per-init-transcript criterion in reviewed scope."
+    },
+    {
+      "Pod": "kaas-r304-runner-20261201-2-build",
+      "Pod_uid": "8af888a8-2383-400b-a19f-3ee3383d0ed5",
+      "Build_uid": "9767166d-cd75-4764-b077-89fb8978db50",
+      "container": "git-clone",
+      "exitCode": 0,
+      "reason": "Completed",
+      "startedAt": "2026-12-01T16:37:05Z",
+      "finishedAt": "2026-12-01T16:37:31Z",
+      "actual_log_available": false,
+      "classification": "NOT_REQUIRED_FOR_SCOPED_BUILD_POD_CLEANUP",
+      "rationale": "Successful build-helper status is preserved; authoritative source/outcome/failure/output evidence is retained elsewhere. No per-init-transcript criterion in reviewed scope."
+    },
+    {
+      "Pod": "kaas-r304-runner-20261201-2-build",
+      "Pod_uid": "8af888a8-2383-400b-a19f-3ee3383d0ed5",
+      "Build_uid": "9767166d-cd75-4764-b077-89fb8978db50",
+      "container": "manage-dockerfile",
+      "exitCode": 0,
+      "reason": "Completed",
+      "startedAt": "2026-12-01T16:37:31Z",
+      "finishedAt": "2026-12-01T16:37:32Z",
+      "actual_log_available": false,
+      "classification": "NOT_REQUIRED_FOR_SCOPED_BUILD_POD_CLEANUP",
+      "rationale": "Successful build-helper status is preserved; authoritative source/outcome/failure/output evidence is retained elsewhere. No per-init-transcript criterion in reviewed scope."
+    }
+  ],
+  "rationale": [
+    "Scope requires retaining needed unique evidence, not every successful infrastructure helper transcript.",
+    "All four init containers terminated Completed with exitCode0; retain their exact status/times/identity.",
+    "Two real historical Build outputs and corresponding status/UID records are sealed and byte-equal to independent shared-workspace copies (same workspace failure domain).",
+    "Failed Build checksum failure is in main output and status snippet; it is not an init failure needing an unavailable init transcript to explain.",
+    "Successful image digest/source/binary/context/import-check receipt and later retest image reference remain preserved.",
+    "Keep eight parent Builds, seven BuildConfigs, seven ImageStreams, all source files and archives; no account/data/forensic audit scope expanded."
+  ],
+  "limits": [
+    "Cannot prove unavailable stdout contained no additional diagnostic text.",
+    "No full Git clone or manage-dockerfile transcript is recovered or claimed.",
+    "No installed-build/runtime behavior test or fresh live state is asserted.",
+    "If a specific all-transcript/legal/investigation hold is later supplied, preserve Pods and reevaluate; none is in current reviewed requirements."
+  ],
+  "tests_run": false,
+  "network_or_cluster_access": false
+}

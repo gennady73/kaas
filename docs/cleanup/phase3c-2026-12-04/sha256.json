@@ -7,9 +7,14 @@
   "read-only-observation.json": "b99a03f6186e895e606ec27e465635360913665ab0c046056e5680ff4e581b8d",
   "parent-Build-terminal-guard.json": "e8a2043bf78510c85a6b8c179323f84eca489fbd99f3caaca77da9f7b8aa0c06",
   "session-closeout.json": "274490bfe928b4990a2ece98e0879fdc8d29e4d2e88058bbfa7b484f63d616ea",
-  "approval.disabled.json": "cd3808d130bd87c40e864adcea6c53ec68cd5f810bc8b5580e546922d19925c2",
-  "log-coverage-correction.json": "378a386835dd44c5e39986b05e5a6c73a07401dc05e0f8d59b4b9a5e91ecf535",
+  "approval.disabled.json": "fd9a98b65ca59c2539f50f626712ed6fb132367eeb5c36787bb469ea133249a1",
+  "log-coverage-correction.json": "4657686b36952f8c6aa395a44a45075cc683098ebc4c09f211083bc943ea3c99",
   "log-response-ledger.json": "30954198cdf0efa0fbc835c78990853352d43da25aef0cfdd7461bfd2888df1a",
   "historical-Build-log-provenance.json": "18cb64f9bf1da3918d1582963b4f3818a526851d047aea0b1a4fe9287c0e4282",
-  "source-records.json": "a701b7ec3dac4f35424ad5b85fcfc2f559d2d5f6a4b2824338a1dc327be20af1"
+  "source-records.json": "12c1b7c655bf91bdfdcf7acd3a5ba3e36f9e578003d280deacc708a4dd4444ab",
+  "init-log-disposition.json": "10c7c8d4362d184326fc73501e5d0f90d3c9f2713e3802148d7b89b82730bcaf",
+  "offline-evidence-review.json": "e701afb3b8fc8fd5b7399a13d6cebeb7d18eaebb611244ef3b34fec0ad5edabe",
+  "offline-disposition-validation.json": "5bc0c8133dc027482ec4f9decc3482be354cba3b5d4a17ed50c50a1689dc31e4",
+  "final-archive-descriptor.json": "dc1a8e63100a597951b24347aa3491196e508805e2dae1f8449bd9efce857a5c",
+  "offline-review-provenance.json": "320df341bbac919e829bf8224c9edfc3e65b3708456f1f95186536a5027653d7"
 }

@@ -1,14 +1,16 @@
 {
   "finding": "C8-3C-LOG-01",
-  "status": "OPEN_DELETION_HOLD",
+  "status": "CLOSED_DISPOSITIONED_NOT_REQUIRED_FOR_SCOPED_CLEANUP",
   "previous_claim_incorrect": "Six container logs archived",
   "corrected_observation": "All six HTTP-200 responses are 110-byte unable-to-retrieve messages, not container logs",
   "actual_current_container_logs": 0,
   "offline_historical_Build_logs_matched": 2,
   "separate_init_container_logs_proven": 0,
   "missing_init_container_log_dispositions": 4,
-  "required_before_execution": "Explicitly resolve the four init-container log custody/required-evidence dispositions, or owner accepts documented limitation; fresh checks alone do not close this gap. Do not recreate Pods/rebuild to obtain logs.",
+  "required_before_execution": "No evidence waiver needed for this scope. Exact owner cleanup approval, fresh readiness and both-copy archive gate remain; logs still unavailable, no recovery claim.",
   "original_sealed_preparation_retained": true,
   "cluster_access_during_correction": false,
-  "tests_run": false
+  "tests_run": false,
+  "missing_init_log_dispositions_closed": 4,
+  "resolution_reference": "init-log-disposition.json"
 }

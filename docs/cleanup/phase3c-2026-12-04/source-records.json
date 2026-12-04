@@ -41,7 +41,13 @@
   "correction_workspace": "docs/reviews/c8-phase3c-publication-2026-12-04",
   "private_raw_archive_files_not_published": true,
   "original_archive_retained_but_superseded_by_revised_local_candidate": true,
-  "revised_local_archive_sha256": "e4ae75fee66c415a293ae4f71f703dad7c9f2e3cd375b8ceb8a605ce2adc51d3",
-  "revised_local_archive_bytes": 5696,
-  "no_cluster_access_tests_or_execution_in_publication": true
+  "revised_local_archive_sha256": "5c95ceac6e6124b3cf9c257272670d7f518487445c3c22e204c8675b61a24386",
+  "revised_local_archive_bytes": 8947,
+  "no_cluster_access_tests_or_execution_in_publication": true,
+  "latest_offline_disposition_workspace": "docs/reviews/c8-3c-log-disposition-2026-12-04",
+  "latest_offline_disposition_sha256": "10c7c8d4362d184326fc73501e5d0f90d3c9f2713e3802148d7b89b82730bcaf",
+  "earlier_archive_candidates_remain_historical_not_for_execution": true,
+  "published_offline_review_provenance": "offline-review-provenance.json",
+  "published_offline_validation": "offline-disposition-validation.json",
+  "published_final_archive_descriptor": "final-archive-descriptor.json"
 }

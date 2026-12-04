@@ -1,0 +1,20 @@
+{
+  "status": "OFFLINE_DISPOSITION_COMPLETE_NO_EXECUTION",
+  "finding": "C8-3C-LOG-01",
+  "missing_init_logs_recovered": 0,
+  "not_required_dispositions": 4,
+  "historical_capsule_entries_verified": 9,
+  "historical_shared_copies_verified": 9,
+  "failed_Build_failure_main_log_and_snippet_correlate": true,
+  "successful_Build_digest_matches_saved_retest": true,
+  "execution_and_deletion_disabled": true,
+  "owner_evidence_waiver_required": false,
+  "owner_cleanup_approval_required": true,
+  "original_34_sealed_records_unchanged": true,
+  "kaas_demo_files_preserved": 3616,
+  "JSON_links_and_archive_readback_checked": true,
+  "tests_run": false,
+  "cluster_or_network_access": false,
+  "commit_push": false,
+  "independent_runtime_review_claimed": false
+}

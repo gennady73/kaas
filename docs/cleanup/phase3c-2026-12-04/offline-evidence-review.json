@@ -1,0 +1,85 @@
+{
+  "failed_Build": {
+    "name": "kaas-r304-runner-20261201-1",
+    "uid": "f5b30919-3bd6-4c9f-84d2-100d137bec37",
+    "phase": "Failed",
+    "failure": "Dockerfile checksum mismatch at Docker build stage; preserved log and snippet"
+  },
+  "successful_Build": {
+    "name": "kaas-r304-runner-20261201-2",
+    "uid": "9767166d-cd75-4764-b077-89fb8978db50",
+    "phase": "Complete",
+    "image_digest": "sha256:02c732c28fcc233d5ae2f3a9de8f76662cfbd8960ebe9bf172bb33528410bcfb",
+    "source_manifest_sha256": "3827c2e14176f3c77262b5f67505b3955d23a9781f82d536f3da093a614a36b1",
+    "binary_sha256": "80f9bc5ea69af70e5e8acb2290d2a909bac53a3c7f7fedfdee3f197679dd1858",
+    "later_retest_image_matches": true
+  },
+  "capsule_file_fingerprints": {
+    "image-build-submission.json": "786961d10f88eb3f7d6609fdafa369da3f4f770247e780dcf1df09f2ce4f359a",
+    "image-build-submission-v2.json": "6cbfefe6b67b17a9191d3172ef5cd15831812e81ffdcfbd6776b135181139201",
+    "image-build-1-failed.json": "d2776ae0d136d9172301a3789d02867010eed91adfa3ca2e637664100b466010",
+    "image-build-1-failed.log": "2a099eb26663834c912168e5c837e68e2b6e9772ea3b9e0323c84ca230bc80b9",
+    "image-build-latest.json": "e5d4ef68795ee3a7093224e17c75fa2083e6e5c8afb99b93056dfc2b15645583",
+    "image-build.log": "3988c3c0765a9ca80db38b006f94023d05fd33f0d9cbdafaa233f48438c03373",
+    "verified-image.json": "5f1fd245341fbbed4221d2fa8f30b23672232400eac10386ae778840b7771a32",
+    "runtime-preparation-result.json": "3ccabb9e4331cc899fa18ee81067de106ca79b3fdd12a5ec9950e14a12cfab34",
+    "context-receipt.json": "a10bfd955b040c4c84c11a4be86f750a213491b0a23503f2ff83cb7179370e55"
+  },
+  "all_nine_original_manifest_entries_verified": true,
+  "all_nine_shared_copies_match": true,
+  "four_init_statuses": [
+    {
+      "Pod": "kaas-r304-runner-20261201-1-build",
+      "Pod_uid": "80795d73-9b30-4ed0-9de4-af9ab47eee64",
+      "Build_uid": "f5b30919-3bd6-4c9f-84d2-100d137bec37",
+      "container": "git-clone",
+      "exitCode": 0,
+      "reason": "Completed",
+      "startedAt": "2026-12-01T16:34:28Z",
+      "finishedAt": "2026-12-01T16:34:53Z",
+      "actual_log_available": false,
+      "classification": "NOT_REQUIRED_FOR_SCOPED_BUILD_POD_CLEANUP",
+      "rationale": "Successful build-helper status is preserved; authoritative source/outcome/failure/output evidence is retained elsewhere. No per-init-transcript criterion in reviewed scope."
+    },
+    {
+      "Pod": "kaas-r304-runner-20261201-1-build",
+      "Pod_uid": "80795d73-9b30-4ed0-9de4-af9ab47eee64",
+      "Build_uid": "f5b30919-3bd6-4c9f-84d2-100d137bec37",
+      "container": "manage-dockerfile",
+      "exitCode": 0,
+      "reason": "Completed",
+      "startedAt": "2026-12-01T16:34:54Z",
+      "finishedAt": "2026-12-01T16:34:54Z",
+      "actual_log_available": false,
+      "classification": "NOT_REQUIRED_FOR_SCOPED_BUILD_POD_CLEANUP",
+      "rationale": "Successful build-helper status is preserved; authoritative source/outcome/failure/output evidence is retained elsewhere. No per-init-transcript criterion in reviewed scope."
+    },
+    {
+      "Pod": "kaas-r304-runner-20261201-2-build",
+      "Pod_uid": "8af888a8-2383-400b-a19f-3ee3383d0ed5",
+      "Build_uid": "9767166d-cd75-4764-b077-89fb8978db50",
+      "container": "git-clone",
+      "exitCode": 0,
+      "reason": "Completed",
+      "startedAt": "2026-12-01T16:37:05Z",
+      "finishedAt": "2026-12-01T16:37:31Z",
+      "actual_log_available": false,
+      "classification": "NOT_REQUIRED_FOR_SCOPED_BUILD_POD_CLEANUP",
+      "rationale": "Successful build-helper status is preserved; authoritative source/outcome/failure/output evidence is retained elsewhere. No per-init-transcript criterion in reviewed scope."
+    },
+    {
+      "Pod": "kaas-r304-runner-20261201-2-build",
+      "Pod_uid": "8af888a8-2383-400b-a19f-3ee3383d0ed5",
+      "Build_uid": "9767166d-cd75-4764-b077-89fb8978db50",
+      "container": "manage-dockerfile",
+      "exitCode": 0,
+      "reason": "Completed",
+      "startedAt": "2026-12-01T16:37:31Z",
+      "finishedAt": "2026-12-01T16:37:32Z",
+      "actual_log_available": false,
+      "classification": "NOT_REQUIRED_FOR_SCOPED_BUILD_POD_CLEANUP",
+      "rationale": "Successful build-helper status is preserved; authoritative source/outcome/failure/output evidence is retained elsewhere. No per-init-transcript criterion in reviewed scope."
+    }
+  ],
+  "retention_interpretation": "Required evidence, not blanket every-Pod/every-container stdout retention"
+}
