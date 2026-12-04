@@ -1,43 +1,62 @@
 # Operations guide
 
-This guide is a concise runbook for the intended service. No command here has been executed against a cluster by the local preparation task.
+Operate the existing KaaS service using the responsibility split in the [reviewed Orders/Warehouse worksheet](customer-journey/orders-warehouse-onboarding-worksheet.md) and [conversation example](customer-journey/conversation-example.md). The worksheet is **Reviewed for the bounded demonstration; deferred items remain open.** This guide describes observation, handoffs and controlled procedures; it authorizes no new run, sync, credential operation or environment change.
 
-## Normal ownership and observation
+The Orders/Warehouse example passed its bounded sandbox demonstration: four events, 1,212 Kafka value bytes, 10 seconds and final lag zero. It uses two logical roles in one executable/Pod, with durable JSON receipts as the Warehouse result. Both demo Jobs are suspended in the recorded end state and checked-in templates remain disabled. These are recorded outcomes, not a fresh health assessment. Ongoing workload, real database, automated recovery and broader production qualification remain separate work.
 
-A named platform owner operates Kafka/KRaft, Registry/PostgreSQL, trust, GitOps changes and monitoring. Application owners operate clients and business processing. Keep contact/escalation/backup and evidence-retention choices in the environment record, not embedded in reusable manifests. The sandbox reference has no external alert routing; dashboard recording rules do not deliver notifications.
+## Ownership and handoffs
 
-Observe broker/KRaft availability, ISR/offline partitions, storage use/latency, CPU/memory, Registry/database availability, certificate expiry and client lag/errors. The copied exporter retains the existing explicit sandbox-principal Produce/Fetch/Request mappings and prior scoped observations; no generic principal-matching change is introduced. Client-ID entities remain excluded by anchored matching. Broker gauges are not proof of all-message delivery.
+| Role | Agreed responsibility | Handoff |
+|---|---|---|
+| Operations | Routine service observation, first response and incident coordination, including connectivity/certificate/access failures. | Combine application evidence with service-health observations; involve Platform for infrastructure/configuration/access issues and application owners for processing outcomes. Coordinate reconciliation. |
+| Platform owner | Technical configuration review and authorization of manual Argo CD sync; network reachability/policy, certificate/trust configuration and controlled credential delivery plus authorized renewal/replacement. | Supply configuration, access and infrastructure findings to Operations and approved settings/credential references to applications. |
+| Orders / Warehouse application teams | Orders owns `OrderCreated`; Warehouse reviews consumption-impacting changes and owns processing adjustments. Teams operate clients, protect credentials and own business outcomes. | Provide sanitized journal, receipts, errors and offset context. Reconcile outcomes before separately authorized retry/replay. |
+| Architect / service owner | Service scope, operating agreement and service-level decisions. | Maintain agreed boundaries and responsibility assignments across the roles. |
 
-## Change and upgrade
+Contacts, support hours, backup, escalation, exact request/approval route, named custodians and access arrangements remain open. Role assignments grant no new permissions. Do not infer a staffed support commitment from the running sandbox. The [operating contract](operating-contract.md) records broader service obligations; the worksheet records the bounded-demo agreements and deferred details.
 
-Review the exact environment diff and effective permissions. Pin a reviewed commit, manually sync only the named Application and observe resulting readiness. Do not enable auto-sync, prune, force/replace or a second owner for existing objects implicitly. Changes to retention, partition counts, credentials, metadata/binary versions and storage may be irreversible; a Git revert is not a complete rollback plan.
+## Normal observation
 
-Keep operator InstallPlans/manual upgrades under explicit approval. Recheck the installed version compatibility/support path before any broker/operator/metadata upgrade. The source version/digests are traceability inputs, not permission to auto-upgrade or downgrade. Air-gap mirrors must include operator dependencies and related images, not just the four explicit service images.
+Operations observes broker/KRaft availability, ISR/offline partitions, storage use/latency, CPU/memory, Registry/PostgreSQL availability and certificate expiry, working with Platform on component issues. Application teams supply delivery/processing errors, lag and remaining replay margin. Broker gauges alone do not establish business completion.
+
+The [monitoring configuration](../platform/monitoring/README.md) includes exporter collection, PodMonitor and recording rules, with explicit sandbox-principal Produce/Fetch/Request mappings. External alert routing is not configured; recording rules do not deliver notifications. Dashboard/query access, application telemetry access, longer-term retention and workload-based thresholds remain open.
+
+For the example, retain existing one-Pod placement in `kaas-demo`, the internal Kafka TLS/SCRAM endpoint and Registry HTTPS through approved paths. Platform owns those network/trust settings. Registry authorization and Kafka authorization are separate: a Registry role grants no Kafka read/write permission. Demo Registry tokens were delivered just in time, with an observed 300-second lifetime and no automatic refresh loop. Existing Secret names establish neither token validity nor authority to read or replace credentials. Named custodians and rotation/revocation procedures remain open.
+
+## Demo boundaries and processing evidence
+
+Use the [worksheet](customer-journey/orders-warehouse-onboarding-worksheet.md) for exact topics, groups, credential references, image and schema pins. Keep the tested schema v1/content hash and `kaas-avro-envelope-v1` framing for this example. Orders owns event meaning; Operations does not redefine it during an incident.
+
+The producer uses `acks=all`, idempotence disabled, zero native retries and one application send per event. Warehouse manually assigns partition 0, requires exclusive inactive/caught-up group use, disables auto-commit/store and syncs its receipt before committing the next offset. These are retained bounded-demo settings, not general production recommendations. The example does not implement automated crash resume, group balancing or exactly-once business processing.
+
+The demo ceiling is four events totaling at most 16 KiB of Kafka values, within a 295-second Job deadline and maximum 300-second client-test envelope. A successful four-event result is not ongoing capacity evidence. No rerun, unsuspension, offset reset, new consumer or credential refresh follows from reading this guide.
 
 ## Incident and recovery
 
-1. Identify impact, time, affected topic/group/schema and remaining retention margin. Freeze unrelated promotion. Preserve sanitized logs, configuration/source pins, ACK/receipt/commit accounting and offset observations.
-2. Check underlying storage availability and inherited persistence contract before assuming a Kafka restart can recover data. No automatic Pod/PVC deletion, volume rebinding, cluster-ID reconstruction or full restart is prescribed here.
-3. Choose a separately approved recovery action for the exact failure category. Restore normal service through supported mechanisms; preserve ambiguous outcomes and do not blindly repeat disruptive actions.
-4. Reconcile acknowledged IDs/checksums against durable processing/commits and retained log offsets. Report missing/ambiguous/expired records distinctly. Observe stability and retain evidence under the environment custody policy.
+1. **Operations establishes impact.** Record time range, business impact, topic/group/schema and remaining retention margin; coordinate a hold on unrelated promotion. Application teams supply sanitized errors, event IDs, ACK/receipt/commit context and offset observations. Never include passwords or bearer tokens.
+2. **Platform supplies service findings.** Correlate infrastructure, Kafka, Registry/database, configuration/source pins, trust and access observations with application evidence. Check storage availability and the inherited persistence dependency before assuming restart can recover data. Do not automatically delete Pods/PVCs, rebind volumes, reconstruct cluster identity, restart the whole service or expand permissions.
+3. **Preserve uncertain outcomes.** Retain partial journal, receipts and offsets. A send failure may follow Kafka acceptance; receipt persistence may precede an uncertain commit. Do not overwrite receipts, reuse completed run directories, reset offsets or commit past unexpected data as an implicit repair.
+4. **Application owners reconcile, coordinated by Operations.** Match intended IDs/hashes and ACK offsets to durable receipts, committed next offsets and retained log offsets. Distinguish missing, duplicate, ambiguous and expired records. Obtain separate authorization for the exact retry, replay or service-recovery action; automated recovery is not implemented by the demo.
+5. **Record the outcome and custody.** Preserve source/image/schema identities, available process/exit information and evidence hashes. Report reconciled progress and remaining uncertainty; check stability through the approved observation path. A green Pod or Healthy Argo Application alone does not prove delivery.
 
-The old sandbox passed one controlled quiescent follower-process restart. It does not prove leader failover, abrupt/full/infrastructure restart, VSAN/ODF media survival, database/Registry restore, uninterrupted client availability or production durability. No recovery driver, evidence sink, fault Job or test runner is part of this clean service repository.
+Six-hour retention is not an archive or a zero-loss guarantee. Account for pre-outage unread age, outage/recovery and catch-up together. RF2/minISR2 with `acks=all` can make writes unavailable when only one replica is in sync; do not lower ISR or weaken acknowledgements as an automatic repair. The no-loss objective and documented three-hour recovery target require explicit failure scope and inherited infrastructure persistence responsibilities. The target alone does not guarantee that already-old unread records survive recovery and catch-up.
 
-## Rollback, backup and retirement
+Existing scoped evidence includes one controlled quiescent follower-process restart. It does not establish leader/full/infrastructure restart, storage-media survival, Registry/database restore or production durability. The bounded application package is an integration demonstration, not an automated fault/recovery service. Detailed recovery, compatibility validation and replay procedures remain open as separate design work.
 
-For a reversible configuration regression, prepare a reviewed revert to the known-good configuration and authorize a narrow manual sync. Evaluate data compatibility and the latest safe rollback point first. Never blindly downgrade Kafka metadata or assume reverting YAML restores expired/deleted events or database state.
+## Change and upgrade
 
-Retained Kafka claims and the database PVC are not independent backups. Before production, establish the inherited infrastructure evidence plus appropriate Registry/PostgreSQL/identity backup-and-restore ownership, references and procedure. An export in the same workspace is not a separate failure-domain backup.
+Applications submit topic/access/quota/retention requests; Platform reviews the exact diff, effective permissions and impact, pins an approved commit and authorizes manual sync through the existing owning Application. Observe resulting readiness. Do not implicitly enable auto-sync, prune, force/replace or a second owner. Named approval contacts and the exact maintenance/change route remain open. Retention, partitions, credentials, storage and metadata/binary changes require explicit consequence and rollback review; Git revert alone cannot reverse every effect.
 
-Retirement and cleanup require an explicit resource inventory, ownership/data-retention decision and separate deletion authorization. The original source preparation left existing resources unchanged. The later approved Phase 1 retired obsolete test Jobs/owned Pods while preserving the service and Argo Applications; its execution record is linked below.
+For future schema changes, Orders proposes the definition and Warehouse reviews consumption impact. An authorized Registry writer publishes approved versions; application owners coordinate schema-reference/code changes. Retain tested v1/hash for the bounded example. Registry BACKWARD compatibility is not business approval or proof of application rollout/replay behavior. Standard serializer migration remains a separate decision.
 
+Keep operator InstallPlans/manual upgrades under explicit approval. Verify installed-version compatibility and support paths before a broker/operator/metadata change. Source versions/digests do not authorize upgrades or downgrades. Air-gap planning must include operator dependencies and related images.
 
-## Historical-resource cleanup
+## Evidence retention backup and retirement
 
-[Phase 1 completed](cleanup-phase1-result.md): 56 inactive Jobs and 22 owned terminal Pods archived and removed. [Phase 2 completed](cleanup-phase2-result.md): both evidence Deployments at zero after archive verification; Services/configuration/credentials and all PVCs/PVs remain. Evidence APIs are unavailable while scaled down. The [remaining cleanup plan](cleanup-plan.md) and original inventory do not authorize further cleanup or data release.
+Retain demo journals and receipts on the existing `kaas-demo/kaas-r2-native-evidence` PVC, with exported copies and hashes in the shared workspace, under the minimum seven-day hold. Expiry grants no deletion authority. Named custodians, access arrangements and longer-term evidence/telemetry retention remain open. Preserve existing locations; no new storage, evidence service or automation is selected.
 
-[Phase 3 completed](cleanup-phase3-result.md): observer Application retired without cascading and both unused AppProjects removed. Observer credentials, all service/evidence dependencies and every PVC/PV retained. Other support/access/storage disposition remains outside this completed scope.
+Retained Kafka claims and the database PVC are not independent backups. Before ongoing production use, establish inherited infrastructure evidence and appropriate Registry/PostgreSQL/identity backup-and-restore ownership and procedures. Workspace exports support the agreed demo custody arrangement; do not treat them as an independently verified failure-domain backup.
 
-[Phase 3B completed](cleanup-phase3b-result.md):two immutable archives created/read back before 47exact ConfigMap removals. All26 heldmaps, service/evidence/credential/storage dependencies retained. Raw archives remain local plus approved namespace custody copies, not Git. [Remaining housekeeping](cleanup-remaining.md) is optional; no automatic follow-on action.
+For reversible configuration regressions, prepare a reviewed revert and obtain authorization for narrow manual sync after checking data compatibility and safe rollback points. Reverting YAML does not restore expired/deleted events or database state, and metadata downgrades must not be assumed safe.
 
-[Phase 3C completed](cleanup-phase3c-result.md): archive verified before two terminal Build Pod removals. Build/image/credential/evidence/storage resources retained; expected orphan ConfigMap metadata effects recorded. Cleanup is complete for current scope. For the next bounded integration/test, use [sandbox readiness](sandbox-readiness.md); no test is authorized by this document.
+Retirement requires an inventory, ownership/data-retention decision and separate deletion authorization. Historical cleanup is not a normal service-use prerequisite or permission for further deletion. Stopped historical evidence endpoints need not be restarted to use the service; any retrieval or restart requires its own authorized scope. Preserve the suspended demo Jobs and existing artifacts. See [sandbox readiness](sandbox-readiness.md) for preparation inputs if a later bounded run is separately requested; neither that document nor this guide authorizes execution.
