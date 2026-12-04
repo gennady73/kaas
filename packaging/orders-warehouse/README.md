@@ -1,3 +1,5 @@
+> **Demo approval package:** [network/storage/offset readiness and exact disabled tenant-A deployment](approval/README.md). Group snapshot Empty/6029=end; narrow route rule prepared. No runtime deployed or tests run.
+
 > **Schema update:** [OrderCreated v1 is published; just-in-time token/CA delivery is prepared](SCHEMA-DELIVERY.md). Runtime deployment/execution remain disabled. No tests or Kafka topic data.
 
 > **December 4 build update:** the image from package `b1ab916` is built, published and content-verified. Both tenant manifests now pin its digest and remain disabled. See [build result](IMAGE-BUILD.md) and [current image record](image-result.json). Original preparation statements below retain their historical scope; no application test/deployment occurred.

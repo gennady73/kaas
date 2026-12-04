@@ -1,0 +1,30 @@
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: kaas-orders-warehouse-route
+  namespace: kaas-demo
+  annotations:
+    kaas.example.com/execution-enabled: 'false'
+    kaas.example.com/observed-at: '2026-12-04T11:29:23.997747+00:00'
+spec:
+  podSelector:
+    matchLabels:
+      kaas.example.com/application: orders-warehouse
+      kaas.example.com/tenant: kaas-sbx-a
+  policyTypes:
+  - Egress
+  egress:
+  - to:
+    - ipBlock:
+        cidr: 18.189.240.145/32
+    - ipBlock:
+        cidr: 3.135.23.56/32
+    - namespaceSelector:
+        matchLabels:
+          kubernetes.io/metadata.name: openshift-ingress
+      podSelector:
+        matchLabels:
+          ingresscontroller.operator.openshift.io/deployment-ingresscontroller: default
+    ports:
+    - protocol: TCP
+      port: 443

@@ -1,0 +1,12 @@
+{
+  "README.md": "651ce31cb849e1aa9657f7aa42e94fae2a94e218879e28a970ed2b2132351cfe",
+  "approval.disabled.json": "02ba20cb283f62b0fe74d8ca1bd50736a851f0efa3d51d81b04d57558e4c440d",
+  "control-plane-readiness.json": "681ec12e920d38b847d100053cae16273a06dc6a43854f938cf69888d96b8d92",
+  "export-log-evidence.py": "9b8adb25702de09434195c7c4a4a993184bbccf52e8f80b6615b36c1be719655",
+  "offset-readiness.json": "4394273ec122f07112aa96c32a4f97414f47333c00b7f57e41b83907efec492c",
+  "preparation-result.json": "70cfc331b7dfb83c67f8ad27c434ef76c61ffdbca2fcdb73f14db9d982478efd",
+  "registry-egress.disabled.yaml": "37aa01424d9a370a1dc6467c90ef68cd35dd7f6ce681b1a987bf9425221b9e67",
+  "registry-route-network.json": "113fc614ffd8d21d489421279e42423eb53ac2e67ed87d4d224c77ea003aafac",
+  "session-closeout.json": "195b8109196a499525839f397efe495ca028bc41ac23fc53cbb933139cfa7d43",
+  "tenant-a.disabled.yaml": "42a677afc3c445b10a12642eb17eaef0e7fa7e01a8ad8977baa8c4a0a94ba66c"
+}

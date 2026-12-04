@@ -1,0 +1,33 @@
+{
+  "status": "READINESS_REUSED_AND_EXACT_DISABLED_DEMO_PROPOSED",
+  "default_tenant": "a",
+  "offset_snapshot": {
+    "state": "Empty",
+    "members": 0,
+    "topic": "kaas-sbx-a-events",
+    "partition": 0,
+    "committed": 6029,
+    "end": 6029,
+    "lag": 0
+  },
+  "network": "Configuration inspected; narrow route443 rule prepared, not applied/probed",
+  "storage": "Existing claim UID/Bound refreshed; historic successful write/free-space receipt reused; no current filesystem mount/access asserted",
+  "runtime_gates_disabled": true,
+  "new_orchestration": "init free-space guard plus bounded post-exit log export wrapper/extractor prepared, not executed or tested",
+  "live_actions": "read-only Kubernetes object reads; two metadata-only Kafka CLI describe calls inside existing broker with memory-only credential input",
+  "kafka_data_fetch_produce_commit_reset": false,
+  "new_pods_jobs_or_cluster_resources": false,
+  "runtime_deployment": false,
+  "tests_run": 0,
+  "credentials_persisted": false,
+  "git_commit_or_push": false,
+  "kaas_demo_changed": false,
+  "lookup_note": "Initial direct Route object-name lookup failed; namespace Route list located admitted API hostname at kaas-c5-registry-app, then resumed without redoing discovery",
+  "remaining_at_approval_start": [
+    "Explicit scope: registration only vs single bounded run",
+    "Recheck volatile destinations/baseline/exclusivity and no competing PVC writer",
+    "Just-in-time tokens/CA delivery",
+    "Approved init permissions/free-space guard; no implicit repair",
+    "Fill private run ID/authority/timestamp/baseline and enable only under run approval"
+  ]
+}

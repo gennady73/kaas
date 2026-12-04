@@ -1,0 +1,253 @@
+{
+  "utc": "2026-12-04T11:29:23.997747+00:00",
+  "namespace": {
+    "metadata": {
+      "name": "kaas-demo",
+      "namespace": null,
+      "uid": "81f97217-b70d-48e3-8ada-94a0a51a52b4",
+      "resourceVersion": "103687"
+    },
+    "security_annotations": {
+      "openshift.io/sa.scc.mcs": "s0:c28,c7",
+      "openshift.io/sa.scc.supplemental-groups": "1000770000/10000",
+      "openshift.io/sa.scc.uid-range": "1000770000/10000"
+    }
+  },
+  "kafka": {
+    "metadata": {
+      "name": "kaas-dev",
+      "namespace": "kaas-kafka",
+      "uid": "7cc0bbf7-2503-4a47-9e07-a694992a9b7d",
+      "resourceVersion": "2230482"
+    },
+    "conditions": [
+      {
+        "lastTransitionTime": "2026-12-03T14:37:40.891441154Z",
+        "status": "True",
+        "type": "Ready"
+      }
+    ]
+  },
+  "pvc": {
+    "metadata": {
+      "name": "kaas-r2-native-evidence",
+      "namespace": "kaas-demo",
+      "uid": "d2cd40eb-6e4b-48d2-a2af-d4b5d10879a2",
+      "resourceVersion": "1057001"
+    },
+    "spec": {
+      "accessModes": [
+        "ReadWriteOnce"
+      ],
+      "resources": {
+        "requests": {
+          "storage": "1Gi"
+        }
+      },
+      "storageClassName": "gp3-csi",
+      "volumeMode": "Filesystem",
+      "volumeName": "pvc-d2cd40eb-6e4b-48d2-a2af-d4b5d10879a2"
+    },
+    "status": {
+      "accessModes": [
+        "ReadWriteOnce"
+      ],
+      "capacity": {
+        "storage": "1Gi"
+      },
+      "phase": "Bound"
+    }
+  },
+  "pv": {
+    "metadata": {
+      "name": "pvc-d2cd40eb-6e4b-48d2-a2af-d4b5d10879a2",
+      "namespace": null,
+      "uid": "3d2161d2-0b91-4d9a-88d9-02f31b645d31",
+      "resourceVersion": "1055528"
+    },
+    "phase": "Bound",
+    "capacity": {
+      "storage": "1Gi"
+    },
+    "access_modes": [
+      "ReadWriteOnce"
+    ],
+    "claim_ref": {
+      "apiVersion": "v1",
+      "kind": "PersistentVolumeClaim",
+      "name": "kaas-r2-native-evidence",
+      "namespace": "kaas-demo",
+      "resourceVersion": "1055497",
+      "uid": "d2cd40eb-6e4b-48d2-a2af-d4b5d10879a2"
+    },
+    "node_affinity": {
+      "required": {
+        "nodeSelectorTerms": [
+          {
+            "matchExpressions": [
+              {
+                "key": "topology.kubernetes.io/zone",
+                "operator": "In",
+                "values": [
+                  "us-east-2b"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "reclaim_policy": "Delete"
+  },
+  "evidence_deployments": [
+    {
+      "metadata": {
+        "name": "kaas-r2-evidence",
+        "namespace": "kaas-demo",
+        "uid": "83db3eda-9250-404b-8283-36762b151c56",
+        "resourceVersion": "2373751"
+      },
+      "replicas": 0,
+      "ready": 0
+    },
+    {
+      "metadata": {
+        "name": "kaas-continuity-collector",
+        "namespace": "kaas-demo",
+        "uid": "03b0e229-7733-4d6f-93c8-dbf234842afb",
+        "resourceVersion": "2373731"
+      },
+      "replicas": 0,
+      "ready": 0
+    }
+  ],
+  "test_namespace_jobs": [],
+  "scope": "Saved read-only control-plane observation; no new refresh or validation during publication. Filesystem access and effective application connectivity were not tested.",
+  "existing_client_network_policy": {
+    "metadata": {
+      "name": "kaas-r2-native-client",
+      "namespace": "kaas-demo",
+      "uid": "c64acb7f-16d7-4381-b41d-2e1f7f7359da",
+      "resourceVersion": "1062328"
+    },
+    "spec": {
+      "egress": [
+        {
+          "ports": [
+            {
+              "port": 53,
+              "protocol": "UDP"
+            },
+            {
+              "port": 53,
+              "protocol": "TCP"
+            },
+            {
+              "port": 5353,
+              "protocol": "UDP"
+            },
+            {
+              "port": 5353,
+              "protocol": "TCP"
+            }
+          ],
+          "to": [
+            {
+              "namespaceSelector": {
+                "matchLabels": {
+                  "kubernetes.io/metadata.name": "openshift-dns"
+                }
+              },
+              "podSelector": {
+                "matchLabels": {
+                  "dns.operator.openshift.io/daemonset-dns": "default"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ports": [
+            {
+              "port": 9093,
+              "protocol": "TCP"
+            }
+          ],
+          "to": [
+            {
+              "namespaceSelector": {
+                "matchLabels": {
+                  "kubernetes.io/metadata.name": "kaas-kafka"
+                }
+              },
+              "podSelector": {
+                "matchLabels": {
+                  "strimzi.io/cluster": "kaas-dev",
+                  "strimzi.io/name": "kaas-dev-kafka"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ports": [
+            {
+              "port": 8443,
+              "protocol": "TCP"
+            }
+          ],
+          "to": [
+            {
+              "namespaceSelector": {
+                "matchLabels": {
+                  "kubernetes.io/metadata.name": "kaas-demo"
+                }
+              },
+              "podSelector": {
+                "matchLabels": {
+                  "kaas.example.com/r2-component": "evidence"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "podSelector": {
+        "matchLabels": {
+          "kaas.example.com/r2-component": "client"
+        }
+      },
+      "policyTypes": [
+        "Ingress",
+        "Egress"
+      ]
+    }
+  },
+  "registry_route": {
+    "metadata": {
+      "name": "kaas-c5-registry-app",
+      "namespace": "kaas-c5-registry",
+      "uid": "8e51379f-f09d-47ca-9bec-fb1d38d70b74",
+      "resourceVersion": "1354240"
+    },
+    "resolved_addresses": [
+      "18.189.240.145",
+      "3.135.23.56"
+    ],
+    "ingress": [
+      {
+        "conditions": [
+          {
+            "lastTransitionTime": "2026-11-29T13:35:18Z",
+            "status": "True",
+            "type": "Admitted"
+          }
+        ],
+        "host": "kaas-c5-registry-api.apps.ocp.rddgh.sandbox3088.opentlc.com",
+        "routerCanonicalHostname": "router-default.apps.ocp.rddgh.sandbox3088.opentlc.com",
+        "routerName": "default",
+        "wildcardPolicy": "None"
+      }
+    ]
+  }
+}

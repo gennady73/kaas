@@ -1,0 +1,92 @@
+{
+  "approval_status": "PREPARED_DISABLED_NOT_APPROVED",
+  "deployment_enabled": false,
+  "execution_enabled": false,
+  "default_tenant": "a",
+  "alternative_b": "not included in this bounded approval",
+  "image_reference": "image-registry.openshift-image-registry.svc:5000/kaas-demo/kaas-orders-warehouse@sha256:634802d8bcaa023c88fca4bcf4f45bbf013b304594475b27dcef60b0a234d83e",
+  "traffic": {
+    "records": 4,
+    "maximum_value_bytes": 16384,
+    "job_deadline_seconds": 295,
+    "cooperative_seconds": 240,
+    "process_hard_seconds": 285
+  },
+  "snapshot_utc": "2026-12-04T11:29:23.997747+00:00",
+  "group_snapshot": {
+    "group": "kaas-sbx-a-events-group",
+    "topic": "kaas-sbx-a-events",
+    "partition": 0,
+    "state": "Empty",
+    "members": 0,
+    "committed_offset": 6029,
+    "log_end_offset": 6029,
+    "lag": 0,
+    "fresh_runtime_config_baseline": "intentionally null until approval/start; refresh immediately before use"
+  },
+  "network": {
+    "proposed_route_only_tcp_port": 443,
+    "destination_lb_cidrs": [
+      "18.189.240.145/32",
+      "3.135.23.56/32"
+    ],
+    "router_selector": {
+      "ingresscontroller.operator.openshift.io/deployment-ingresscontroller": "default"
+    },
+    "policy_applied": false,
+    "runtime_reachability": "not probed; configuration-based readiness only",
+    "activation_condition": "resolve same hostname again immediately; stop if destination set changed, review exact narrow diff"
+  },
+  "storage": {
+    "claim": "kaas-demo/kaas-r2-native-evidence",
+    "pvc_uid": "d2cd40eb-6e4b-48d2-a2af-d4b5d10879a2",
+    "pv_name": "pvc-d2cd40eb-6e4b-48d2-a2af-d4b5d10879a2",
+    "pv_uid": "3d2161d2-0b91-4d9a-88d9-02f31b645d31",
+    "capacity": "1Gi",
+    "bound": true,
+    "subdirectory": "orders-warehouse",
+    "historical_free_bytes": 981590016,
+    "historical_record": "shared docs/reviews/kaas-cleanup-phase1-2026-12-03/sandbox-archive-receipt.json",
+    "filesystem_permissions_and_free_space_now": "not freshly inspected; no mount/Pod authorized; init must fail closed",
+    "namespace_uid_gid": 1000770000,
+    "fsGroup": null,
+    "no_chown_chmod_delete": true,
+    "protected_archive_paths_preserved": true,
+    "new_pvc": false,
+    "evidence_services_replicas": 0
+  },
+  "objects_for_future_approval": [
+    "Narrow TCP443 NetworkPolicy",
+    "Public CA ConfigMap and two short-lived reader-token Secrets through existing disabled helper",
+    "Tenant A arming ConfigMap (false)",
+    "Tenant A runtime ConfigMap (false, baseline/run_id/authority unfilled)",
+    "Tenant A Job (suspended, no -execute)"
+  ],
+  "future_run_changes_require_approval": [
+    "Exclusive use/time/authority and fresh offset baseline",
+    "Fresh just-in-time tokens >=240s remaining",
+    "Run ID in JSON and run-id file identical",
+    "Arming/runtime execution true and -execute argument",
+    "Job unsuspend once, no retry"
+  ],
+  "evidence_export": {
+    "mechanism": "fixed five files base64-framed in Pod logs after client exit; same persistent originals, no exporter Pod",
+    "maximum_file_bytes": 65536,
+    "maximum_log_read_bytes": 524288,
+    "helper": "export-log-evidence.py",
+    "new_wrapper_behavior": "not executed or tested",
+    "no_credentials_in_evidence": true
+  },
+  "current_checks": [
+    "Kafka Ready control-plane observation",
+    "No active Jobs; both evidence deployments zero",
+    "PVC/PV claim identity Bound",
+    "Existing policy supplies DNS and Kafka; Route443 addition prepared",
+    "Read-only group state/offset metadata snapshot, no Fetch/produce/commit/reset"
+  ],
+  "tests_run": 0,
+  "runtime_deployment_performed": false,
+  "kafka_topic_data_sent": 0,
+  "no_registry_or_keycloak_changes": true,
+  "kaas_demo_repo_changed": false
+}

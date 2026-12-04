@@ -1,0 +1,55 @@
+{
+  "service_selector": {
+    "ingresscontroller.operator.openshift.io/deployment-ingresscontroller": "default"
+  },
+  "namespace_labels": {
+    "kubernetes.io/metadata.name": "openshift-ingress",
+    "name": "openshift-ingress",
+    "network.openshift.io/policy-group": "ingress",
+    "olm.operatorgroup.uid/4c693a92-1be9-4c9a-952d-c65872041f77": "",
+    "openshift.io/cluster-monitoring": "true",
+    "pod-security.kubernetes.io/audit": "privileged",
+    "pod-security.kubernetes.io/enforce": "privileged",
+    "pod-security.kubernetes.io/warn": "privileged",
+    "policy-group.network.openshift.io/ingress": ""
+  },
+  "slices": [
+    {
+      "name": "router-default-nld7d",
+      "ports": [
+        {
+          "name": "http",
+          "port": 80,
+          "protocol": "TCP"
+        },
+        {
+          "name": "https",
+          "port": 443,
+          "protocol": "TCP"
+        }
+      ],
+      "endpoints": [
+        {
+          "addresses": [
+            "10.130.0.86"
+          ],
+          "conditions": {
+            "ready": true,
+            "serving": true,
+            "terminating": false
+          }
+        },
+        {
+          "addresses": [
+            "10.129.0.91"
+          ],
+          "conditions": {
+            "ready": true,
+            "serving": true,
+            "terminating": false
+          }
+        }
+      ]
+    }
+  ]
+}

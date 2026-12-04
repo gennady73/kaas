@@ -30,7 +30,7 @@
   },
   "receipt_storage": {
     "pvc": "kaas-demo/kaas-r2-native-evidence",
-    "expected_pvc_uid": null,
+    "expected_pvc_uid": "d2cd40eb-6e4b-48d2-a2af-d4b5d10879a2",
     "subdirectory": "orders-warehouse",
     "new_pvc": false,
     "fsGroup_omitted_to_avoid_recursive_volume_ownership_changes": true,
@@ -46,7 +46,7 @@
   "network": {
     "reuse_existing_client_policy_via_labels": true,
     "kafka_9093_and_dns": "saved policy permits; fresh effective checks needed",
-    "registry_route_443": "unresolved exact approved route path/CIDR; separate disabled template",
+    "registry_route_443": "Exact narrow disabled policy in approval/registry-egress.disabled.yaml; observed LB /32 + ingress router selector; effective connectivity untested",
     "broad_egress": false
   },
   "new_kubernetes_resources_if_later_approved": {
@@ -96,5 +96,6 @@
     "content_id": 3,
     "validity": "FULL",
     "compatibility": "BACKWARD"
-  }
+  },
+  "prepared_approval_package": "approval/README.md"
 }
