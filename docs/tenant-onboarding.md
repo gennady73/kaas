@@ -4,7 +4,9 @@
 
 Start with the [four-role conversation example](customer-journey/conversation-example.md) and the [reviewed Orders/Warehouse onboarding and connection worksheet](customer-journey/orders-warehouse-onboarding-worksheet.md). Its status is **Reviewed for the bounded demonstration; deferred items remain open.**
 
-**The Orders/Warehouse bounded sandbox example is tested and successful:** four events, 1,212 Kafka value bytes, 10 seconds, final lag zero. Two logical application roles share one executable/Pod in `kaas-demo`; Warehouse writes durable JSON receipts. The example reused existing tenant A and did not exercise new tenant onboarding. Both demo Jobs are suspended in the recorded end state; checked-in runtime templates remain disabled. This guide authorizes no new run or environment change.
+**The Orders/Warehouse bounded sandbox example is tested and successful.** The earlier demo reconciled four events, 1,212 Kafka value bytes, in 10 seconds at offsets 6029→6033, with lag zero. The later [role-by-role tenant-A run](demos/orders-warehouse-demo-20261204-1844/README.md), `demo-20261204-1844`, separately reconciled **four events, 1,180 value bytes, 11 seconds and offsets 6033→6037**, with lag zero. Its report shows each role's action and links the journal, four receipts and hashes.
+
+Two logical application roles share one executable/Pod in `kaas-demo`; Warehouse writes durable JSON receipts. Both runs reused existing tenant A and the tested image; neither exercised new tenant onboarding. The later run accepted the image's old `DEMO-a-<n>` order IDs; the newer source-only order-ID change still has not been image-built/run. The two earlier Jobs and the later run's Job are suspended in their recorded end states; checked-in templates remain disabled. This guide authorizes no new run or environment change.
 
 ## 1. Request your stream
 
@@ -64,7 +66,7 @@ The tested source independently fetches exact v1 schema content for each role an
 
 Retain the tested producer settings for the bounded demonstration: `acks=all`, producer idempotence disabled, zero native retries and one application send per event. Errors or ambiguous acknowledgements require reconciliation before a separately authorized retry. These are controlled-demo settings; ongoing buffering, retry and idempotence design remain deferred.
 
-The bounded ceiling is four events totaling at most 16 KiB of Kafka values, within a 295-second Job deadline and maximum 300-second client-test envelope. The successful values were 303 bytes each. This is not the broader up-to-2 MiB original-value envelope described by the sandbox profile. The demo producer has a 65,536-byte client ceiling; it does not exercise that larger envelope. Serialization/envelope overhead and effective client/broker limits must be considered for future size changes.
+The bounded ceiling is four events totaling at most 16 KiB of Kafka values, within a 295-second Job deadline and maximum 300-second client-test envelope. The earlier demo values were 303 bytes each (1,212 total); the later role-by-role run used 295 bytes each (1,180 total). These are separate measured runs, not a changed traffic ceiling. This is not the broader up-to-2 MiB original-value envelope described by the sandbox profile. The demo producer has a 65,536-byte client ceiling; it does not exercise that larger envelope. Serialization/envelope overhead and effective client/broker limits must be considered for future size changes.
 
 ## 5. Consume and process in Warehouse
 
@@ -72,11 +74,15 @@ Retain the single-consumer, single-partition arrangement: exclusive use of an in
 
 Receipts are the demonstration's processing result. A real Warehouse database, automated recovery and exactly-once business processing remain separate designs. Preserve partial receipts, journal and offset evidence after interruption. Application owners reconcile outcomes, coordinated by Operations, before any separately authorized retry/replay. Do not overwrite receipts or reuse completed run directories.
 
+The later run's [journal](demos/orders-warehouse-demo-20261204-1844/journey.jsonl) records schema resolution, four publication intents, broker ACKs, durable stores and explicit commits. An [exported Warehouse receipt](demos/orders-warehouse-demo-20261204-1844/demo-20261204-1844-0.warehouse.json) links its event ID/order ID to offset 6033; committed next offsets advanced through 6037. The [hash manifest](demos/orders-warehouse-demo-20261204-1844/SHA256SUMS) covers the journal and all four receipts. Historical offsets are results, not inputs for another run.
+
 Six-hour retention can expire unread events. Budget pre-existing lag, outage and catch-up together. With RF2/minISR2 and `acks=all`, writes are unavailable when only one replica remains in sync. Neither retention nor offset commits alone guarantee no-loss or exactly-once business processing.
 
 ## 6. Change or get support
 
 Application teams provide sanitized journal, receipts, errors and offset context. Operations combines this with service-health observations and coordinates investigation; Platform supplies relevant configuration, access and infrastructure findings. Include topic/group, event IDs, time range and business impact. Never include passwords or bearer tokens. External alert notifications are not configured; named responders/access and detailed support arrangements remain open.
+
+In the [recorded role-by-role handoff](demos/orders-warehouse-demo-20261204-1844/README.md), Platform verified and replaced only the two expired Registry token Secrets through the delivery helper and reused CAs. The unique new Job ran once and was suspended after reconciliation; the two earlier Jobs' identities/resource versions/suspension were unchanged. Tokens were left to expire. These recorded actions are not authority for another replacement or run, nor a current credential-validity or health claim.
 
 Retain demo journals/receipts on the existing evidence PVC, with exported copies and hashes in the shared workspace, under the minimum seven-day hold. Expiry does not authorize deletion. Named custodians, access arrangements, longer-term retention and telemetry remain open.
 
