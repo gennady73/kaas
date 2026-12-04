@@ -1,66 +1,85 @@
 # User guide: request and use a stream
 
-**For application developers and tenant owners.** This guide explains the developer journey. The example names below are illustrative; no tenant or application is deployed by this document.
+**For application developers and tenant owners.** KaaS supplies governed event streams, scoped access, versioned event definitions and an operating agreement. Kafka carries events; Apicurio Registry stores their definitions; reviewed Git configuration and authorized manual Argo CD sync govern topics and access.
+
+Start with the [four-role conversation example](customer-journey/conversation-example.md) and the [reviewed Orders/Warehouse onboarding and connection worksheet](customer-journey/orders-warehouse-onboarding-worksheet.md). Its status is **Reviewed for the bounded demonstration; deferred items remain open.**
+
+**The Orders/Warehouse bounded sandbox example is tested and successful:** four events, 1,212 Kafka value bytes, 10 seconds, final lag zero. Two logical application roles share one executable/Pod in `kaas-demo`; Warehouse writes durable JSON receipts. The example reused existing tenant A and did not exercise new tenant onboarding. Both demo Jobs are suspended in the recorded end state; checked-in runtime templates remain disabled. This guide authorizes no new run or environment change.
 
 ## 1. Request your stream
 
-Orders wants to publish `OrderCreated` events. Warehouse wants to process them independently. Submit a pull request using `tenants/template/request.yaml.template`. It records topic, ownership/contact, retention, maximum value size, expected volume/activity and schema reference. Unknown timing can remain explicitly unknown during exploratory planning; daily volume is not a peak-rate estimate.
+For a new stream, the application team submits a pull request using the [request template](../tenants/template/request.yaml.template). Record ownership/contact, topic, retention, maximum value size, expected traffic/activity and schema reference. Unknown activity can remain explicit during exploratory planning; daily volume does not establish peak load. Ongoing workload requirements remain open for the bounded Orders/Warehouse example.
 
-The request is reviewed by the platform owner for operational fit. It is not a Kubernetes CRD or an automatically processed portal request. The reviewed implementation uses `KafkaTopic`/`KafkaUser` YAML from the existing `topic.yaml.template` and `user.yaml.template` patterns, placed in your environment's tenant catalog. Only authorized personnel approve and sync Kafka configuration through Argo.
+The responsibilities agreed for this example are:
 
-The deployed tenant examples are `environments/sandbox/tenants/a/` and `b/`, with their existing `kaas-sbx-*` topics and producer/consumer identities. `orders-created`, `orders-producer` and `warehouse-consumer` below are illustrative names for a future application, not newly deployed resources. Production names/access/quotas must be agreed; do not reuse example credentials or identities between teams.
+- **Orders application team — contact to be assigned:** owns `OrderCreated` and producer behavior. **Warehouse application team — contact to be assigned:** reviews changes affecting consumption and owns processing adjustments. Both teams submit application requirements/change requests and protect credentials.
+- **Architect / service owner — contact to be assigned:** owns service scope, operating agreement and service-level decisions.
+- **Platform owner — contact to be assigned:** reviews technical configuration, authorizes manual Argo CD sync and owns network/trust configuration and controlled credential delivery plus authorized renewal/replacement.
+- **Operations — contact to be assigned:** owns routine service observation, first response and incident coordination, involving Platform for service/access issues and application teams for processing issues.
+
+The request is documentation, not a Kubernetes CRD or automated provisioning API. Platform prepares reviewed `KafkaTopic`/`KafkaUser` configuration using the [topic](../tenants/template/topic.yaml.template) and [user](../tenants/template/user.yaml.template) patterns. Only permitted personnel authorize and perform manual synchronization through the existing Argo owner. Role assignments grant no new permissions. Named contacts, support hours, backup, escalation and the exact request/approval route remain open.
+
+The deployed tenant examples are [A](../environments/sandbox/tenants/a/resources.yaml) and [B](../environments/sandbox/tenants/b/resources.yaml). The tested example uses `kaas-sbx-a-events`, group `kaas-sbx-a-events-group` and separate `kaas-sbx-a-producer` / `kaas-sbx-a-consumer` identities. Warehouse belongs to A in this example; B is a separate alternative. New application names, access and quotas require review; do not share example credentials between teams.
 
 ## 2. Agree what the event means
 
-Orders' producer owner and Warehouse's consumer owner agree fields, meanings, identifiers and compatible evolution with the accountable application/domain owner. Architecture/data governance joins standards review; operations reviews service limits and access rather than inventing business fields.
+Orders owns `OrderCreated`; Warehouse review is required for changes affecting consumption. The agreed meaning is: **Orders has successfully saved a new order and accepted it for further processing.** This does not assert payment completion, stock reservation or shipment readiness. Operations runs the service; application owners decide business meaning.
 
-The illustrative Avro definition is `examples/orders-warehouse/order-created-v1.avsc`. Agree the real schema, Registry group/artifact/version and compatibility rule, then publish it through an authorized Registry writer. Schema versioning lets producers and consumers evolve without silently breaking each other. A Registry login and an existing schema are separate from Kafka access.
+The [tested Avro definition](../examples/orders-warehouse/order-created-v1.avsc) has three string fields:
 
-Keycloak/OIDC supplies Registry roles. Kafka permissions come from the separately provisioned SCRAM user and Kafka ACLs. Having a Registry writer role does not permit Kafka publication.
+| Field | Agreed meaning |
+|---|---|
+| `eventId` | Unique per business event; preserve across retries, redelivery and replay. The bounded demo retains run-ID plus sequence generation with unique run IDs. Ongoing ID generation is deferred. |
+| `orderId` | Identifies the order; different events for one order share its order ID and have distinct event IDs. The demo retains synthetic order identifiers. |
+| `occurredAt` | Time Orders successfully saved and accepted the order, in RFC3339 UTC; preserve across retries/replay. Publication and consumption times are separate. |
+
+Preserve the original event when a later correction/cancellation occurs. Express that later transition as a separate event with a new event ID, the same order ID and its own transition time. These are agreed principles; correction/cancellation event types, schemas, linkage and Warehouse compensation are not implemented by the tested example.
+
+Retain Registry group `orders-warehouse-sandbox`, artifact `order-created`, version `1`, its pinned content hash and artifact-only FULL validity/BACKWARD compatibility rules. The worksheet gives the exact hash. Orders proposes future changes; Warehouse reviews consumption impact; an authorized Registry writer publishes approved versions. Application owners coordinate schema-reference/code changes. Detailed rollout, compatibility validation and replay procedures remain open.
+
+Keycloak/OIDC supplies Registry identity/roles. Kafka uses separate SCRAM identities and topic/group ACLs. Registry access grants no Kafka permissions; Registry rules do not automatically inspect Kafka values.
 
 ## 3. Receive your connection package
 
-After approved provisioning, the platform owner delivers an environment-specific connection document/configuration plus secure credential references:
+Platform supplies a reviewed connection document/configuration and secure credential references. This is a manual handoff, not an automatically generated download.
 
-| Item | What you receive |
+| Item | Tested sandbox reference |
 |---|---|
-| Kafka endpoint | Bootstrap DNS name/port reachable from your application network |
-| Transport and trust | `SASL_SSL`, SCRAM-SHA-512, approved public CA and hostname-verification requirements |
-| Identity | Your application username and the approved way to retrieve/mount its password; never a password in Git |
-| Stream | Exact topic name and permitted producer/consumer operations |
-| Consumer group | Assigned group, e.g. `warehouse-orders`; group ACLs must match |
-| Schema | Registry API URL, group/artifact/version, format/compatibility policy and independent Registry access method |
-| Limits and support | Retention, maximum value/batch/request sizes, rates/quotas, retry/timeout guidance and support owner |
+| Placement and endpoint | Both roles in one Pod in `kaas-demo`; `kaas-dev-kafka-bootstrap.kaas-kafka.svc:9093` |
+| Kafka security | `SASL_SSL`, SCRAM-SHA-512, supplied CA, certificate and hostname verification enabled |
+| Topic and group | `kaas-sbx-a-events` / `kaas-sbx-a-events-group` |
+| Credentials | Separate producer/consumer usernames and mounted password references; never secret values in Git |
+| Schema access | Registry HTTPS API, exact group/artifact/version/hash and separate short-lived token files |
+| Limits and support | Six-hour retention, one partition, RF2/minISR2, existing ACLs/quotas and the bounded demo envelope; role responsibilities above |
 
-This package is a reviewed handoff, not an automatically generated download in the current implementation. The operator-generated SCRAM Secret initially lives in the Kafka namespace; an approved owner must deliver the credential to your namespace or external credential system. You do not need Kafka/OpenShift administrator access.
+The [worksheet connection section](customer-journey/orders-warehouse-onboarding-worksheet.md#4-connection-and-credential-handoff) gives exact endpoint, Secret/ConfigMap and mounted-file references. Use the [disabled runtime template](../packaging/orders-warehouse/tenant-a.disabled.yaml) to inspect explicit Kafka and Registry trust paths; it does not enable execution.
 
-A client properties file may look like this; syntax for credentials/CA differs by client library:
+Platform owns reachability, policy, certificate/trust configuration and controlled credential delivery. Application teams use supplied references, protect credentials and report failures; Operations coordinates investigation with Platform. Named custodians, access arrangements and rotation/revocation procedures remain open. The demo used just-in-time Registry tokens, with an observed 300-second lifetime and no automatic refresh loop. Separate token files used the same reader identity; they do not establish tenant-isolated Registry identities. Existing Secret names do not prove token validity.
 
-```properties
-bootstrap.servers=<platform-supplied-bootstrap-host>:9093
-security.protocol=SASL_SSL
-sasl.mechanism=SCRAM-SHA-512
-ssl.endpoint.identification.algorithm=https
-acks=all
-enable.idempotence=true
-```
-
-Set CA/truststore and username/password using your library's supported secret-backed configuration. Never disable certificate verification or commit credentials. Internal service DNS only works where reachable; outside-cluster access needs a separately configured listener, advertised broker addresses, DNS/routing/firewall and trust contract. It is in service scope but not supplied by this internal-only example.
+Retain the existing approved network paths for the bounded example. Outside-cluster access and ongoing placement are separate decisions; the internal Kafka address is not an external endpoint. Keep certificate and hostname verification enabled. You do not need Kafka/OpenShift administrator access to use an approved client connection.
 
 ## 4. Publish Orders events
 
-Integrate a Registry-aware Avro serializer and use the agreed artifact/version/wire format. Publish to the assigned topic and handle ACKs and ambiguous failures correctly. Retain stable business event IDs and make retries safe. Git, Argo and Registry do not carry the event data; the application sends it directly to Kafka.
+The tested source independently fetches exact v1 schema content for each role and verifies its hash. It serializes Avro into **`kaas-avro-envelope-v1`**, a JSON envelope containing the schema reference/hash and base64 Avro payload. The whole envelope is the Kafka value. This is the agreed demo format, not native Apicurio or Confluent serializer framing; standard serializer migration is a separate decision. Git and Registry do not carry the event data; clients send it directly to Kafka.
 
-The selected sandbox-derived envelope is up to 2MiB original values, with a 3MiB protocol ceiling and separately configured client/fetch limits. Serialization, keys/headers and compression affect the actual batch size. Request a different envelope before sending larger values. The target's 10M scenario is not qualified by this example; no claim-check service is included.
+Retain the tested producer settings for the bounded demonstration: `acks=all`, producer idempotence disabled, zero native retries and one application send per event. Errors or ambiguous acknowledgements require reconciliation before a separately authorized retry. These are controlled-demo settings; ongoing buffering, retry and idempotence design remain deferred.
+
+The bounded ceiling is four events totaling at most 16 KiB of Kafka values, within a 295-second Job deadline and maximum 300-second client-test envelope. The successful values were 303 bytes each. This is not the broader up-to-2 MiB original-value envelope described by the sandbox profile. The demo producer has a 65,536-byte client ceiling; it does not exercise that larger envelope. Serialization/envelope overhead and effective client/broker limits must be considered for future size changes.
 
 ## 5. Consume and process in Warehouse
 
-Use the assigned consumer identity/group and matching deserializer/schema references. Process durably before advancing committed offsets. Make downstream effects idempotent so replay after failure is safe; do not describe offset commits alone as exactly-once business processing.
+Retain the single-consumer, single-partition arrangement: exclusive use of an inactive, caught-up group and manual assignment to partition 0. Auto-commit and automatic offset storage are disabled. Warehouse verifies the envelope, decodes the event, writes and syncs a durable JSON receipt, then explicitly commits the next offset. Unexpected data stops processing. Ongoing partitioning, subscriptions, rebalances and scaling remain deferred.
 
-Monitor lag and errors. Six-hour retention means unread events can expire. Budget existing lag, outage and catch-up together; ask operations for help before the remaining retention margin is exhausted.
+Receipts are the demonstration's processing result. A real Warehouse database, automated recovery and exactly-once business processing remain separate designs. Preserve partial receipts, journal and offset evidence after interruption. Application owners reconcile outcomes, coordinated by Operations, before any separately authorized retry/replay. Do not overwrite receipts or reuse completed run directories.
+
+Six-hour retention can expire unread events. Budget pre-existing lag, outage and catch-up together. With RF2/minISR2 and `acks=all`, writes are unavailable when only one replica remains in sync. Neither retention nor offset commits alone guarantee no-loss or exactly-once business processing.
 
 ## 6. Change or get support
 
-For topic/access/quota/retention changes, submit a reviewed Git change. For schema changes, agree compatibility with affected producers/consumers and publish an authorized version. For incidents, provide application ID, topic/group, time range, sanitized error and lag/ACK/offset context to the named platform responder. Never send passwords or bearer tokens.
+Application teams provide sanitized journal, receipts, errors and offset context. Operations combines this with service-health observations and coordinates investigation; Platform supplies relevant configuration, access and infrastructure findings. Include topic/group, event IDs, time range and business impact. Never include passwords or bearer tokens. External alert notifications are not configured; named responders/access and detailed support arrangements remain open.
 
-The [operating contract](operating-contract.md) defines the responsibilities. The [Orders/Warehouse candidate](../examples/orders-warehouse/README.md) provides schema-aware application source with disabled configurations. It is not deployed or behaviorally tested and is not a self-service portal.
+Retain demo journals/receipts on the existing evidence PVC, with exported copies and hashes in the shared workspace, under the minimum seven-day hold. Expiry does not authorize deletion. Named custodians, access arrangements, longer-term retention and telemetry remain open.
+
+For topic/access/quota/retention changes, application teams submit reviewed Git requests and Platform authorizes manual sync through the existing owner. Keep this bounded example pinned to tested schema v1/hash; handle future schema changes through the ownership/review process above. No automatic retry, replay, credential replacement, resource change or new run is authorized by this guide.
+
+The [operating contract](operating-contract.md) and [reviewed worksheet](customer-journey/orders-warehouse-onboarding-worksheet.md) provide the responsibility and deferred-item record. The [tested Orders/Warehouse example](../examples/orders-warehouse/README.md) provides source and disabled configurations. Its successful demonstration establishes the recorded bounded integration result; ongoing workload, production capacity and broader recovery remain separate work.
