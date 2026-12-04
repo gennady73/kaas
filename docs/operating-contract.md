@@ -1,8 +1,10 @@
 # Operating contract
 
-This contract records the responsibilities and service boundaries agreed in the [Orders/Warehouse worksheet](customer-journey/orders-warehouse-onboarding-worksheet.md), version 0.13: **Reviewed for the bounded demonstration; deferred items remain open.** The [conversation example](customer-journey/conversation-example.md) shows the handoffs; the [user guide](tenant-onboarding.md) and [operations guide](operations.md) explain application use and incident handling.
+This contract records the responsibilities and service boundaries agreed in the [Orders/Warehouse worksheet](customer-journey/orders-warehouse-onboarding-worksheet.md), version 0.14: **Reviewed for the bounded demonstration; deferred items remain open.** The [conversation example](customer-journey/conversation-example.md) shows the handoffs; the [user guide](tenant-onboarding.md) and [operations guide](operations.md) explain application use and incident handling.
 
-The scope is the tested bounded demonstration on the existing sandbox, reusing tenant A. Four events, totaling 1,212 Kafka value bytes, were published, decoded, stored as durable receipts and committed in 10 seconds, with final lag zero. Orders and Warehouse are two logical roles in one executable/Pod. This agreement does not establish ongoing application capacity, a production SLA or qualification of another environment. Both demo Jobs are suspended in the recorded end state and shipped templates remain disabled; no fresh live-state observation is asserted.
+The scope is the tested bounded demonstration on the existing sandbox, reusing tenant A. The earlier demo reconciled four events, 1,212 Kafka value bytes, in 10 seconds at offsets 6029→6033, with lag zero. The later [role-by-role tenant-A run](demos/orders-warehouse-demo-20261204-1844/README.md), `demo-20261204-1844`, separately reconciled **four events, 1,180 value bytes, 11 seconds and offsets 6033→6037**, with lag zero. Orders and Warehouse are two logical roles in one executable/Pod, using durable JSON receipts.
+
+This agreement does not establish ongoing application capacity, a production SLA or qualification of another environment. The two earlier Jobs and later role-by-role Job are suspended in their recorded end states; shipped templates remain disabled. No fresh live-state observation is asserted. Both successful runs reused the tested image and its old `DEMO-a-<n>` order IDs; the newer run-specific order-ID source still has not been image-built/run.
 
 ## Accountable roles
 
@@ -31,6 +33,16 @@ All roles have contacts to be assigned. Named custodians, access arrangements, s
 | Monitoring and evidence | Applications provide sanitized journal/receipts/errors/offsets; Operations joins these with service health. Retain receipts/journals on the existing evidence PVC and exported copies/hashes in the shared workspace under the minimum seven-day hold. | Broker gauges alone do not prove business completion. External alert notifications are not configured. Named custodians/access, longer-term telemetry/retention and workload-based thresholds remain open. Hold expiry grants no deletion authority. |
 
 Existing sandbox quota fields include producer 64 KiB/s and consumer 256 KiB/s rates at broker/principal scope; they are not tenant-global throughput guarantees. Serialized envelope/batch overhead, effective client/broker limits and quota windows matter for any later size/rate change. The worksheet records the exact configuration references.
+
+## Recorded role-by-role result and evidence
+
+The [run report](demos/orders-warehouse-demo-20261204-1844/README.md) records the roles acting under separate one-run authority: Platform checked readiness and replaced only the two verified-expired Registry token Secrets through the delivery helper, reusing CAs; developers checked schema/topic/group/mounted references and unique runtime inputs; Operations started the new Job once. Orders published with `acks=all`; Warehouse decoded, synced receipts and explicitly committed. Reconciliation matched four ACKs, receipts and commits, with final group Empty/members zero/end=commit 6037/lag zero and no missing, duplicate or unresolved records. Platform then suspended only the new Job; the two earlier Jobs retained their identities, resource versions and suspended state. Tokens were left to expire.
+
+The [journal](demos/orders-warehouse-demo-20261204-1844/journey.jsonl), [example receipt](demos/orders-warehouse-demo-20261204-1844/demo-20261204-1844-0.warehouse.json), remaining receipts in the [evidence folder](demos/orders-warehouse-demo-20261204-1844/) and [SHA256SUMS](demos/orders-warehouse-demo-20261204-1844/SHA256SUMS) provide the exported record-level evidence. Keep this result distinct from the earlier demo; historical offsets are outcomes, not another run's baseline. The source/image/schema references and exact run resources are recorded in the report.
+
+Evidence originals remain on the existing PVC under `/orders-warehouse/demo-20261204-1844`, with committed exports/hashes and a shared-workspace copy under the agreed minimum seven-day hold. Export used bounded Pod-log frames emitted from synced files; no independent post-exit PVC remount/readback was performed. Hold expiry grants no deletion authority. Named custody/access and longer-term retention remain open.
+
+The run reused existing tenant/schema/configuration and did not exercise new tenant onboarding, schema evolution, fault recovery or a real Warehouse database. No Kafka/topic/user/ACL/quota, Argo, Keycloak or Registry configuration change, offset reset or image rebuild occurred. The token replacement and unique runtime creation/start/suspension were expressly authorized for that run; the report and this contract grant no authority to repeat them.
 
 ## Retention durability and recovery
 
