@@ -1,0 +1,8 @@
+{
+  "user_approved_this_execution": true,
+  "approved_source_commit": "4d803b80120b722ed78e9eeee7aef781a1f53c16",
+  "scope": "One byte-pinned immutable archive creation/readback before two exact terminal Build Pod removals; preserve Builds/images/credentials/evidence/storage; no tests/stops/notifications",
+  "published_disabled_controls_unchanged": true,
+  "maximum_CREATEs": 1,
+  "maximum_DELETEs": 2
+}

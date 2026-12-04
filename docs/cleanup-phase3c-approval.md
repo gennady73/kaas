@@ -1,4 +1,6 @@
-# Phase 3C — disabled terminal Build Pod proposal
+# Phase 3C — historical disabled preparation
+
+**Execution update:** the owner subsequently approved 4d803b8. The exact archive-and-two-Pod scope completed December 4; see the [Phase 3C result](cleanup-phase3c-result.md). Text below describes preparation history; it is not authority to repeat cleanup. The original disabled controls remain unchanged.
 
 **Prepared for review; execution and deletion disabled, approval null.** Proposed scope remains one immutable namespace evidence archive, verified before removing exactly two terminal Build Pods. All 56 support objects, eight Builds, seven BuildConfigs and seven ImageStreams/tags/images remain protected, along with KaaS, credentials, required evidence and all PVCs/PVs.
 

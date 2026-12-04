@@ -1,0 +1,116 @@
+{
+  "cause": "Approved Pod DELETE with Orphan propagation preserves dependent ConfigMaps by detaching only references to the deleted Pod UIDs",
+  "objects": [
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r304-runner-20261201-2-sys-config",
+      "uid": "fb31bd90-3e67-48cb-81ed-662f29358708",
+      "removed_ownerReferences": [
+        {
+          "apiVersion": "v1",
+          "kind": "Pod",
+          "name": "kaas-r304-runner-20261201-2-build",
+          "uid": "8af888a8-2383-400b-a19f-3ee3383d0ed5"
+        }
+      ],
+      "current_ownerReferences": [],
+      "resourceVersion_before": "1791888",
+      "resourceVersion_after": "2415647",
+      "only_UID_owned_orphan_reference_detachment": true,
+      "content_and_other_metadata_unchanged": true
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r304-runner-20261201-2-global-ca",
+      "uid": "afa40411-0efb-437f-b189-4745ee331763",
+      "removed_ownerReferences": [
+        {
+          "apiVersion": "v1",
+          "kind": "Pod",
+          "name": "kaas-r304-runner-20261201-2-build",
+          "uid": "8af888a8-2383-400b-a19f-3ee3383d0ed5"
+        }
+      ],
+      "current_ownerReferences": [],
+      "resourceVersion_before": "1791889",
+      "resourceVersion_after": "2415646",
+      "only_UID_owned_orphan_reference_detachment": true,
+      "content_and_other_metadata_unchanged": true
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r304-runner-20261201-1-sys-config",
+      "uid": "6ba7a4d8-737a-47fc-a807-4f895eff97f4",
+      "removed_ownerReferences": [
+        {
+          "apiVersion": "v1",
+          "kind": "Pod",
+          "name": "kaas-r304-runner-20261201-1-build",
+          "uid": "80795d73-9b30-4ed0-9de4-af9ab47eee64"
+        }
+      ],
+      "current_ownerReferences": [],
+      "resourceVersion_before": "1791009",
+      "resourceVersion_after": "2415604",
+      "only_UID_owned_orphan_reference_detachment": true,
+      "content_and_other_metadata_unchanged": true
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r304-runner-20261201-1-global-ca",
+      "uid": "e234dd1e-15d6-4ca2-9a25-4d82c5232fdd",
+      "removed_ownerReferences": [
+        {
+          "apiVersion": "v1",
+          "kind": "Pod",
+          "name": "kaas-r304-runner-20261201-1-build",
+          "uid": "80795d73-9b30-4ed0-9de4-af9ab47eee64"
+        }
+      ],
+      "current_ownerReferences": [],
+      "resourceVersion_before": "1791010",
+      "resourceVersion_after": "2415605",
+      "only_UID_owned_orphan_reference_detachment": true,
+      "content_and_other_metadata_unchanged": true
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r304-runner-20261201-1-ca",
+      "uid": "f30fc337-816e-4e62-93b2-d87801a156b0",
+      "removed_ownerReferences": [
+        {
+          "apiVersion": "v1",
+          "kind": "Pod",
+          "name": "kaas-r304-runner-20261201-1-build",
+          "uid": "80795d73-9b30-4ed0-9de4-af9ab47eee64"
+        }
+      ],
+      "current_ownerReferences": [],
+      "resourceVersion_before": "1791007",
+      "resourceVersion_after": "2415606",
+      "only_UID_owned_orphan_reference_detachment": true,
+      "content_and_other_metadata_unchanged": true
+    },
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-r304-runner-20261201-2-ca",
+      "uid": "464230f1-3b02-4450-a374-f70d75dcf1a1",
+      "removed_ownerReferences": [
+        {
+          "apiVersion": "v1",
+          "kind": "Pod",
+          "name": "kaas-r304-runner-20261201-2-build",
+          "uid": "8af888a8-2383-400b-a19f-3ee3383d0ed5"
+        }
+      ],
+      "current_ownerReferences": [],
+      "resourceVersion_before": "1791886",
+      "resourceVersion_after": "2415648",
+      "only_UID_owned_orphan_reference_detachment": true,
+      "content_and_other_metadata_unchanged": true
+    }
+  ],
+  "controller_effect_not_extra_executor_patch": true,
+  "no_content_trust_or_credential_values_changed": true,
+  "no_restore_of_dangling_ownerRefs": true
+}

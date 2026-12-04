@@ -1,0 +1,7 @@
+{
+  "pre_mutation_only": true,
+  "one_read_only_subprocess_timeout": "One bounded fresh snapshot completed; no create/delete began before readiness passed",
+  "known_platform_credential_renewal": "32 ServiceAccount-owned dockercfg Secrets renewed by named OpenShift controller before execution; UIDs stable, no Secret values read; fresh pre-execution baseline used",
+  "local_metadata_helper_KeyError": "Temporary variable shadowing during read-only review was corrected; no cluster/product change or tests",
+  "all_unknown_drift_guards_retained": true
+}

@@ -40,4 +40,4 @@ Retirement and cleanup require an explicit resource inventory, ownership/data-re
 
 [Phase 3B completed](cleanup-phase3b-result.md):two immutable archives created/read back before 47exact ConfigMap removals. All26 heldmaps, service/evidence/credential/storage dependencies retained. Raw archives remain local plus approved namespace custody copies, not Git. [Remaining housekeeping](cleanup-remaining.md) is optional; no automatic follow-on action.
 
-[Phase 3C](cleanup-phase3c-approval.md) remains disabled pending exact owner approval; its log-evidence disposition is complete without a waiver. No test, build, image pruning, credential/storage change or Pod recreation is authorized.
+[Phase 3C completed](cleanup-phase3c-result.md): archive verified before two terminal Build Pod removals. Build/image/credential/evidence/storage resources retained; expected orphan ConfigMap metadata effects recorded. Cleanup is complete for current scope. For the next bounded integration/test, use [sandbox readiness](sandbox-readiness.md); no test is authorized by this document.

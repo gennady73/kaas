@@ -1,0 +1,44 @@
+[
+  {
+    "utc": "2026-12-04T08:05:58.103106+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/pods/kaas-r304-runner-20261201-1-build",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "80795d73-9b30-4ed0-9de4-af9ab47eee64",
+        "resourceVersion": "1900587"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "terminal_phase": "Failed",
+    "parent_Build_UID_preserved": "f5b30919-3bd6-4c9f-84d2-100d137bec37",
+    "archive_verified_before_this_DELETE": true,
+    "no_force_or_grace_override": true,
+    "http_status": 200,
+    "response_uid": "80795d73-9b30-4ed0-9de4-af9ab47eee64",
+    "absence_verified_utc": "2026-12-04T08:05:59.540977+00:00"
+  },
+  {
+    "utc": "2026-12-04T08:06:03.444671+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/pods/kaas-r304-runner-20261201-2-build",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "8af888a8-2383-400b-a19f-3ee3383d0ed5",
+        "resourceVersion": "1900590"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "terminal_phase": "Succeeded",
+    "parent_Build_UID_preserved": "9767166d-cd75-4764-b077-89fb8978db50",
+    "archive_verified_before_this_DELETE": true,
+    "no_force_or_grace_override": true,
+    "http_status": 200,
+    "response_uid": "8af888a8-2383-400b-a19f-3ee3383d0ed5",
+    "absence_verified_utc": "2026-12-04T08:06:04.832193+00:00"
+  }
+]

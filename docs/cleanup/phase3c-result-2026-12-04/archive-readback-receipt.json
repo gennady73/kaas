@@ -1,0 +1,19 @@
+{
+  "namespace": "kaas-demo",
+  "name": "kaas-build-pod-archive-20261204-5c95ceac",
+  "uid": "af483d6c-d8a7-44fe-a42c-9bdb8e90f854",
+  "resourceVersion": "2415581",
+  "http_status": 201,
+  "creationTimestamp": "2026-12-04T08:05:53Z",
+  "readback_verified_utc": "2026-12-04T08:05:53.885127+00:00",
+  "archive_sha256": "5c95ceac6e6124b3cf9c257272670d7f518487445c3c22e204c8675b61a24386",
+  "compressed_bytes": 8947,
+  "objects_and_payload_decompressed_identical": true,
+  "immutable": true,
+  "no_owner_finalizer_GitOps_tracking": true,
+  "retain_until_at_least_utc": "2026-12-11T09:05:52.453662+00:00",
+  "no_automatic_expiry": true,
+  "workspace_archive": "docs/reviews/c8-3c-log-disposition-2026-12-04/private-evidence/archive.json.gz",
+  "original_init_logs_not_recovered": true,
+  "approved_scope_disposition_retained": true
+}

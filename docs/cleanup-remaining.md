@@ -1,27 +1,21 @@
-# Remaining cleanup — December 4, 2026
+# Cleanup disposition — December 4, 2026
 
-**Phases 1, 2, 3 and 3B are complete. Cleanup can stop here; KaaS is already usable.** No mandatory cleanup step remains before using the service. This document summarizes saved results, not a new runtime observation.
+**Phases 1, 2, 3, 3B and 3C are complete. Cleanup can end.** The scoped service is ready for sandbox development and bounded test planning; see [readiness and limits](sandbox-readiness.md). Saved closeout is not a new live-health query.
 
-| Item | Current disposition | What would be needed if requested |
-|---|---|---|
-| Test Jobs/terminal Pods | Phase 1complete:56 Jobs / 22 owned Pods retired after archival | No repeat |
-| Evidence compute | Phase2complete:both Deployments zero, data/restore dependencies retained | No further action while retrieval/custody is needed |
-| Test Argo registration/projects | Phase 3complete:one Application / two unused AppProjects retired | No repeat; keep ten required Applications |
-| Run-input ConfigMaps | Phase 3Bcomplete:47 originals replaced by two verified immutable namespace archives,26 heldmaps unchanged | Preserve archives and26 heldmaps; no repeat |
-| Other test support | Retained; no unused/removal verdict | Optional object-specific dependency review of selected SAs/RBAC/policies; preserve credentials/default/shared/evidence-restore dependencies |
-| Build/image history and two Build-owned Pods | Retained | Optional separate log/image/rollback-reference review before proposing removal; no image pruning authorized |
-| Legacy smoke topics/user and observer account | Intentionally retained | Any later topic removal or credential revocation needs an explicit data/access decision; not pending under current preservation scope |
-| Evidence Services/configuration/recording-rule support | Intentionally retained with restoration dependencies | Optional final-retirement decision only after custody/access/dependency review |
-| All PVCs/PVs and archives | Protected; storage release excluded | Keep. No automatic deletion at retention expiry; no destruction approval is being requested |
+| Group | Final current disposition |
+|---|---|
+| Old test Jobs / owned terminal Pods | Phase 1 retired 56 Jobs and 22 Pods after archival; no repeat |
+| Evidence compute | Phase 2 set two Deployments to zero; Services/configuration/credentials/PVCs retained for authorized retrieval/restoration |
+| Test Argo registrations | Phase 3 retired one Application and two unused AppProjects; ten required Applications retained |
+| Run ConfigMaps | Phase 3B retired 47 originals after two namespace archive readbacks; 26 held maps retained |
+| Two terminal Build Pods | Phase 3C archived required evidence then retired both; parent Builds and images retained; one more custody archive, total 29 support ConfigMaps |
+| 56 support objects | Reviewed and intentionally retained to preserve authentication, authorization, network/default/shared and restoration/build dependencies |
+| Build/image history | Eight Builds, seven BuildConfigs and seven ImageStreams retained; no image/tag/registry pruning or history deletion proposed |
+| Topics/accounts/credentials | Intentionally retained; no further data/access disposition requested |
+| All PVCs/PVs/archives | Protected; no storage release or automatic expiry/deletion |
 
-Remaining optional housekeeping has two practical groups: **support-resource review** and **build/image-history review**. Evidence-component final retirement and legacy data/access disposition are later owner choices, not service-launch blockers. The original plan's Phase4storage-release option remains excluded by current preservation instructions.
+No mandatory or currently approved cleanup item remains. Further evidence-component retirement, account/topic changes or storage destruction would require a new explicit reason and separately scoped authorization; they are not implied next phases. No need to delete every historical object before using or presenting KaaS.
 
-Phase 3B archive minimum holds are December 11 08:15:47/50 UTC (10:15:47/50 Israel), with no automatic expiry/deletion. Old Phase 1 minimum hold December 10 18:07:54 Israel remains for that archive. Later hold dates take precedence where applicable. Workspace copies stay local; namespace custody copies stay retained; no raw archive bytes belong in Git.
+Custody minimums remain independent: Phase 1 December 10 at 16:07:54 UTC; Phase 3B December 11 at 08:15:47/50 UTC; Phase 3C December 11 at 09:05:52 UTC. These dates do not authorize deletion. Later applicable holds prevail; workspace and namespace/PVC custody copies remain protected.
 
-Ten required Argo Applications,26 clean service objects and generated dependencies, Kafka/Registry/Keycloak/monitoring, credentials/trust and all storage remain protected. Production/full SRS acceptance, target infrastructure and application integration are separate scopes, not cleanup phases reopened by this document. C0 stays coordination-only; no specialist/chat/task/test/notification is dispatched.
-
-See [completed Phase 3B](cleanup-phase3b-result.md), [completed Phase 3](cleanup-phase3-result.md) and [overall cleanup plan](cleanup-plan.md).
-
-## Latest optional review
-
-Phase 3C now proposes only two terminal Build Pods; all 56 support objects and 8/7/7 Build/BuildConfig/ImageStream histories are retained. The package remains disabled pending exact owner cleanup approval; C8-3C-LOG-01 is closed by offline not-required disposition, as detailed in the [proposal](cleanup-phase3c-approval.md). No additional mandatory cleanup phase is introduced.
+C0 remains coordination-only. No specialist/chat reactivation, test, resource change or notification is dispatched by this document. For product work, choose one tenant onboarding/integration or bounded acceptance case; [user guide](tenant-onboarding.md).
