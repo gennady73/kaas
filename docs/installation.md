@@ -2,9 +2,11 @@
 
 The customer starting point is an existing KaaS service, not a fresh installation. Start with the [customer journey](customer-journey/conversation-example.md), [reviewed onboarding and connection worksheet](customer-journey/orders-warehouse-onboarding-worksheet.md) and [user guide](tenant-onboarding.md). The worksheet is **Reviewed for the bounded demonstration; deferred items remain open.** Reuse the current namespaces, operators, identity provider, storage, GitOps owners and service resources.
 
-The bounded Orders/Warehouse demonstration reused tenant A and successfully processed four events, totaling 1,212 Kafka value bytes, in 10 seconds with final lag zero. Two logical roles share one executable/Pod; Warehouse stores durable JSON receipts. It did not demonstrate new tenant provisioning, ongoing capacity or a production deployment. The current source additionally includes the run ID in order IDs; that change compiled offline but is not included in the recorded successful image and has not been run.
+The earlier bounded Orders/Warehouse demo reused tenant A and reconciled four events, 1,212 Kafka value bytes, in 10 seconds at offsets 6029→6033, with lag zero. The later [role-by-role tenant-A run](demos/orders-warehouse-demo-20261204-1844/README.md), `demo-20261204-1844`, separately reconciled **four events, 1,180 value bytes, 11 seconds and offsets 6033→6037**, with lag zero. Two logical roles share one executable/Pod; Warehouse stores durable JSON receipts. Neither run demonstrated new tenant provisioning, ongoing capacity or a production deployment.
 
-Both demo Jobs are suspended in the recorded end state and runtime templates remain disabled. This guide provides reviewed procedures and repository references; it authorizes no install, sync, credential operation or new run. Saved observations below are not fresh health checks.
+Both runs reused the tested image and its accepted `DEMO-a-<n>` order IDs. The current source additionally includes the run ID in order IDs; that change compiled offline but is not included in the tested image and still has not been run.
+
+The two earlier Jobs and later role-by-role Job are suspended in their recorded end states; runtime templates remain disabled. This guide provides reviewed procedures and repository references; it authorizes no install, sync, credential operation or new run. Saved observations below are not fresh health checks.
 
 ## Responsibilities before configuration
 
@@ -44,6 +46,16 @@ Platform supplies exact endpoints, topic/group, independent producer/consumer cr
 Retain the bounded example’s one-Pod placement in `kaas-demo`, internal Kafka TLS/SCRAM and Registry HTTPS through the approved paths. Ongoing placement and outside-cluster access remain separate decisions. Registry access does not grant Kafka permission. Keep certificate/hostname verification enabled. Platform owns network/trust and controlled delivery; Operations coordinates access incidents with Platform.
 
 The example source and [disabled runtime package](../packaging/orders-warehouse/README.md) are integration references, not instructions to start another Job. The run-ID order-ID source change needs a reviewed image rebuild/source binding before a separately authorized run; do not execute the older pinned image expecting that change.
+
+## Recorded role-by-role application handoff
+
+The [run report](demos/orders-warehouse-demo-20261204-1844/README.md) demonstrates use of the existing service under explicit one-run authority, not another installation or source adoption. Platform verified Kafka/topic/user/Pod readiness, Registry HTTP 200, tenant Argo Synced and Empty/caught-up group state at offset 6033. It verified and replaced only the two expired Registry token Secrets through the delivery helper, reusing CA ConfigMaps. Developers checked schema/hash, topic/group and mounted references in uniquely named armed runtime/arming ConfigMaps; Operations started one new Job.
+
+Orders published four records; Warehouse decoded and synced four receipts before explicit offset commits. The [journal](demos/orders-warehouse-demo-20261204-1844/journey.jsonl), [example receipt](demos/orders-warehouse-demo-20261204-1844/demo-20261204-1844-0.warehouse.json), other receipts in the [evidence folder](demos/orders-warehouse-demo-20261204-1844/) and [SHA256SUMS](demos/orders-warehouse-demo-20261204-1844/SHA256SUMS) support four ACKs/receipts/commits and final end=commit 6037/lag zero/Empty group. Client exit was zero; Job start/completion were `2026-12-04T16:47:02Z` / `2026-12-04T16:47:13Z`.
+
+Platform suspended only the new `kaas-orders-warehouse-demo-20261204-1844` Job after reconciliation; the two earlier Jobs retained their UIDs, resource versions and suspended state. Tokens were left to expire. No Kafka/topic/user/ACL/quota, Argo, Keycloak or Registry configuration change, offset reset or image rebuild occurred. Existing evidence PVC originals and workspace/committed exports were retained; export used bounded Pod-log frames from synced files, without an independent post-exit PVC remount/readback.
+
+These are saved observations and result evidence, not current health/credential-validity checks, reusable offsets or authority to repeat token replacement, runtime creation or execution. The later run used the approval runtime variant linked by the [execution handoff](../examples/orders-warehouse/RUNBOOK.md); it did not enable the checked-in templates or move existing GitOps pins. Use the future-change procedure below only for a separately authorized change.
 
 ## Procedure for a later authorized configuration or source change
 
