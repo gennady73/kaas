@@ -40,6 +40,29 @@ Six-hour retention is not an archive or a zero-loss guarantee. Application owner
 
 The no-loss objective and documented three-hour recovery target are retained. Their failure scope, inherited storage-survival evidence and operational procedures must be explicit for the target; the four-event result does not qualify them. Existing scoped evidence includes one controlled quiescent follower-process restart. Broader restart/storage recovery, Registry/database restore, 24-hour continuity and production capacity remain unqualified. PVC retention and workspace exports are not independently verified backups across failure domains.
 
+## New tenant agreement to complete
+
+Copy and complete this section for a new tenant, retaining a reviewed version with the environment’s tenant records and linking the [tenant request](../tenants/template/request.yaml.template). Use **OPEN** for unresolved entries. These are fields to agree manually, not a provisioning API. Do not copy the demo’s credentials, names, quotas, sizing or support commitments as defaults. This unfilled section grants no access, deployment or execution authority.
+
+| Agreement item | New tenant entry | Accountable role / review |
+|---|---|---|
+| Tenant, environment and service mode | OPEN — tenant identifier; environment; shared or dedicated service; business purpose. | Service owner and Platform. |
+| Owners and contacts | OPEN — producer/consumer teams, event owner, service owner, Platform approver, Operations responder, backup and contact routes. | Participating teams; service owner maintains the record. |
+| Event contract | OPEN — business trigger/exclusions; event/order identity and time semantics; corrections/cancellations; event owner and affected-consumer reviewers. | Producer/event owner with affected consumer review. |
+| Schema and wire contract | OPEN — format/framing; Registry URL/group/artifact/version; compatibility policy; publication authority; rollout/replay agreement. | Application owners and authorized Registry writer; Platform operates Registry. |
+| Topic and consumer groups | OPEN — exact topic/group names, partitioning/key/ordering/concurrency, replication/ISR and effective auto-creation policy. | Applications request; Platform reviews and configures. |
+| Workload and limits | OPEN — measured/estimated/unknown activity; concurrent/peak envelope; sizes including serialization/batch overhead; quotas/backpressure and storage/resource budget. | Applications supply needs; Platform reviews capacity/limits. |
+| Retention and replay | OPEN — retention and expiry behavior, maximum unread age/delay, outage plus catch-up budget, required business archive. | Applications and Platform; service owner reviews commitments. |
+| Placement, access and trust | OPEN — application networks/listeners/routing; Kafka identities/ACLs; Registry authorization; trust; secret references and controlled delivery/renewal/revocation ownership. No secret values. | Platform with application owners. |
+| Application delivery and effects | OPEN — ACK/retry/idempotence/ambiguous-outcome policy; durable producer buffering; consumer persistence/commit/deduplication/replay behavior. | Application owners. |
+| Availability, no loss and recovery | OPEN — objectives, supported failure categories, timing boundaries, inherited persistence owner/evidence, backup/restore responsibilities and accepted limitations. | Service owner, Platform and application owners; Operations coordinates response. |
+| Observation and support | OPEN — signals/queries, existing versus missing recording/alert coverage, application evidence, thresholds, notification route, support hours, escalation and response commitments. | Operations coordinates; Platform/applications supply their observations. |
+| Evidence and data custody | OPEN — locations, named custodians/access, retention/hold, export/backup and separately authorized disposal. | Service owner with Operations and application owners. |
+| Change and approval | OPEN — request route, technical approver, Git repository/path/Argo owner, manual-sync authority, change window and rollback/reconciliation plan. | Applications request; Platform authorizes configuration; service owner owns service-level agreement. |
+| Review and acceptance | OPEN — agreement version/date, decisions accepted by which roles, deferred items, acceptance criteria/evidence and next review trigger. | Service owner and participating teams. |
+
+For another tenant, no-loss and recovery commitments require explicit failure scope, dependencies and application responsibilities. Record an unresolved agreement as OPEN rather than silently weakening an objective or promoting the bounded demo result to acceptance. Tenant onboarding requires completion of applicable handoffs, not familiarity with historical qualification archives.
+
 ## Open handoffs and authority
 
 The bounded-demonstration review is complete. Contacts/custodians, support/access/approval arrangements, detailed operational procedures and longer-term evidence policy remain open. Ongoing workload, application persistence/recovery, scaling and serializer evolution remain deferred rather than prerequisites for documenting the tested example.

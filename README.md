@@ -4,12 +4,14 @@ The existing shared sandbox service, distilled into a service-only repository. *
 
 | Reader | Start here |
 |---|---|
-| Application developer / tenant | **[User guide](docs/tenant-onboarding.md)** and [Orders-to-Warehouse walkthrough](docs/presentations/kaas-tenant-walkthrough-2026-12-02/tenant-walkthrough.md) |
+| Application developer / tenant | **[Customer journey](docs/customer-journey/conversation-example.md)** → [reviewed onboarding and connection worksheet](docs/customer-journey/orders-warehouse-onboarding-worksheet.md) → [user guide](docs/tenant-onboarding.md) |
 | Platform owner | [Existing-sandbox adoption](docs/installation.md) |
 | Architect / service owner | [Whole-system view](docs/architecture.md) and [operating contract](docs/operating-contract.md) |
 | Operations | [Operations guide](docs/operations.md) |
 
 For a customer journey across all four roles, read the [conversation example](docs/customer-journey/conversation-example.md), then use the [reviewed Orders/Warehouse onboarding and connection worksheet](docs/customer-journey/orders-warehouse-onboarding-worksheet.md) for the agreed responsibilities and sandbox settings. Both describe the tested bounded demonstration; deferred items remain open, and review does not authorize another run.
+
+The [recorded Orders/Warehouse walkthrough](docs/presentations/kaas-tenant-walkthrough-2026-12-02/tenant-walkthrough.md) is optional supporting material for the successful demo, rather than the onboarding starting point.
 
 ## Actual implementation
 

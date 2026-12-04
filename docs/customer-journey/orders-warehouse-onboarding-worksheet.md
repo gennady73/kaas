@@ -44,7 +44,7 @@ Handoff: the service owner gives both application owners an agreed ownership and
 
 Definition: [order-created-v1.avsc](../../examples/orders-warehouse/order-created-v1.avsc). Implementation: [main.go](../../examples/orders-warehouse/main.go).
 
-Handoff: Orders, Warehouse and the domain owner approve the event meaning and wire contract; an authorized Registry writer manages approved versions. Platform provides Registry operation and access.
+Handoff: Orders owns and approves the event meaning and wire contract, with Warehouse review required for changes affecting consumption. An authorized Registry writer manages approved versions. Platform provides Registry operation and access; no separate domain-owner approval role is assigned.
 
 ## 3 Tenant request and service configuration
 

@@ -21,6 +21,24 @@ Operations observes broker/KRaft availability, ISR/offline partitions, storage u
 
 The [monitoring configuration](../platform/monitoring/README.md) includes exporter collection, PodMonitor and recording rules, with explicit sandbox-principal Produce/Fetch/Request mappings. External alert routing is not configured; recording rules do not deliver notifications. Dashboard/query access, application telemetry access, longer-term retention and workload-based thresholds remain open.
 
+### Recording rule coverage
+
+The repository’s [broker recording rules](../environments/sandbox/monitoring/recording-rules/resources.yaml) define six recorded series. This is source coverage, not a claim that every observation listed above has a rule or that the live series are currently healthy. Existing OpenShift monitoring may offer additional raw metrics; confirm availability and access rather than assume it.
+
+| Observation | Recording rule in this repository | Additional observation needed |
+|---|---|---|
+| Broker scrape health / expected metric families | `kaas:broker_scrape_problem`, `kaas:broker_family_missing` | These detect scrape/family problems against the three-broker reference; they are not a full service-health check. |
+| Under-minimum ISR / under-replicated partitions | `kaas:broker_under_min_isr`, `kaas:broker_under_replicated` | Correlate with partition/broker state and client outcomes. |
+| Offline partitions / active controllers | `kaas:broker_offline_partitions`, `kaas:broker_active_controllers` | Controller-count observation alone does not establish full KRaft quorum health or recovery. |
+| Full KRaft quorum health / controller progress | None beyond the controller-count proxy above. | Platform’s approved status/diagnostic path; do not infer quorum health from count alone. |
+| Storage use and latency; CPU and memory | None. | Platform infrastructure/workload monitoring, with access and queries still to be established. |
+| Registry/PostgreSQL availability; certificate expiry | None. | Platform component health and certificate inventory/expiry observations. |
+| Client lag / oldest unread age / replay margin | None. | Application/group progress and retained-offset/time observations. |
+| Delivery/processing errors, ACKs, durable receipts and commits | None. | Application journal/receipts/errors/offset context and reconciliation. |
+| Principal quota rates / throttling / request time | None. The [exporter configuration](../environments/sandbox/monitoring/collection/resources.yaml) supplies raw metric mappings rather than recording rules for these. | Approved raw-metric queries; configured mappings do not prove current samples or client impact. |
+
+No alert rule is defined in these component manifests. Recording rules and exporter mappings do not provide notification routing. Workload thresholds, queries/access and longer-term coverage remain open; this table creates no monitoring configuration.
+
 For the example, retain existing one-Pod placement in `kaas-demo`, the internal Kafka TLS/SCRAM endpoint and Registry HTTPS through approved paths. Platform owns those network/trust settings. Registry authorization and Kafka authorization are separate: a Registry role grants no Kafka read/write permission. Demo Registry tokens were delivered just in time, with an observed 300-second lifetime and no automatic refresh loop. Existing Secret names establish neither token validity nor authority to read or replace credentials. Named custodians and rotation/revocation procedures remain open.
 
 ## Demo boundaries and processing evidence
