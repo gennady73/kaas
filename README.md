@@ -4,7 +4,7 @@ The existing shared sandbox service, distilled into a service-only repository. *
 
 | Reader | Start here |
 |---|---|
-| Application developer / tenant | **[User guide](docs/tenant-onboarding.md)** |
+| Application developer / tenant | **[User guide](docs/tenant-onboarding.md)** and [Orders-to-Warehouse walkthrough](docs/presentations/kaas-tenant-walkthrough-2026-12-02/tenant-walkthrough.md) |
 | Platform owner | [Existing-sandbox adoption](docs/installation.md) |
 | Architect / service owner | [Whole-system view](docs/architecture.md) and [operating contract](docs/operating-contract.md) |
 | Operations | [Operations guide](docs/operations.md) |
@@ -13,7 +13,7 @@ The existing shared sandbox service, distilled into a service-only repository. *
 
 `environments/sandbox/` contains the existing 26 service objects, grouped into Kafka, Registry/PostgreSQL, broker monitoring and the two tenant examples. Original names, namespaces, endpoints, image pins and specifications are preserved. Its small Kustomizations only group those objects; there are no new transformation patches or renamed resources.
 
-`platform/` describes the service components; the implemented profile is the existing sandbox. `environments/template/` records future environment adaptation inputs. Sandbox-specific configuration stays in the sandbox directory. `tenants/template/` reuses existing request/CR patterns. The [Orders/Warehouse example](examples/orders-warehouse/README.md) now includes locally compiled schema-aware application source and disabled tenant configurations. It is not deployed or behaviorally tested; it uses two logical application roles in one bounded executable.
+`platform/` describes the service components; the implemented profile is the existing sandbox. `environments/template/` records future environment adaptation inputs. Sandbox-specific configuration stays in the sandbox directory. `tenants/template/` reuses existing request/CR patterns. The [Orders/Warehouse example](examples/orders-warehouse/README.md) now includes locally compiled schema-aware application source and disabled tenant configurations. Its bounded schema-aware sandbox demo passed with four reconciled events; it uses two logical application roles in one executable. Both demo Jobs are suspended; source templates remain disabled.
 
 `gitops/` documents source-only adoption by the **existing** Applications, completed at pinned commit `328468f`. It registers no new owner and enables no automated sync/pruning. Current operators, IdP, namespaces, Secret/CA delivery and monitoring infrastructure are reused. No new namespaces or parallel deployment are proposed for this sandbox.
 
@@ -37,3 +37,5 @@ The source sandbox handover was accepted with A1–A7. Its scoped client/securit
 [Orders/Warehouse single demo result](docs/demos/orders-warehouse-2026-12-04/README.md): stopped at consumer initialization before publishing;0events/bytes, offsets unchanged. Partial evidence and screenshots retained; terminal Job suspended, no retry.
 
 **Orders/Warehouse bounded demo passed:** [four schema-aware events reconciled in10seconds](docs/demos/orders-warehouse-owfix1-2026-12-04/README.md),1212valuebytes, offsets6029→6033/lag0. Corrected source, image pins, receipts and screenshots included; both Jobs suspended. The earlier failed attempt remains historical evidence.
+
+[Presenter guide](docs/presentations/kaas-tenant-walkthrough-2026-12-02/presenter-guide.md): explain the tenant journey, operating contract and successful demo using the recorded screenshots. The earlier PowerPoint remains unchanged and predates this success.
