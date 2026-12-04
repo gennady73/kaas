@@ -1,5 +1,7 @@
 # One tenant's journey: Orders publishes, Warehouse consumes
 
+Current customer baseline: [reviewed worksheet](../../customer-journey/orders-warehouse-onboarding-worksheet.md) and [conversation example](../../customer-journey/conversation-example.md). **Reviewed for the bounded demonstration; deferred items remain open.** This walkthrough presents the recorded successful demo; it is optional supporting material, not the onboarding starting point. Current source uses run-specific order IDs but has not been image-built/run; screenshots, receipts and the existing PowerPoint retain the historical run. No deck rebuild or new runtime result is implied.
+
 Orders needs to tell Warehouse that an order was accepted. KaaS supplies a managed stream, scoped access, an agreed event definition and an operating agreement so the two application teams can connect without administering Kafka.
 
 **The schema-aware sandbox journey succeeded on 4 December 2026:** four events published, consumed, Avro-decoded, stored as durable Warehouse receipts and committed in a 10-second Job. All four records reconciled; no missing, duplicate or unresolved records remained. This guide follows that actual example and distinguishes the onboarding process from the steps exercised by the demo.
@@ -44,7 +46,7 @@ The developer receives a reviewed service description and a connection handoff. 
 
 ## 2. Orders and Warehouse agree the event definition
 
-The producing team proposes the event and owns its definition. Warehouse and other affected consumers confirm its meaning and required fields. Architecture/data governance reviews applicable organizational standards. Operations provides Registry availability, access and policy controls; it does not decide what an accepted order means.
+The producing team proposes the event and owns its definition. Warehouse and other affected consumers confirm its meaning and required fields. Architecture/data governance reviews applicable organizational standards. Platform owns Registry availability, access and policy configuration; Operations coordinates observation and incidents. Orders owns event meaning, with Warehouse review required for changes affecting consumption; no separate domain-owner approval is assigned.
 
 The actual demo schema is Avro expressed as JSON:
 
@@ -210,4 +212,4 @@ A stream with known access and operating rules, a discoverable event definition,
 - [Presenter guide](presenter-guide.md) for a short meeting and screen captions.
 - Evidence/source publication: `kaas` commit `858eeeb65d6b5ccb0274b5c7034cfd70b1cd862c`. Historical build records correctly retain their original build-time source status.
 
-Document update only. No cluster access, test, deployment, rerun, commit or push accompanies this revision. The historical `kaas-demo` repository is unchanged.
+Document update only; no cluster access, test, deployment or rerun accompanies this revision. Git publication does not authorize execution. The historical `kaas-demo` repository is unchanged.

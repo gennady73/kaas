@@ -1,5 +1,7 @@
 # Reuse existing GitOps authority
 
-The current sandbox already has the required Argo instance/controller, namespaces, operators, role mappings and reconciliation permissions. No new bootstrap, Role/RoleBinding or AppProject is installed by the copy.
+The existing sandbox reuses its Argo instance/controller, operators, namespaces, role mappings and reconciliation permissions. The December 3 source adoption is completed provenance, not a pending bootstrap. Start with the [installation guide](../../docs/installation.md) and [reviewed worksheet](../../docs/customer-journey/orders-warehouse-onboarding-worksheet.md).
 
-For later source adoption, review the existing AppProjects' source repository allowlist and add the approved new repository without removing required old entries. Existing Application identity/destination/project/manual-sync/no-prune controls stay unchanged. Effective RBAC is additive; do not broaden it for this move. A genuinely new environment needs its own reviewed prerequisite plan.
+Platform owns technical configuration review and authorization of manual sync; service owner owns scope/agreement; applications submit requirements; Operations coordinates observation/incidents. Role assignments grant no permission. Contacts, approval routes and access arrangements remain open.
+
+For a separately authorized source change, inspect existing project repository allowlists, preserve required entries, Application identities/projects/destinations and manual/no-prune controls, and review effective permissions without broadening RBAC implicitly. A new environment requires its own prerequisite/identity/trust plan. No new instance, bootstrap, Role/RoleBinding, AppProject, sync or operator upgrade is authorized here. Documentation commits do not require cluster changes.

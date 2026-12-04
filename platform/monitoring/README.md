@@ -1,5 +1,7 @@
-# Monitoring service component
+# Service monitoring component
 
-Existing exporter ConfigMap, PodMonitor and broker recording rules; no external alert routing.
+The [sandbox monitoring sources](../../environments/sandbox/monitoring/) define exporter mappings, a PodMonitor and six broker recording series. Recording rules cover scrape/family presence, under-minimum ISR, under-replicated/offline partitions and active-controller count; exporter mappings also expose raw principal quota metrics. These are source definitions, not a fresh live-series check or full service-health proof.
 
-The actual existing profile is in [environments/sandbox/monitoring/](../../environments/sandbox/monitoring/). Names/specifications are preserved; there is no separate newly transformed base. Reuse the current operators and prerequisite infrastructure. Sandbox-specific settings stay in that environment. Future environment changes should be targeted and explicit, not a reconstruction of the whole service.
+The [operations coverage table](../../docs/operations.md#recording-rule-coverage) distinguishes rules from raw/manual observations. No component recording rule covers full KRaft quorum progress, storage/resource use, Registry/database health, certificate expiry, client lag or business-processing outcomes. These manifests define no alert rule and external notification routing is not configured.
+
+Operations owns routine observation/first response and combines application evidence with service health. Platform supplies infrastructure/configuration/access findings; application teams supply sanitized errors/journal/receipts/offsets. Query/access arrangements, named custodians, workload thresholds and longer-term telemetry remain open. See the [reviewed worksheet](../../docs/customer-journey/orders-warehouse-onboarding-worksheet.md) and [contract](../../docs/operating-contract.md). No new rule, dashboard, notification or environment action is created here.

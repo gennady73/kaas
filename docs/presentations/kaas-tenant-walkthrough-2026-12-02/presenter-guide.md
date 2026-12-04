@@ -1,5 +1,7 @@
 # Presenter guide: Orders-to-Warehouse tenant journey
 
+Current customer baseline: [reviewed worksheet](../../customer-journey/orders-warehouse-onboarding-worksheet.md) and [conversation example](../../customer-journey/conversation-example.md). **Reviewed for the bounded demonstration; deferred items remain open.** This walkthrough presents the recorded successful demo; it is optional supporting material, not the onboarding starting point. Current source uses run-specific order IDs but has not been image-built/run; screenshots, receipts and the existing PowerPoint retain the historical run. No deck rebuild or new runtime result is implied.
+
 Lead with the tenant's need: **“Orders needs to tell Warehouse that an order was accepted. KaaS gives both teams a managed stream, a shared event definition and clear operating rules.”** Then show how those parts work together using the successful four-event sandbox demo.
 
 Use [tenant-walkthrough.md](tenant-walkthrough.md) as the main reading document. This guide supplies a 10-minute speaking route and the actual screenshots. The [updated PowerPoint](kaas-tenant-walkthrough-revised.pptx) follows the same journey and includes the actual OrderCreated schema, completed Pod, four-record offset table and reconciliation log. The shared workspace also keeps the deck under `output/kaas-tenant-walkthrough-revised.pptx`; the earlier deck is archived separately.
@@ -34,7 +36,7 @@ Keep the whole-system map visible while answering questions so the audience can 
 
 ![OrderCreated v1 in the Registry](../../demos/orders-warehouse-owfix1-2026-12-04/screens/01-order-created-schema.jpg)
 
-Say: “This is the actual OrderCreated v1 definition used by the demo: eventId, orderId and occurredAt. Orders proposes and owns its meaning; Warehouse and other affected consumers agree the information they need. Architecture reviews applicable standards. Operations runs the Registry and its access controls.”
+Say: “This is the actual OrderCreated v1 definition used by the demo: eventId, orderId and occurredAt. Orders proposes and owns its meaning; Warehouse and other affected consumers agree the information they need. Architecture reviews applicable standards. Platform owns Registry operation/access/trust; Operations coordinates observation and incidents.”
 
 Group/artifact/version: `orders-warehouse-sandbox/order-created/1`. Owner: `c5-writer`. Rules: validity FULL and compatibility BACKWARD. Runtime reads used two short-lived tokens for the same `c5-reader` identity; do not call these separate tenant identities.
 
@@ -99,10 +101,10 @@ Do not imply a production SLA from sandbox ownership. A tenant sees value becaus
 
 ## Close on the service outcome
 
-“Orders sent an agreed event through an access-controlled stream. Warehouse used the same definition and proved its processing progress. GitOps, identity, Registry and Kafka support that one application journey. The platform owner manages the service; the application teams own their event meaning and business behavior.”
+“Orders sent an agreed event through an access-controlled stream. Warehouse used the same definition and proved its processing progress. GitOps, identity, Registry and Kafka support that one application journey. The service owner owns scope/agreement; Platform owns technical configuration/access/trust; Operations coordinates observation/incidents; application teams own event meaning and business behavior.”
 
 ## Evidence and document scope
 
 Source: published `kaas` commit `858eeeb65d6b5ccb0274b5c7034cfd70b1cd862c`, run `owfix1-20261204-115639`. [Run report](../../demos/orders-warehouse-owfix1-2026-12-04/README.md), [reconciliation](../../demos/orders-warehouse-owfix1-2026-12-04/reconciliation.json), [journal](../../demos/orders-warehouse-owfix1-2026-12-04/export/journey.jsonl) and the unmodified screenshots linked above provide the recorded result. The exported files came from fsynced originals on the existing PVC; no independent post-exit remount/reread was performed.
 
-Both demo Jobs were recorded suspended: `kaas-orders-warehouse-a-e907775` and `kaas-orders-warehouse-a-owfix1`. This guide update uses saved evidence only; it does not perform a new live check. No cluster action, test, rerun, deployment, commit or push accompanies this documentation and presentation revision. The historical `kaas-demo` repository remains unchanged. The updated PowerPoint reflects this same bounded result; the previous deck is retained as an archive.
+Both demo Jobs were recorded suspended: `kaas-orders-warehouse-a-e907775` and `kaas-orders-warehouse-a-owfix1`. This guide update uses saved evidence only; it does not perform a new live check. This documentation revision changes no cluster resource, test, run or deployment; Git publication does not authorize any of those actions. The historical `kaas-demo` repository remains unchanged. The updated PowerPoint reflects this same bounded result; the previous deck is retained as an archive.

@@ -1,5 +1,7 @@
 # OrderCreated publication and token/CA delivery — December 4, 2026
 
+Current interpretation: this is a dated publication/delivery preparation record. The [later successful demo](../../docs/demos/orders-warehouse-owfix1-2026-12-04/README.md) completed runtime and token-delivery steps after this snapshot. Do not repeat its “next concrete step” as a pending instruction. Use the [reviewed worksheet](../../docs/customer-journey/orders-warehouse-onboarding-worksheet.md), [package guide](README.md) and [runbook](../../examples/orders-warehouse/RUNBOOK.md) for current roles, disabled controls and future authorization. Platform owns controlled delivery/trust, Operations coordinates incidents, applications own processing. Original dated observations below retain their scope; no operation is authorized here.
+
 **OrderCreated v1 is published. Runtime deployment and execution remain disabled.** No tests or Kafka topic data. Only the new schema group/artifact and its two rules were created; no existing artifacts, global policies, users, credentials or Keycloak settings were changed.
 
 | Item | Current result |

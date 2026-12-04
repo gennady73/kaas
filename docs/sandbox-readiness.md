@@ -1,20 +1,17 @@
-# Ready for sandbox use and bounded test cases
+# Existing sandbox and future bounded use
 
-**Yes: the scoped sandbox service is deployed and suitable for development integration and controlled test cases.** The last saved Phase 3C closeout, December 4 at 08:08:46 UTC, recorded Kafka Ready and ten required Argo Applications Synced/Healthy with unchanged specs/source pins. This page is based on saved evidence, not a new live check. Cleanup did not reinstall or change the service.
+The service is already deployed. The recorded Orders/Warehouse bounded demonstration passed with four events, 1,212 Kafka value bytes, 10 seconds and final lag zero. Both Jobs are suspended in the recorded end state; this page is not a fresh live-health check or permission to rerun.
 
-Kafka tenant A/B resources, TLS/SCRAM/ACL configuration, Registry/Keycloak integration, GitOps and monitoring remain available as the existing service. Prior bounded client, security, schema, payload, quota and scoped recovery evidence is retained with its original limits. Start with the [tenant user guide](tenant-onboarding.md) and [operating contract](operating-contract.md).
+Start with the [customer journey](customer-journey/conversation-example.md), [reviewed worksheet](customer-journey/orders-warehouse-onboarding-worksheet.md) and [contract](operating-contract.md). The worksheet is **Reviewed for the bounded demonstration; deferred items remain open.** Contacts/support/access and ongoing workload/recovery design remain open.
 
-## Before the next test
+## If a later run is requested
 
-1. Choose one concrete case, tenant/topic/schema/group, duration and record/byte budget. Refresh ordinary health, client credentials/CA/connectivity, quotas and topic/group state immediately before execution. Do not change budgets, accounts or topic settings implicitly.
-2. Use a fresh reviewed client/test package and run identity. Old test Jobs and Build Pods were intentionally retired; do not recreate or unsuspend archived runs or rebuild images to reproduce old evidence. Retained image identities and source can support a newly approved run.
-3. Decide how delivery will be reconciled and evidence retained. Both old evidence Deployments are zero, so their APIs are unavailable. The earlier audited harness needs a separately approved evidence-sink restoration/setup, or a reviewed alternative evidence destination, before it can run. Basic application-client testing can use its own agreed accounting; Kafka/Registry service readiness does not depend on starting old collectors.
-4. Obtain the specific execution approval and run only the bounded case. No test is authorized or started by this readiness page or its publication. Do not assume credentials are current merely because older qualification passed.
+1. Record exact case, tenant/topic/group/schema, unique run identity, limits, authority, stop owner and custody. Current source includes run-specific order IDs; the historical successful image does not. Review source/binary/image binding and separately authorize any needed build/publication. Do not rerun old Jobs to explain existing results.
+2. Platform provides current health/permissions, approved network/trust/credential delivery and storage findings. Retain one-Pod/two-role placement and existing tenant resources unless an explicit change is reviewed. Documentation publication requires no cluster sync.
+3. Application owners confirm exclusive Empty/caught-up group use and fresh baseline/readiness evidence; old offsets are not execution inputs. Keep existing templates disabled and completed attempts suspended. Follow the [runbook](../examples/orders-warehouse/RUNBOOK.md) and [package guidance](../packaging/orders-warehouse/README.md) for precise limits and guards.
+4. Retain durable JSON receipts and journal on the existing evidence PVC, export copies/hashes to the workspace and preserve the minimum seven-day hold. No stopped evidence service needs restarting for this demo accounting. A separate older harness may have different sink requirements; do not apply those requirements to this example implicitly.
+5. Operations joins application evidence with service health; application owners reconcile partial/ambiguous outcomes before separately authorized retry/replay. Platform supplies configuration/access/infrastructure findings. No automatic reset, credential replacement, broader egress or cleanup is a repair step.
 
-## Limits carried forward
+## Limits
 
-This is scoped sandbox readiness, **not full SRS or production acceptance**, production 2 TB/20 TB capacity, inherited target-storage survival, broad recovery assurance, dedicated mode or external-client qualification. The scoped handover A1–A7 remains the acceptance boundary. No new qualification verdict is created by cleanup.
-
-The Orders-to-Warehouse schema-aware application is still illustrative; an actual joined business application needs its client/serializer/deserializer integration. Keycloak/Registry login and schema permissions do not by themselves implement business processing or Kafka OAuth. Tenant permissions, schema ownership, ACK/replay/commit responsibilities and six-hour retention still follow the operating contract.
-
-The smallest practical next step is to choose one tenant integration or producer/consumer acceptance case, prepare its bounded execution/accounting plan, then run it when explicitly approved. No more cleanup or repeated old qualification is a prerequisite. C0 remains coordination-only; no tests, cluster actions or notifications are dispatched here.
+The bounded result is not ongoing capacity, independent application scaling, real Warehouse database/exactly-once processing or broad storage/restart/Registry recovery acceptance. Keep no-loss/recovery responsibilities and six-hour retention/catch-up limits explicit. Broker health and Registry login alone do not establish processing success. See the [operations guide](operations.md) for recording-rule gaps, incident procedures and open support/access handoffs. No new run, environment or kaas-demo change is authorized here.

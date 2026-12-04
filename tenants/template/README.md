@@ -1,5 +1,7 @@
-# Tenant request and CR patterns
+# Tenant requests and configuration patterns
 
-The [user guide](../../docs/tenant-onboarding.md) describes requests and responsibilities. `topic.yaml.template` and `user.yaml.template` are copied from the existing implementation without changing their parameter contract. They are templates, not Kubernetes resources until populated. The request worksheet is documentation, not an automated provisioning API.
+Use the [customer journey](../../docs/customer-journey/conversation-example.md), [user guide](../../docs/tenant-onboarding.md) and generic [new-tenant agreement](../../docs/operating-contract.md#new-tenant-agreement-to-complete) to prepare a manually reviewed request. The [reviewed Orders/Warehouse worksheet](../../docs/customer-journey/orders-warehouse-onboarding-worksheet.md) is a completed bounded-example reference, not defaults for a new customer.
 
-The current deployed examples are `environments/sandbox/tenants/a/` and `b/`. Reuse those as concrete examples; new real tenants still require reviewed names, ACLs, quotas and authorized GitOps sync. Never store credential values in Git.
+`request.yaml.template` is documentation, not a provisioning API or Kubernetes CRD. Applications supply business requirements and ownership; Platform reviews operational fit and prepares `topic.yaml.template` / `user.yaml.template` with exact names, partitions, groups, ACLs, quotas and limits. Only permitted personnel authorize/perform manual synchronization through the existing Argo owner. Do not infer permissions or automatic processing from submission.
+
+The existing [A](../../environments/sandbox/tenants/a/resources.yaml) and [B](../../environments/sandbox/tenants/b/resources.yaml) bundles illustrate actual configuration. Do not reuse credentials or assume their names, sizing, retention or quotas satisfy a new tenant. Never put credential values in Git. Service owner owns scope/agreement; Operations coordinates observation/incidents; application owners own event meaning and processing. Named contacts/access/support and request routes remain open. Templates create nothing until separately reviewed and authorized.

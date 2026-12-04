@@ -1,7 +1,9 @@
 # Future environment adaptation
 
-The current implementation is the unchanged existing sandbox under `../sandbox/`. No invented portable bases or pretend deployment are included.
+Use the existing [sandbox reference](../sandbox/README.md) as inspected configuration and the [new-tenant agreement](../../docs/operating-contract.md#new-tenant-agreement-to-complete) as a fill-in contract. The [reviewed worksheet](../../docs/customer-journey/orders-warehouse-onboarding-worksheet.md) documents a bounded demonstration, not automatic acceptance/default sizing for another environment.
 
-For another environment, explicitly adapt that service profile: namespaces, storage interface/capacity/failure domains, resource budget/topology, supported operator/Kafka/Registry versions and image mirrors, listener/client routing, identity/CA/Secret delivery, Registry routes, monitoring and GitOps ownership. Keep these settings inside that environment.
+Service owner agrees scope and service-level boundaries; applications supply workload/event/processing requirements; Platform reviews technical dependencies/configuration; Operations defines observation and response handoffs. Complete contacts, access, support and approval routes explicitly.
 
-Validate the changed fields and target dependencies; reuse unchanged component behavior and accepted evidence without repeating an entire qualification campaign. Target VSAN/plannedODF, dedicated mode, outside-cluster access and production capacity remain explicit future work. No new environment is deployed by this directory.
+Adapt namespaces, actual storage interfaces/capacity/failure domains, budget/topology, supported versions/mirrors, listener/routing, identity/trust/secret delivery, Registry persistence/backup, monitoring coverage and GitOps ownership within the selected environment. Do not mandate ODF, a daily volume or a broker count from historical assumptions. Dedicated mode, outside-cluster access and ongoing capacity require their applicable decisions and evidence.
+
+Validate changed fields and dependencies, reusing applicable unchanged behavior without blindly repeating historical campaigns or promoting sandbox results to production acceptance. Document failure assumptions, inherited persistence evidence and application ACK/replay responsibilities. No environment, base transformation, deployment or run is created by this directory.
