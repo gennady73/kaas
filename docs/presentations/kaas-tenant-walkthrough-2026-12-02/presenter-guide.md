@@ -1,110 +1,82 @@
-# Presenter guide: Orders-to-Warehouse tenant journey
+# Presenter guide for the Orders to Warehouse journey
 
-Current customer baseline: [reviewed worksheet](../../customer-journey/orders-warehouse-onboarding-worksheet.md) and [conversation example](../../customer-journey/conversation-example.md). **Reviewed for the bounded demonstration; deferred items remain open.** This walkthrough presents the recorded successful demo; it is optional supporting material, not the onboarding starting point. Current source uses run-specific order IDs but has not been image-built/run; screenshots, receipts and the existing PowerPoint retain the historical run. No deck rebuild or new runtime result is implied.
+Use the [revised 21-slide PowerPoint](kaas-tenant-walkthrough-revised.pptx), published in `kaas` commit `d5da7d3`, with the [walkthrough](tenant-walkthrough.md) as the reading companion. The customer baseline is the [reviewed worksheet](../../customer-journey/orders-warehouse-onboarding-worksheet.md) and [conversation example](../../customer-journey/conversation-example.md): **Reviewed for the bounded demonstration; deferred items remain open.** New users start with those customer documents; the recorded walkthrough and deck are supporting material.
 
-Lead with the tenant's need: **“Orders needs to tell Warehouse that an order was accepted. KaaS gives both teams a managed stream, a shared event definition and clear operating rules.”** Then show how those parts work together using the successful four-event sandbox demo.
+Lead with: **“Orders needs to tell Warehouse that it saved and accepted a new order. KaaS joins the stream, event definition, access and operating responsibilities.”** The deck shows a successful historical four-event run and the responsibilities subsequently agreed. It does not authorize another run or establish ongoing application capacity.
 
-Use [tenant-walkthrough.md](tenant-walkthrough.md) as the main reading document. This guide supplies a 10-minute speaking route and the actual screenshots. The [updated PowerPoint](kaas-tenant-walkthrough-revised.pptx) follows the same journey and includes the actual OrderCreated schema, completed Pod, four-record offset table and reconciliation log. The shared workspace also keeps the deck under `output/kaas-tenant-walkthrough-revised.pptx`; the earlier deck is archived separately.
+The revised deck preserves all five historical images, the native receipt table and results. Current source generates run-specific order IDs, but no image was rebuilt or demo rerun. Explain that distinction on slide 11 and again beside the historical receipts on slide 14. No new screenshots, token refresh or Job startup is needed to present this material.
 
-## A 10-minute walkthrough
+## Speaking route through the revised slides
 
-| Time | Explain | Show | Main point |
-|---|---|---|---|
-| 0–2 min | Orders and Warehouse need to exchange accepted-order events | Whole-system map in the walkthrough | Setup, identity, schema and event paths have different jobs |
-| 2–4 min | The teams agree meaning, access, limits and support | Operating-contract tables and YAML excerpt | The tenant requests a service; the owner operates the platform |
-| 4–6 min | Both applications use the same event definition | OrderCreated screenshot below | Registry is used by the application, not just an empty catalog |
-| 6–8 min | Publish, decode, store a receipt, commit progress | Sequence diagram, completed Pod and log | Connect the platform pieces to one concrete outcome |
-| 8–10 min | Four records reconciled and the bounded scope is clear | Results table below | Demonstrated application integration, with explicit production boundaries |
+| Time | Slides | Explain and show |
+|---|---|---|
+| 0–2 min | 1–4 | Reviewed bounded scope; configuration versus data paths; manual tenant journey. The successful demo reused tenant A rather than exercising new onboarding. |
+| 2–4 min | 5–9 | Separate application, Platform, service-owner and Operations responsibilities; manual GitOps authority; actual tenant declaration/status. Slide 9's tenant Argo view remains proposed. |
+| 4–6 min | 10–13 | Schema lookup, stable event identity, current order-ID source versus historical results, Orders ownership/Warehouse review, and actual published v1 screenshot. |
+| 6–8 min | 14–16 | Historical completed Pod, unchanged receipt/offset table, four-event result and separate Registry/Kafka/Argo access boundaries. |
+| 8–10 min | 17–21 | Recording-rule gaps, incident/reconciliation split, separate retry/replay authority, evidence hold, developer handoff and deferred decisions. Close on reviewed scope, not a production SLA. |
 
-Use the recorded material only. Opening the documents does not require restarting Jobs, refreshing tokens or rerunning the demo.
+## Slides 1–9 Service and ownership
 
-## Explain the system before showing a screen
+Git holds reviewed configuration, not events or passwords. Platform reviews technical configuration and authorizes manual Argo CD sync through the existing owner. Operators reconcile resources; Kafka carries events. Documentation publication needs no cluster sync. The captured Healthy/Synced Application is historical configuration evidence, not a current health or delivery claim.
 
-**Git:** “We put the desired topic, access and limits in reviewed YAML. Git keeps the agreement and change history, not event records or passwords.”
+Use slide 5's four-role table precisely:
 
-**Argo CD and operators:** “The authorized owner chooses a revision and manually applies it. Argo shows configuration status; operators manage the resources. This demo reused the existing tenant-A bundle.”
+- **Applications:** Orders owns `OrderCreated` and producer behavior; Warehouse reviews consumption impact and owns processing adjustments. Application owners supply evidence and reconcile outcomes.
+- **Platform owner:** technical configuration/manual-sync authorization, network/trust, controlled credential delivery and authorized renewal/replacement.
+- **Architect / service owner:** scope, operating agreement and service-level decisions.
+- **Operations:** routine observation, first response and incident coordination, combining application evidence with Platform findings.
 
-**Apicurio:** “The producer and consumer agree the event's fields and meaning. The Registry stores its definition, versions and rules. Both demo roles independently retrieved the exact same OrderCreated v1 definition.”
+Contacts, support hours, backup, escalation, named custody/access and the exact request/approval route remain open. Do not describe the historical sandbox owner as the agreed sole responder/approver/custodian. The [operating contract](../../operating-contract.md#new-tenant-agreement-to-complete) includes a blank new-tenant section; demo settings are not new-customer defaults. Slide 9 shows a proposed tenant view, not an installed delegation or a grant of sync permission.
 
-**Keycloak:** “It supplies the Registry identity and roles. Apicurio checks those permissions. Kafka uses separate TLS/SCRAM accounts and ACLs. Argo currently uses OpenShift SSO and owner RBAC. Tenant-specific Argo views are a separate proposed addition.”
+## Slides 10–13 Event meaning and schema access
 
-**Kafka and Warehouse:** “Orders publishes the record. Warehouse reads it, verifies and decodes it, writes a durable receipt and then commits its progress. The Registry does not relay these events.”
+Say: **“OrderCreated records that Orders saved a new order and accepted it for further processing. It does not assert payment completion, stock reservation or shipment readiness.”** Orders owns and approves the meaning and wire contract; Warehouse review is required for changes affecting consumption. No separate domain-owner approval role is assigned. Platform owns Registry access/trust; Operations coordinates incidents. The Registry writer account is technical ownership, not the business owner.
 
-Keep the whole-system map visible while answering questions so the audience can place each component in the same journey.
+`eventId` identifies one event and remains stable on retries/redelivery/replay. `orderId` identifies the order. `occurredAt` is the saved-and-accepted business-transition time in RFC3339 UTC, separate from publication/consumption time; it remains stable on replay. The synthetic demo constructs its timestamp locally and does not demonstrate an Orders database transaction.
 
-## Screen 1: the event agreement is real
+Current source uses `DEMO-<tenant>-<runId>-<sequence>` order IDs and unique run IDs to represent new orders across runs. It compiled offline but is not in the historical successful image and has not been run. Historical `DEMO-a-0` through `DEMO-a-3` receipts stay unchanged. Later corrections/cancellations are separate events/new IDs for the same order, with their own transition time; their implementation remains deferred.
 
-![OrderCreated v1 in the Registry](../../demos/orders-warehouse-owfix1-2026-12-04/screens/01-order-created-schema.jpg)
+![Historical OrderCreated v1 Registry capture](../../demos/orders-warehouse-owfix1-2026-12-04/screens/01-order-created-schema.jpg)
 
-Say: “This is the actual OrderCreated v1 definition used by the demo: eventId, orderId and occurredAt. Orders proposes and owns its meaning; Warehouse and other affected consumers agree the information they need. Architecture reviews applicable standards. Platform owns Registry operation/access/trust; Operations coordinates observation and incidents.”
+Slide 13 shows the actual `orders-warehouse-sandbox/order-created/1` artifact; technical Registry owner `c5-writer`, FULL validity/BACKWARD compatibility. Both application roles independently retrieved exact v1 content and checked the worksheet hash. Retain that v1/hash; a later version was not demonstrated. Registry rules govern publication, not arbitrary Kafka values or business approval.
 
-Group/artifact/version: `orders-warehouse-sandbox/order-created/1`. Owner: `c5-writer`. Rules: validity FULL and compatibility BACKWARD. Runtime reads used two short-lived tokens for the same `c5-reader` identity; do not call these separate tenant identities.
+The wire format is `kaas-avro-envelope-v1`: JSON containing schema reference/hash and base64 Avro binary. It is not native Apicurio/Confluent SerDes framing. Standard serializer migration and detailed rollout/compatibility/replay remain separate designs. Two short-lived Registry tokens used the same `c5-reader` identity; separate files are not independently isolated tenant users. Registry roles grant no Kafka or Argo permissions.
 
-Explain why versions matter: “An application written yesterday may read an event tomorrow. Teams need a controlled way to change fields without surprising each other.” Rules check configured structural compatibility, not business meaning. No OrderCreated v2 evolution was exercised here. Earlier ContinuityRecord screenshots remain historical illustrations, not proof of this OrderCreated path.
+## Slides 14–16 Historical result and access boundaries
 
-## Screen 2: the application completed
+![Historical completed demo Pod](../../demos/orders-warehouse-owfix1-2026-12-04/screens/04-corrected-pod-completed.jpg)
 
-![Completed demo Pod](../../demos/orders-warehouse-owfix1-2026-12-04/screens/04-corrected-pod-completed.jpg)
+The original narrow Pod capture belongs beside the editable receipt table; preserve its proportions. Orders and Warehouse are two logical roles in one Pod using separate Kafka accounts. The Warehouse effect is an exclusive fsynced JSON receipt before explicit offset commit, not a production inventory transaction.
 
-Say: “The corrected application completed in ten seconds. Inside this one Pod, Orders and Warehouse are two logical roles with separate Kafka accounts. We reused the existing tenant-A stream; we did not install another Kafka cluster.”
+![Historical reconciliation log](../../demos/orders-warehouse-owfix1-2026-12-04/screens/05-journey-reconciled-log.jpg)
 
-This is a narrow original console capture; display it at its natural proportions beside the sequence diagram or results table. Do not stretch it across a full slide. A completed Pod is a useful status view; the next screen and reconciliation explain what completed.
-
-## Screen 3: prove what happened
-
-![Journey reconciliation in application logs](../../demos/orders-warehouse-owfix1-2026-12-04/screens/05-journey-reconciled-log.jpg)
-
-Say: “Four events were acknowledged by Kafka, decoded by Warehouse, written as durable receipts and committed. We matched the event IDs, bytes and offsets. There were no missing, duplicate or unresolved records.”
-
-| Measured result | Successful run |
+| Recorded result | Successful historical run |
 |---|---|
-| Events / full Kafka value bytes | 4 / 1,212 bytes; 303 bytes each |
-| Approved traffic ceiling | 16 KiB of value bytes; excludes protocol/replication/API overhead |
-| Job elapsed / configured ceiling | 10 seconds / 295 seconds, under five minutes |
-| Record offsets | 6029, 6030, 6031, 6032 |
-| Final next committed offset / end | 6033 / 6033; lag 0 |
-| Group after completion | Empty; zero members |
-| Outcomes | Four durable receipts; zero missing/duplicate/unresolved records |
+| Events / full Kafka values | 4 / 1,212 bytes; 303 bytes each |
+| Value budget | 16 KiB, excluding protocol/replication/API overhead |
+| Job elapsed / deadline | 10 seconds / 295 seconds; within the maximum 300-second client-test envelope |
+| Historical orders / record offsets | `DEMO-a-0` … `DEMO-a-3` / 6029 … 6032 |
+| Committed next offsets | 6030, 6031, 6032, 6033 |
+| Final committed / end offset | 6033 / 6033; lag 0 |
+| Group and outcome | Empty, zero members; four receipts; no missing, duplicate or unresolved records |
 
-The complete journal and receipts, not the abbreviated log viewport, support those counts. [Open the reconciliation](../../demos/orders-warehouse-owfix1-2026-12-04/reconciliation.json) when details are requested. One [receipt](../../demos/orders-warehouse-owfix1-2026-12-04/export/owfix1-20261204-115639-0.warehouse.json) connects `DEMO-a-0` to offset 6029 and its schema reference.
+The [reconciliation](../../demos/orders-warehouse-owfix1-2026-12-04/reconciliation.json), [journal](../../demos/orders-warehouse-owfix1-2026-12-04/export/journey.jsonl) and [example receipt](../../demos/orders-warehouse-owfix1-2026-12-04/export/owfix1-20261204-115639-0.warehouse.json) support these counts; a green Pod or abbreviated log alone does not. Historical offsets are not future-run inputs. No independent post-exit remount/reread of the PVC was performed.
 
-## Make the operating contract explicit
+Slide 16 separates Registry Keycloak/OIDC, Kafka TLS/SCRAM plus topic/group ACLs, and Argo's own SSO/RBAC. Platform controls approved trust/credential delivery; applications protect references; Operations coordinates failures. Existing Secret names establish neither validity nor permission to read/replace them. No automatic token refresh or production rotation is implemented.
 
-Ask: “What do both teams need to know before we call this stream usable?”
+## Slides 17–21 Observation incidents and closure
 
-| Agreement | Explain to the tenant |
-|---|---|
-| Ownership | Producer owns event accuracy/schema changes; consumer owns processing; platform owner operates the service. Name contacts for all three. |
-| Connection and access | Deliver endpoints, exact topic/group, schema/version and mounted credential/CA references. Registry access does not grant Kafka or Argo permissions. |
-| Rates and sizes | Agree the supported envelope and client backpressure. Existing 64 KiB/s producer and 256 KiB/s consumer quota fields are broker/principal controls, not reserved tenant bandwidth. |
-| Retention and replay | Six-hour retention limits replay. Existing lag, outage and catch-up must fit; retain required business archives separately. |
-| Processing and commits | Broker ACK, consumer receipt, durable effect and offset commit are different checkpoints. Real applications need retry/idempotency/replay design. |
-| Availability | RF2/minISR2/acks=all means writes cannot succeed with only one in-sync replica. Do not weaken durability casually to restore writes. |
-| Changes | Review YAML and schema changes with the right owners, identify impact/window/rollback and use authorized manual Argo sync. |
-| Support and evidence | Agree hours, responder/escalation and custody. Sandbox owner is primary with no backup; external notifications are disabled. Evidence minimum hold is seven days; no automatic deletion authority. |
+Slide 17 preserves the historical namespace CPU screenshot as infrastructure visibility, not a custom recording rule or capacity proof. The source defines six broker recorded series: scrape problem, missing metric families, under-minimum ISR, under-replication, offline partitions and active-controller count. Full quorum progress is not established by controller count.
 
-Do not imply a production SLA from sandbox ownership. A tenant sees value because it receives the connection package and these operating rules together, rather than a broker endpoint alone.
+There are no component recording rules for storage/latency, CPU/memory, Registry/PostgreSQL health, certificate expiry, client lag/oldest age or business-processing outcomes. Principal quota metrics have raw exporter mappings rather than recording rules. Refer to the [operations coverage table](../../operations.md#recording-rule-coverage) for exact names and required other observations. External notification routing is not configured; query/access and thresholds remain open.
 
-## Answer the likely questions
+Slide 18's flow is **report → investigate → reconcile → authorize**. Operations coordinates; Platform supplies configuration/access/infrastructure findings; application owners reconcile journal/ACKs/receipts/commits. Preserve partial outcomes before separately authorized retry/replay. Retain the existing evidence PVC plus workspace exports/hashes under the minimum seven-day hold; expiry permits no deletion. Do not reset offsets, overwrite receipts, replace credentials or restart old collectors as an implicit repair.
 
-**“Is Warehouse a separate deployed business application?”** It is a logical consumer role in this demo executable. Its business-like effect is a durable JSON receipt, not a production inventory database. Separate application deployments and business persistence are implementation work for the real application.
+Slide 19 retains bounded producer `acks=all`, idempotence disabled, zero native retries and one send/event; single consumer/manual partition 0, exclusive Empty/caught-up group and durable receipt before commit. Ongoing buffering/retry/scaling design is deferred. Six-hour retention must cover unread age, outage and catch-up; with one ISR, RF2/minISR2 can make `acks=all` writes unavailable. Preserve no-loss and recovery objectives without generalizing one scoped follower restart to every failure.
 
-**“What wire format did it use?”** Avro binary inside the explicit `kaas-avro-envelope-v1` JSON/base64 envelope with schema reference/hash. It is not native Apicurio/Confluent SerDes framing. The JSON event shown in the walkthrough is decoded content.
+Slide 20 describes the reviewed manual connection handoff, not a portal. Slide 21 closes with **“Reviewed for the bounded demonstration; deferred items remain open.”** Contacts/custody/access/support, ongoing capacity, real database and automated recovery remain open. No production SLA, new run or environment action follows from review.
 
-**“Did we demonstrate onboarding too?”** The service configuration and owner-driven GitOps workflow exist, but this run reused already provisioned tenant-A resources. No new request-to-provision lifecycle or tenant portal was exercised.
+## Sources and presentation scope
 
-**“Can tenant B consume tenant A's event?”** That is not this use case. Warehouse used tenant A's permitted consumer and literal group. Tenant B remains a separate access scope.
-
-**“Is it production ready?”** The integrated four-event path passed and the scoped sandbox handover is accepted with limitations. This is not production capacity, 24-hour continuity, exactly-once database behavior or every recovery/storage scenario. A scoped follower-restart result must not be generalized to all failures.
-
-**“Why was there an earlier failed Job?”** The first attempt stopped before producing data. A corrected consumer initialization passed this bounded retry. The earlier result is preserved for traceability; it is not the current outcome. Keep debugging history in the appendix unless asked.
-
-## Close on the service outcome
-
-“Orders sent an agreed event through an access-controlled stream. Warehouse used the same definition and proved its processing progress. GitOps, identity, Registry and Kafka support that one application journey. The service owner owns scope/agreement; Platform owns technical configuration/access/trust; Operations coordinates observation/incidents; application teams own event meaning and business behavior.”
-
-## Evidence and document scope
-
-Source: published `kaas` commit `858eeeb65d6b5ccb0274b5c7034cfd70b1cd862c`, run `owfix1-20261204-115639`. [Run report](../../demos/orders-warehouse-owfix1-2026-12-04/README.md), [reconciliation](../../demos/orders-warehouse-owfix1-2026-12-04/reconciliation.json), [journal](../../demos/orders-warehouse-owfix1-2026-12-04/export/journey.jsonl) and the unmodified screenshots linked above provide the recorded result. The exported files came from fsynced originals on the existing PVC; no independent post-exit remount/reread was performed.
-
-Both demo Jobs were recorded suspended: `kaas-orders-warehouse-a-e907775` and `kaas-orders-warehouse-a-owfix1`. This guide update uses saved evidence only; it does not perform a new live check. This documentation revision changes no cluster resource, test, run or deployment; Git publication does not authorize any of those actions. The historical `kaas-demo` repository remains unchanged. The updated PowerPoint reflects this same bounded result; the previous deck is retained as an archive.
+Revised deck: `kaas` commit `d5da7d3`. Historical demo evidence publication: `858eeeb65d6b5ccb0274b5c7034cfd70b1cd862c`, run `owfix1-20261204-115639`; [run report](../../demos/orders-warehouse-owfix1-2026-12-04/README.md). Both Jobs were recorded suspended: `kaas-orders-warehouse-a-e907775` and `kaas-orders-warehouse-a-owfix1`. These guides use saved material; they perform no live check, test, token refresh, deployment or rerun, and change neither the environment nor `kaas-demo`. Git publication is documentation work, not execution authority.
