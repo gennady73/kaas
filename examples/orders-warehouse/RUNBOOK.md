@@ -1,3 +1,5 @@
+> Current source uses `DEMO-<tenant>-<runId>-<sequence>` order IDs with unique run IDs. Existing image pins and saved results predate this source-only update. Do not run the old image expecting the new format; a reviewed rebuild and separate execution authorization are required.
+
 > **Current status:** schema v1/rules publication is complete. Use the [schema/delivery update](../../packaging/orders-warehouse/SCHEMA-DELIVERY.md) for prepared token/CA delivery and remaining runtime steps; older publication instructions below are reproduction guidance. Runtime remains disabled.
 
 # Future execution handoff — held

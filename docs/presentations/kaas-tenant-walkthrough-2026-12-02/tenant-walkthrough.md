@@ -160,7 +160,7 @@ One event describes an order such as:
 {"eventId":"owfix1-20261204-115639-0","orderId":"DEMO-a-0","occurredAt":"2026-12-04T11:56:56Z"}
 ```
 
-This JSON illustrates the decoded event. The transmitted value uses the explicit `kaas-avro-envelope-v1` application format: a JSON envelope containing the schema reference/hash and base64 Avro binary. It is not a native Apicurio or Confluent SerDes wire format.
+This JSON illustrates the decoded event from the recorded run. Its tenant/sequence-only order ID is historical. Current source uses `DEMO-<tenant>-<runId>-<sequence>` so new runs represent new orders; that source update has not been built or run. The transmitted value uses the explicit `kaas-avro-envelope-v1` application format: a JSON envelope containing the schema reference/hash and base64 Avro binary. It is not a native Apicurio or Confluent SerDes wire format.
 
 **Operating contract:** distinguish broker acknowledgement, consumer receipt, durable application processing and committed offset. Warehouse commits only after its receipt is durable. Applications must still define retry, idempotency and replay behavior for a real database or business action; this small run is not an exactly-once business-transaction guarantee.
 

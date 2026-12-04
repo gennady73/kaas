@@ -1,5 +1,7 @@
 # Orders → Warehouse image and runtime package
 
+**Order-ID source update:** current source generates `orderId` as `DEMO-<tenant>-<runId>-<sequence>` (for example, `DEMO-a-demo-20261204-01-0`). Use unique run IDs so separate runs represent new orders. Event-ID generation is unchanged. The recorded successful image and its receipts used tenant/sequence-only order IDs; those historical results and image pins remain unchanged. The new source has not been run or built into an image. A future image requires a reviewed source lock/build and separate execution authorization; existing templates stay disabled. Historical preparation/checksum/build records describe their original snapshots, not this new source.
+
 **The corrected bounded sandbox demo passed:** four events,1212valuebytes,10seconds; offsets6029→6033, final lag0, no missing/duplicate/unresolved records. [Results, reconciliation and screenshots](../../docs/demos/orders-warehouse-owfix1-2026-12-04/README.md).
 
 Both live Jobs are suspended. The checked-in tenant/runtime/approval templates remain disabled: suspend=true, arming/runtime=false, no authority/current baseline and no -execute argument. Nothing here automatically runs another workload. Leave kaas-demo unchanged.

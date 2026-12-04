@@ -30,7 +30,7 @@ The [tested Avro definition](../examples/orders-warehouse/order-created-v1.avsc)
 | Field | Agreed meaning |
 |---|---|
 | `eventId` | Unique per business event; preserve across retries, redelivery and replay. The bounded demo retains run-ID plus sequence generation with unique run IDs. Ongoing ID generation is deferred. |
-| `orderId` | Identifies the order; different events for one order share its order ID and have distinct event IDs. The demo retains synthetic order identifiers. |
+| `orderId` | Identifies the order; different events for one order share its order ID and have distinct event IDs. Current demo source uses `DEMO-<tenant>-<runId>-<sequence>` so distinct run IDs represent new orders. This source update is not yet built into the recorded demo image or exercised by a run. |
 | `occurredAt` | Time Orders successfully saved and accepted the order, in RFC3339 UTC; preserve across retries/replay. Publication and consumption times are separate. |
 
 Preserve the original event when a later correction/cancellation occurs. Express that later transition as a separate event with a new event ID, the same order ID and its own transition time. These are agreed principles; correction/cancellation event types, schemas, linkage and Warehouse compensation are not implemented by the tested example.

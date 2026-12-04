@@ -389,7 +389,7 @@ func journey(ctx context.Context, c Config) error {
 		if ctx.Err() != nil {
 			return errors.New("deadline_or_stop")
 		}
-		want := Order{EventID: fmt.Sprintf("%s-%d", c.RunID, seq), OrderID: fmt.Sprintf("DEMO-%s-%d", c.Tenant, seq), OccurredAt: time.Now().UTC().Format(time.RFC3339)}
+		want := Order{EventID: fmt.Sprintf("%s-%d", c.RunID, seq), OrderID: fmt.Sprintf("DEMO-%s-%s-%d", c.Tenant, c.RunID, seq), OccurredAt: time.Now().UTC().Format(time.RFC3339)}
 		payload, e := avro.Marshal(oschema, want)
 		if e != nil {
 			return errors.New("serialize")
