@@ -1,0 +1,40 @@
+[
+  {
+    "namespace": "kaas-demo",
+    "name": "kaas-test-support-archive-20261204-163128d1",
+    "uid": "5d181534-b0d2-4d47-a9b1-a24235a4efcd",
+    "resourceVersion": "2398655",
+    "http_status": 201,
+    "creationTimestamp": "2026-12-04T07:15:48Z",
+    "readback_verified_utc": "2026-12-04T07:15:50.103917+00:00",
+    "archive_sha256": "163128d12f7f2a8557c2139739535f8121bd41f7629807193adc9b93db7a7e8f",
+    "archive_bytes": 101330,
+    "original_ConfigMaps": 46,
+    "objects_decompressed_identical": true,
+    "immutable": true,
+    "no_owner_or_finalizer": true,
+    "no_gitops_tracking": true,
+    "retain_until_at_least_utc": "2026-12-11T08:15:47.386456+00:00",
+    "no_automatic_expiry": true,
+    "workspace_copy": "docs/reviews/c8-test-support-review-2026-12-04/private-restore/kaas-demo-archive.json.gz"
+  },
+  {
+    "namespace": "kaas-r3-negative-peer",
+    "name": "kaas-test-support-archive-20261204-a12fb413",
+    "uid": "fe45a6a8-00f1-4c56-9471-e2d4e63f63b9",
+    "resourceVersion": "2398668",
+    "http_status": 201,
+    "creationTimestamp": "2026-12-04T07:15:51Z",
+    "readback_verified_utc": "2026-12-04T07:15:51.691889+00:00",
+    "archive_sha256": "a12fb413e930863f71c8e7f28f129395018369c62dac35f67b1bba7b7a57621b",
+    "archive_bytes": 3910,
+    "original_ConfigMaps": 1,
+    "objects_decompressed_identical": true,
+    "immutable": true,
+    "no_owner_or_finalizer": true,
+    "no_gitops_tracking": true,
+    "retain_until_at_least_utc": "2026-12-11T08:15:50.607607+00:00",
+    "no_automatic_expiry": true,
+    "workspace_copy": "docs/reviews/c8-test-support-review-2026-12-04/private-restore/kaas-r3-negative-peer-archive.json.gz"
+  }
+]

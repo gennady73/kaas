@@ -1,0 +1,895 @@
+[
+  {
+    "utc": "2026-12-04T07:16:44.835609+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-continuity-15m-20261125074735-d966",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "5eeb1ad6-ac52-4525-928f-2e93ea5df3b4",
+        "resourceVersion": "837509"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "c1563935ab103f6d2d70ef2439ecbd1156774a8b4c93442b29ae829e1b8c2539",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "5eeb1ad6-ac52-4525-928f-2e93ea5df3b4",
+    "absence_verified_utc": "2026-12-04T07:18:27.402001+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:16:47.232121+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-continuity-15m-20261125074735-d966-watch",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "b64bc54e-f40a-4b75-952c-cd2ca52133bf",
+        "resourceVersion": "837614"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "1cab5b544e5e291f37825c92fe9a5e6e6a047a17209a86bd88d6e413b4ff7213",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "b64bc54e-f40a-4b75-952c-cd2ca52133bf",
+    "absence_verified_utc": "2026-12-04T07:18:27.402014+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:16:49.658443+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-continuity-15m-20261125081237-5917",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "46c6df68-4232-449b-935e-a1daa5748964",
+        "resourceVersion": "845428"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "0406feff341073b65bcc40386aed7069ddf4a7fabd45fa7b63956dc6f2ba2168",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "46c6df68-4232-449b-935e-a1daa5748964",
+    "absence_verified_utc": "2026-12-04T07:18:27.402018+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:16:51.988044+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-continuity-15m-20261125081237-5917-watch",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "39fb6e79-c0b2-468f-aaf0-6ebce3fad204",
+        "resourceVersion": "845491"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "f235352a77fe1d6625d8aab5c0de60fa86a3b9509f23da98761919163b983323",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "39fb6e79-c0b2-468f-aaf0-6ebce3fad204",
+    "absence_verified_utc": "2026-12-04T07:18:27.402020+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:16:54.343068+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-continuity-24h-20261124170112-1a83",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "b8996680-ed5e-4311-8418-77b0775822bc",
+        "resourceVersion": "565294"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "946341973ee50130d90b7ef07cc7dbf5ab06cc76232dd6dde46cc10cf51b9f96",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "b8996680-ed5e-4311-8418-77b0775822bc",
+    "absence_verified_utc": "2026-12-04T07:18:27.402022+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:16:56.712753+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-continuity-24h-20261124170112-1a83-watch",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "d2a83c9a-fb0b-475c-b00a-bd6d8c08739e",
+        "resourceVersion": "567731"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "2d9bbb37b19983feae4d8602602775be51aa90a148dc7b5497b5dfb5c1b5630a",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "d2a83c9a-fb0b-475c-b00a-bd6d8c08739e",
+    "absence_verified_utc": "2026-12-04T07:18:27.402023+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:16:59.074842+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-continuity-24h-20261125083551-5d08",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "7a0666e0-5cd7-49e4-9118-49ee490945d1",
+        "resourceVersion": "852747"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "34b09b3d712243830b44d2bbd98374da7b41cce755e26387e3508a24b503df26",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "7a0666e0-5cd7-49e4-9118-49ee490945d1",
+    "absence_verified_utc": "2026-12-04T07:18:27.402025+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:17:01.394194+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-continuity-24h-20261125083551-5d08-watch",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "6806ae6b-8704-4fc6-8ce1-5aa0aed0688d",
+        "resourceVersion": "852807"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "1b05b1c5b2f7c0a280c19be5ed46e1d23bace94dbf66d3e31a3ad34bf86e5ff2",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "6806ae6b-8704-4fc6-8ce1-5aa0aed0688d",
+    "absence_verified_utc": "2026-12-04T07:18:27.402027+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:17:03.520088+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-r2-client-arming-02e2e2f-r2",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "90126cca-4a93-4247-b89e-adacb896feb4",
+        "resourceVersion": "1090412"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "45275bf159735ed53a6a2c1522f207f969312d2814880ce5853ee9e58bc2592d",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "90126cca-4a93-4247-b89e-adacb896feb4",
+    "absence_verified_utc": "2026-12-04T07:18:27.402028+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:17:05.535323+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-r2-client-arming-05a3f2d-r2",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "5d3c227f-9310-4c8a-a0a8-93681c463375",
+        "resourceVersion": "1116116"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "45275bf159735ed53a6a2c1522f207f969312d2814880ce5853ee9e58bc2592d",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "5d3c227f-9310-4c8a-a0a8-93681c463375",
+    "absence_verified_utc": "2026-12-04T07:18:27.402030+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:17:07.526404+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-r2-client-arming-351528d-r2",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "4356d57c-f927-49ee-8fa6-b4114fb1a801",
+        "resourceVersion": "1103752"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "45275bf159735ed53a6a2c1522f207f969312d2814880ce5853ee9e58bc2592d",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "4356d57c-f927-49ee-8fa6-b4114fb1a801",
+    "absence_verified_utc": "2026-12-04T07:18:27.402031+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:17:09.530407+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-r2-client-bounded-arming-20261126",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "393df751-c7fc-4332-a72c-754cbdf27257",
+        "resourceVersion": "1077455"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "45275bf159735ed53a6a2c1522f207f969312d2814880ce5853ee9e58bc2592d",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "393df751-c7fc-4332-a72c-754cbdf27257",
+    "absence_verified_utc": "2026-12-04T07:18:27.402033+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:17:11.548748+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-r2-execution-02e2e2f-r2",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "d4833803-8732-4880-a1de-8a8a3551e8e7",
+        "resourceVersion": "1090445"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "a34ca6197557d811cc369d0d5cafc417cfbb0eb2221789f11a248c87d564ff45",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "d4833803-8732-4880-a1de-8a8a3551e8e7",
+    "absence_verified_utc": "2026-12-04T07:18:27.402035+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:17:13.545659+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-r2-execution-05a3f2d-r2",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "43cc90ab-ad79-4899-bd2e-482b5715d9a9",
+        "resourceVersion": "1116137"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "e721dfa1f2ed6df60020ab5f9433e547bc7a285894d7473059980050e31c435f",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "43cc90ab-ad79-4899-bd2e-482b5715d9a9",
+    "absence_verified_utc": "2026-12-04T07:18:27.402037+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:17:15.539708+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-r2-execution-351528d-r2",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "7e810f9d-50fd-4434-8afd-0dc75cdd891d",
+        "resourceVersion": "1103776"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "573fc9117e05cb1913bbc7f43c4dfabf8fd3a4cca64db3454fb6bc9c191abca4",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "7e810f9d-50fd-4434-8afd-0dc75cdd891d",
+    "absence_verified_utc": "2026-12-04T07:18:27.402038+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:17:17.601176+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-r2-execution-bounded-20261126",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "1ea3c0c7-c028-4f18-975e-162ddf298bbd",
+        "resourceVersion": "1077490"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "064b7d6c236f1fde1e243a733f8a179d0e1dfde3fd53fa9615309df926c7f548",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "1ea3c0c7-c028-4f18-975e-162ddf298bbd",
+    "absence_verified_utc": "2026-12-04T07:18:27.402040+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:17:19.811873+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-r3-admin-v1-r1-armed-20261201",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "b3e7357f-0415-4b1c-8f60-f8deb682963b",
+        "resourceVersion": "1620760"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "f337d6bbcfbdcaaad6d35214057d2f418095c5162b494d9ef1c9504ae335c3c0",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "b3e7357f-0415-4b1c-8f60-f8deb682963b",
+    "absence_verified_utc": "2026-12-04T07:18:27.402041+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:17:22.129622+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-r3-auth-96b046d-r1-armed-20261130",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "335a6d80-dff0-4ea2-b7af-89be1440b004",
+        "resourceVersion": "1515267"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "c19a1cf2feb1162252c2c531aaac9338ef2ec1ea28688701860323eaaaa5e714",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "335a6d80-dff0-4ea2-b7af-89be1440b004",
+    "absence_verified_utc": "2026-12-04T07:18:27.402043+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:17:24.487549+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-r3-meta-v1-r1-armed-20261201",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "387fd1ea-a69d-48ff-850f-048f774be24d",
+        "resourceVersion": "1615836"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "5cab52abe5165ba25da5d843049f15adbd11a3e12cc9d2aad856e28557723be1",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "387fd1ea-a69d-48ff-850f-048f774be24d",
+    "absence_verified_utc": "2026-12-04T07:18:27.402045+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:17:26.819076+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-r3-net-h-negative-v1-armed-20261201",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "a92c3938-62d5-4911-a67a-92ea113ffb04",
+        "resourceVersion": "1638469"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "c1aecfb19b733f480144a290995b586d9f311082374c033afae485e077c181e9",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "a92c3938-62d5-4911-a67a-92ea113ffb04",
+    "absence_verified_utc": "2026-12-04T07:18:27.402046+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:17:28.937447+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-r3-net-h-negative-v2-armed-20261201",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "3108fceb-2869-40b7-9014-b557e3b49b54",
+        "resourceVersion": "1666988"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "e674b4789489fe2dc9bac4e908a6c7dc2f0165484b026ea8747cb5e06ba4dffa",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "3108fceb-2869-40b7-9014-b557e3b49b54",
+    "absence_verified_utc": "2026-12-04T07:18:27.402048+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:17:31.111716+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-r3-net-h-positive-after-v1-armed-20261201",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "0f8d587e-2813-45d1-b163-8fb89f5b4c04",
+        "resourceVersion": "1638511"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "c5f46a69506aa25202a4980f71803ab59791b1c5dfcd7f07f55fc1ff72a945e1",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "0f8d587e-2813-45d1-b163-8fb89f5b4c04",
+    "absence_verified_utc": "2026-12-04T07:18:27.402049+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:17:33.226799+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-r3-net-h-positive-after-v2-armed-20261201",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "30a8d5cc-dca1-4d29-b5ab-d23ff2db3357",
+        "resourceVersion": "1667025"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "1c0c9f04d2a386d793e3cd7afb60bcf3e79b9441482eb58e086d48e0fd1e7be0",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "30a8d5cc-dca1-4d29-b5ab-d23ff2db3357",
+    "absence_verified_utc": "2026-12-04T07:18:27.402051+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:17:35.383581+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-r3-net-h-positive-before-v1-armed-20261201",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "68f81eb8-d0b8-43cc-8892-ee3271a5601f",
+        "resourceVersion": "1638427"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "80eba19e0b4cefbfd1dba180e209939e9e8dc2d1186cf648ad375eb83a7c3542",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "68f81eb8-d0b8-43cc-8892-ee3271a5601f",
+    "absence_verified_utc": "2026-12-04T07:18:27.402052+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:17:37.557911+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-r3-net-h-positive-before-v2-armed-20261201",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "77d46b02-c413-4f5d-ac32-619c94f86394",
+        "resourceVersion": "1666947"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "762bbb1ee1068a872d068a33d04639791f6b292308d98a1a16b668dacdb086a8",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "77d46b02-c413-4f5d-ac32-619c94f86394",
+    "absence_verified_utc": "2026-12-04T07:18:27.402054+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:17:39.732926+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-r3-net-k-positive-after-v1-armed-20261201",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "15ae6139-4c6d-4816-904b-54bfe8655a8b",
+        "resourceVersion": "1642522"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "e5302fc94c1dcbdb6651e6c2f83ee5d43d502170773f0f50b6babe5c0d1fe8e1",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "15ae6139-4c6d-4816-904b-54bfe8655a8b",
+    "absence_verified_utc": "2026-12-04T07:18:27.402055+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:17:41.944705+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-r3-net-k-positive-before-v1-armed-20261201",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "4e61c1f3-97cc-484c-874e-54bf3894cef0",
+        "resourceVersion": "1642449"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "f3cd3fa14c16c32cf02e300988a87fb9e873a6022d1ebf228078cc65d2d0a145",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "4e61c1f3-97cc-484c-874e-54bf3894cef0",
+    "absence_verified_utc": "2026-12-04T07:18:27.402057+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:17:43.955256+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-r304-arm-20261201-1928",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "789e2e50-6ef0-4dc9-8ed7-eb055b0937b2",
+        "resourceVersion": "1850493"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "45275bf159735ed53a6a2c1522f207f969312d2814880ce5853ee9e58bc2592d",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "789e2e50-6ef0-4dc9-8ed7-eb055b0937b2",
+    "absence_verified_utc": "2026-12-04T07:18:27.402059+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:17:45.942693+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-r304-arming-20261201-1646",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "4ce7bb1e-997d-4476-83f9-d9aec02de9fa",
+        "resourceVersion": "1794823"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "45275bf159735ed53a6a2c1522f207f969312d2814880ce5853ee9e58bc2592d",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "4ce7bb1e-997d-4476-83f9-d9aec02de9fa",
+    "absence_verified_utc": "2026-12-04T07:18:27.402060+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:17:48.131511+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-r304-drain-20261201-1924",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "2647dfe2-dc0a-4775-af33-57c944c485ed",
+        "resourceVersion": "1849112"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "05caa67dce5602deff900728e6b9e209b5495302a920307f50a9e02bbe6a3d61",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "2647dfe2-dc0a-4775-af33-57c944c485ed",
+    "absence_verified_utc": "2026-12-04T07:18:27.402062+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:17:50.127073+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-r304-drain-arm-20261201-1924",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "d973a405-a079-4273-ac8f-ffddca6efbb8",
+        "resourceVersion": "1849114"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "45275bf159735ed53a6a2c1522f207f969312d2814880ce5853ee9e58bc2592d",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "d973a405-a079-4273-ac8f-ffddca6efbb8",
+    "absence_verified_utc": "2026-12-04T07:18:27.402063+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:17:52.107915+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-r304-metadata-20261201",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "22460ced-0fd5-4e5d-863d-0d8035f1ecc4",
+        "resourceVersion": "1794394"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "150d0ceb1149a0eb1504b9dbcc88abe390f628ee152d8c20f7c32f1cfd145b91",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "22460ced-0fd5-4e5d-863d-0d8035f1ecc4",
+    "absence_verified_utc": "2026-12-04T07:18:27.402065+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:17:54.114985+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-r304-runtime-20261201-1646",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "b03f8a5c-7974-4bb3-bf10-0f3d82eb85f1",
+        "resourceVersion": "1794821"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "29332918e1035426b9d0b3717366bdbf3be784ecfde9b71c38cbeb5b18bd8b85",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "b03f8a5c-7974-4bb3-bf10-0f3d82eb85f1",
+    "absence_verified_utc": "2026-12-04T07:18:27.402066+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:17:56.118523+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-r304-runtime-20261201-1928",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "dc5155ec-4576-4f18-8bf5-913ace06380b",
+        "resourceVersion": "1850491"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "066f066716c5a44c5efe27aff8fc7db80974f5030dbdb3d02e9c30fd7b1d5ffa",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "dc5155ec-4576-4f18-8bf5-913ace06380b",
+    "absence_verified_utc": "2026-12-04T07:18:27.402068+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:17:58.135519+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-r305-arm-20261201a",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "c3a28eff-4ecb-45f9-8ba0-2e8165ecac16",
+        "resourceVersion": "1890035"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "45275bf159735ed53a6a2c1522f207f969312d2814880ce5853ee9e58bc2592d",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "c3a28eff-4ecb-45f9-8ba0-2e8165ecac16",
+    "absence_verified_utc": "2026-12-04T07:18:27.402069+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:18:00.223689+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-r305-arm-20261202q1",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "6fc83bad-5799-40e0-967f-9033e5bc64ea",
+        "resourceVersion": "2039654"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "45275bf159735ed53a6a2c1522f207f969312d2814880ce5853ee9e58bc2592d",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "6fc83bad-5799-40e0-967f-9033e5bc64ea",
+    "absence_verified_utc": "2026-12-04T07:18:27.402071+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:18:02.410909+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-r305-run-20261201a",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "8e94047a-56e1-4d70-be41-a74d5639c308",
+        "resourceVersion": "1890030"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "8e3d1a895977b6457ab516c74b7c88521960816ac4c92606a98fb3c33c34bcff",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "8e94047a-56e1-4d70-be41-a74d5639c308",
+    "absence_verified_utc": "2026-12-04T07:18:27.402072+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:18:04.782509+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-r305-run-20261202q1",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "7c829752-3b10-4fde-b47d-a187f4e67d8e",
+        "resourceVersion": "2039651"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "f66edb777ec10403d248677b74d7a20387ae9c9e5c49f97de20bfa1f2b00da53",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "7c829752-3b10-4fde-b47d-a187f4e67d8e",
+    "absence_verified_utc": "2026-12-04T07:18:27.402074+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:18:07.022577+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-r305-topology-20261201",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "970ff1c8-5ae5-42dc-890f-1ef8721f8973",
+        "resourceVersion": "1881065"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "f5eb5c0f09fc139f6b3016f7ce6887b8885f5df00b5847139161d0f26d7cc330",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "970ff1c8-5ae5-42dc-890f-1ef8721f8973",
+    "absence_verified_utc": "2026-12-04T07:18:27.402075+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:18:09.367563+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-r307-r307-20261203a-inspect-after",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "d514869d-bc25-4074-b927-f2fb1ce47e14",
+        "resourceVersion": "2139757"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "d9a02dd1984b709653b607845ae65867e72b5cc73d1618b400e1c56265c08fd5",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "d514869d-bc25-4074-b927-f2fb1ce47e14",
+    "absence_verified_utc": "2026-12-04T07:18:27.402077+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:18:11.709163+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-r307-r307-20261203a-inspect-before",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "202b10fb-c8fb-4854-aa0b-de4b29c7f8ca",
+        "resourceVersion": "2139008"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "ce9b14354a2e5d3c891f50365d9e41a1cde2328aea5d2d5e802d9f8df227b3fe",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "202b10fb-c8fb-4854-aa0b-de4b29c7f8ca",
+    "absence_verified_utc": "2026-12-04T07:18:27.402078+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:18:14.062045+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-r307-r307-20261203a-recover",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "6555daa7-4993-492b-babc-f38cd03cde52",
+        "resourceVersion": "2139613"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "8fe4b886daa3f2f1218ca1b38912e37fce1590597bb9a8d10393ae4be95461fc",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "6555daa7-4993-492b-babc-f38cd03cde52",
+    "absence_verified_utc": "2026-12-04T07:18:27.402080+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:18:16.414863+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-r307-r307-20261203a-seed",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "46e5455a-6e02-41c6-871b-03a5f9c402ba",
+        "resourceVersion": "2139126"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "3fac2e7b5f443beeb7818cb4c4335e166e0e55656ed1f7fc4b43d2d1515b1ef9",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "46e5455a-6e02-41c6-871b-03a5f9c402ba",
+    "absence_verified_utc": "2026-12-04T07:18:27.402082+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:18:18.739845+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-smoke-20261123-a",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "bec84bf7-81b2-48b5-8c1a-938aa339505d",
+        "resourceVersion": "465938"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "820d1fe6313e8d0dbb35a13412860fe50e602358a33ab9e9f4c1a6dd3301e24d",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "bec84bf7-81b2-48b5-8c1a-938aa339505d",
+    "absence_verified_utc": "2026-12-04T07:18:27.402084+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:18:20.926574+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-smoke-20261123-b",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "140ba8ba-1d40-411e-a7a4-f035db6b78aa",
+        "resourceVersion": "469798"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "94892bd5fb2031da8aaaadf8536f3bcef0a3686324cbf9f78ce6235e1d9687bb",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "140ba8ba-1d40-411e-a7a4-f035db6b78aa",
+    "absence_verified_utc": "2026-12-04T07:18:27.402085+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:18:23.126327+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-demo/configmaps/kaas-smoke-20261124-c",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "ed09f25c-ae18-4562-b288-b91434671905",
+        "resourceVersion": "512352"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "34d8c1d1633ed7a672d1b866c4f286d99474b49b9bd9b7656407c86b656f23fe",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "ed09f25c-ae18-4562-b288-b91434671905",
+    "absence_verified_utc": "2026-12-04T07:18:27.402087+00:00"
+  },
+  {
+    "utc": "2026-12-04T07:18:24.916962+00:00",
+    "method": "DELETE",
+    "path": "/api/v1/namespaces/kaas-r3-negative-peer/configmaps/kaas-r3-net-k-negative-v1-armed-20261201",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "bc13576c-e470-441f-b9c7-d3ef29c8dc5c",
+        "resourceVersion": "1642484"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "data_sha256": "d10bd63d675266be711e61deb985217779b2138f2377e92bf14ecae4327df99e",
+    "both_archive_copies_verified_before_this_DELETE": true,
+    "http_status": 200,
+    "response_uid": "bc13576c-e470-441f-b9c7-d3ef29c8dc5c",
+    "absence_verified_utc": "2026-12-04T07:18:27.402088+00:00"
+  }
+]

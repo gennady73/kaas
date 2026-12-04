@@ -1,20 +1,23 @@
 # Remaining cleanup — December 4, 2026
 
-**KaaS is already running. Cleanup is housekeeping, not another deployment or qualification gate.** Phases 1, 2 and the narrow Phase 3 Argo retirement are complete. Saved observations and their dates are retained; this review/publication makes no new cluster checks.
+**Phases 1, 2, 3 and 3B are complete. Cleanup can stop here; KaaS is already usable.** No mandatory cleanup step remains before using the service. This document summarizes saved results, not a new runtime observation.
 
-| Item | State | Smallest next decision/action |
+| Item | Current disposition | What would be needed if requested |
 |---|---|---|
-| Phase 3B run-only ConfigMaps | Prepared, disabled; 47 removal candidates, 26 held | Approve or retain. If approved, refresh dependencies, create/read back the two namespace archives, then perform exact guarded removals. No workload tests/restarts needed |
-| Other support resources | Retained; not established as unused | Optional later ownership/reference review of specific SAs/RBAC/policies. Preserve credentials and all evidence-restoration/default/shared dependencies. Do not delete namespace-wide or by prefixes |
-| Build/image history and two old Build-owned Pods | Retained | Optional separate review; account for logs and live/rollback image references before proposing anything. Historical inventory: 8 Builds, 7 BuildConfigs, 7 ImageStreams; current support review confirms Builds/BuildConfigs/Pods, not a fresh image-pruning analysis |
-| Legacy smoke topics/user and observer account | Retained intentionally | No action under current credential/data preservation. Any future removal/revocation needs an explicit access/data decision; observer Application retirement did not revoke its account |
-| Evidence Deployments/Services/configuration and recording-rule support | Deployments zero, restore dependencies retained | Keep while retrieval/custody is required. Final retirement is optional and needs a separately scoped dependency/custody decision |
-| All PVCs/PVs and archive data | Protected; storage release excluded | Keep. No automatic deletion when custody deadlines pass. Do not treat this as a pending approval request for destruction |
+| Test Jobs/terminal Pods | Phase 1complete:56 Jobs / 22 owned Pods retired after archival | No repeat |
+| Evidence compute | Phase2complete:both Deployments zero, data/restore dependencies retained | No further action while retrieval/custody is needed |
+| Test Argo registration/projects | Phase 3complete:one Application / two unused AppProjects retired | No repeat; keep ten required Applications |
+| Run-input ConfigMaps | Phase 3Bcomplete:47 originals replaced by two verified immutable namespace archives,26 heldmaps unchanged | Preserve archives and26 heldmaps; no repeat |
+| Other test support | Retained; no unused/removal verdict | Optional object-specific dependency review of selected SAs/RBAC/policies; preserve credentials/default/shared/evidence-restore dependencies |
+| Build/image history and two Build-owned Pods | Retained | Optional separate log/image/rollback-reference review before proposing removal; no image pruning authorized |
+| Legacy smoke topics/user and observer account | Intentionally retained | Any later topic removal or credential revocation needs an explicit data/access decision; not pending under current preservation scope |
+| Evidence Services/configuration/recording-rule support | Intentionally retained with restoration dependencies | Optional final-retirement decision only after custody/access/dependency review |
+| All PVCs/PVs and archives | Protected; storage release excluded | Keep. No automatic deletion at retention expiry; no destruction approval is being requested |
 
-The **next concrete optional step is only Phase 3B approval/execution**. It can also be declined: leaving unused ConfigMaps does not affect the service. Cleanup may stop after Phase 3B; there is no requirement to remove every historical resource before using or presenting KaaS.
+Remaining optional housekeeping has two practical groups: **support-resource review** and **build/image-history review**. Evidence-component final retirement and legacy data/access disposition are later owner choices, not service-launch blockers. The original plan's Phase4storage-release option remains excluded by current preservation instructions.
 
-The new two-copy archival form is proposed because complete live ConfigMap contents were not all present byte-for-byte in the old Job archive. Both new sandbox copies are still pending; local archive decode/readback passed during preparation. Creating two small immutable archive ConfigMaps avoids starting evidence Pods, allocating storage or changing namespace access boundaries. It introduces retained data objects, not a new test subsystem. No automatic cleanup of those archives is proposed.
+Phase 3B archive minimum holds are December 11 08:15:47/50 UTC (10:15:47/50 Israel), with no automatic expiry/deletion. Old Phase 1 minimum hold December 10 18:07:54 Israel remains for that archive. Later hold dates take precedence where applicable. Workspace copies stay local; namespace custody copies stay retained; no raw archive bytes belong in Git.
 
-Ten required Argo Applications, all 26 clean service definitions and generated dependencies, Kafka/Registry/Keycloak/monitoring, credentials/trust and all storage remain protected. Remaining production acceptance, target-specific infrastructure and application integration are separate from sandbox cleanup; this review does not reopen or expand them. C0 stays coordination-only. No specialist assignment, test, notification or cluster change is dispatched by this document.
+Ten required Argo Applications,26 clean service objects and generated dependencies, Kafka/Registry/Keycloak/monitoring, credentials/trust and all storage remain protected. Production/full SRS acceptance, target infrastructure and application integration are separate scopes, not cleanup phases reopened by this document. C0 stays coordination-only; no specialist/chat/task/test/notification is dispatched.
 
-See [Phase 3B proposal](cleanup-phase3b-approval.md), [completed Phase 3](cleanup-phase3-result.md) and [overall cleanup plan](cleanup-plan.md).
+See [completed Phase 3B](cleanup-phase3b-result.md), [completed Phase 3](cleanup-phase3-result.md) and [overall cleanup plan](cleanup-plan.md).

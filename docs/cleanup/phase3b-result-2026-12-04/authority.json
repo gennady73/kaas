@@ -1,0 +1,19 @@
+{
+  "approved_source_commit": "82ae93af013bf5377b8504d9041d7f187d072f05",
+  "user_approved_this_execution": true,
+  "create_allowlist": [
+    {
+      "namespace": "kaas-demo",
+      "name": "kaas-test-support-archive-20261204-163128d1",
+      "archive_sha256": "163128d12f7f2a8557c2139739535f8121bd41f7629807193adc9b93db7a7e8f"
+    },
+    {
+      "namespace": "kaas-r3-negative-peer",
+      "name": "kaas-test-support-archive-20261204-a12fb413",
+      "archive_sha256": "a12fb413e930863f71c8e7f28f129395018369c62dac35f67b1bba7b7a57621b"
+    }
+  ],
+  "remove_count": 47,
+  "published_controls_unchanged": true,
+  "no_tests_stops_credentials_storage_or_notifications": true
+}

@@ -1,4 +1,6 @@
-# Phase 3B — disabled test-support cleanup proposal
+# Phase 3B — historical disabled preparation
+
+**Completed:** owner approval of82ae93a was executed December4. Both archives were verified before 47source removals; see the [Phase 3B result](cleanup-phase3b-result.md). The original disabled package is preserved as preparation history. The proposal below describes the pre-approval state, not current execution status or authority to repeat it.
 
 The [complete approval package](cleanup/phase3b-2026-12-04/README.md) proposes consolidating **47 unused test-input ConfigMaps into two immutable namespace-local archive ConfigMaps**, a net reduction of **45 objects**. No Pods, Jobs, CPU/RAM reservations, PVCs, mounts or evidence-Deployment restarts are proposed.
 

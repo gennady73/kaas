@@ -1,0 +1,13 @@
+{
+  "result.json": "e6a6eaa0c454939c1ca886b27bc18088a195d424c1b2e1b3a0a32b47c9005b25",
+  "authority.json": "c4f8df177e0d2ceb3aae50e927ba87532920dbe929ff9cce27a7b7ae2cf941c4",
+  "archive-readback-receipts.json": "f6a1c502cb5f00206d7f13b9d8b3c3c0646ee8d740a7bc2b0c4cb1696ce26096",
+  "phase-barrier.json": "8d00d7dc0aebf9b876f91e796a572f9834c1723b126832ec259fca1b2a97de57",
+  "deletion-receipts.json": "2390a77acda1d5c0578b26774c44b885b8524412723c58c0ebdc41cd1fd5d758",
+  "removal-closeout.json": "575650307d716a34c712d0e9872581af1b110f0681767d6107c775ac622cc645",
+  "fresh-credential-baseline.json": "5ef87b99d05be0ab7ca438b213dc87a0dd25f4e8ea18ebddb49109da79982157",
+  "session-closeout.json": "274490bfe928b4990a2ece98e0879fdc8d29e4d2e88058bbfa7b484f63d616ea",
+  "preservation.json": "f87049060df74491abcc93f02d2caed30ee21f0739a934b59dbfc5b5ee937442",
+  "pull-credential-renewal-review.json": "7c423c39d33db05ef491127cf70555e38f3a99570f1ea8a724a2b13add2b0012",
+  "source-records.json": "ad9c990a1adea3a6f00254c723ca4721c56f0773e6cedfca40782e4160676c0d"
+}

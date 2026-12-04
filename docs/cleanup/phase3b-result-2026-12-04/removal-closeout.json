@@ -1,0 +1,10 @@
+{
+  "removed_exact_ConfigMaps": 47,
+  "all_absences_verified": true,
+  "remaining_ConfigMaps": 28,
+  "held_ConfigMaps": 26,
+  "archive_ConfigMaps": 2,
+  "both_archive_readbacks_reverified": true,
+  "no_other_kind_deleted": true,
+  "observed_utc": "2026-12-04T07:18:27.402586+00:00"
+}

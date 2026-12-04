@@ -1,0 +1,9 @@
+{
+  "both_namespace_archives_created_and_byte_readback_verified": true,
+  "workspace_original_archives_unchanged": true,
+  "all_47_sources_still_present_before_delete": true,
+  "maximum_retention_hold_utc": "2026-12-11T08:15:50.607607+00:00",
+  "tests_run": false,
+  "resource_stops": false,
+  "completed_utc": "2026-12-04T07:15:53.869697+00:00"
+}

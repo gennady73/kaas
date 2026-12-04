@@ -91,6 +91,6 @@ Stop a later cleanup on new/active work, UID/owner mismatch, a protected depende
 
 The separately approved [three-object Phase 3 result](cleanup-phase3-result.md) records observer Application retirement without cascading and removal of two unused AppProjects. All service/evidence resources, observer credentials and PVCs/PVs were retained. The [original disabled package](cleanup-phase3-approval.md) is preserved as preparation history. The broader support inventory remains review-only; no additional deletion or access/storage change is enabled.
 
-## Phase 3B prepared — no execution approval
+## Phase 3B completed — no further cleanup enabled
 
-The [disabled Phase 3B package](cleanup-phase3b-approval.md) proposes replacing 47 unused run-input ConfigMaps with two verified immutable namespace archives, preserving 26 other ConfigMaps and every credential/service/evidence/storage dependency. Both sandbox archive copies must pass before any source removal. Raw payloads stay local. No creation/removal, source sync or workload action is authorized by publication. See [remaining items and intentional holds](cleanup-remaining.md).
+The owner-approved [Phase 3B result](cleanup-phase3b-result.md) records two namespace-local immutable archives created/byte-read back before 47exact ConfigMap removals.26 heldmaps, all credentials and service/evidence dependencies and every PVC/PV preserved; final 28 maps/net 45reduction. Raw payloads remain local plus approved namespace custody copies, not Git. Original disabled preparation is retained as history. [Remaining items](cleanup-remaining.md) are optional reviews and intentional holds, not deployment prerequisites. No further creation/removal/sync/workload action is authorized by publication.

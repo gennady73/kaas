@@ -21,11 +21,11 @@ The existing shared sandbox service, distilled into a service-only repository. *
 
 The source sandbox handover was accepted with A1–A7. Its scoped client/security/schema/payload/quota/recovery results are reused with their original limits; no claim is upgraded by this copy. R3-08 remains suspended for the real environment; production acceptance remains open. See [source equivalence and provenance](docs/source-provenance.json).
 
-[Source adoption completed](docs/source-adoption.md): seven existing Applications were observed Synced/Healthy at `328468f`, with all26serviceobjects unchanged. Historical tests, probes, collectors and evidence remain in [kaas-demo](https://github.com/gennady73/kaas-demo). Its checkout is unchanged; no tests or cleanup accompanied the move. Later documentation commits do not repin the service.
+[Source adoption completed](docs/source-adoption.md): seven existing Applications were observed Synced/Healthy at `328468f`, with all 26serviceobjects unchanged. Historical tests, probes, collectors and evidence remain in [kaas-demo](https://github.com/gennady73/kaas-demo). Its checkout is unchanged; no tests or cleanup accompanied the move. Later documentation commits do not repin the service.
 
 
 [Phase 1 cleanup](docs/cleanup-phase1-result.md) retired obsolete Jobs/owned Pods. [Phase 2](docs/cleanup-phase2-result.md) stopped the two evidence Deployments after archive verification. KaaS, Services/configuration/credentials and all PVCs/PVs remain; no later cleanup is active.
 
 [Phase 3 completed](docs/cleanup-phase3-result.md): one test Argo Application and two unused AppProjects retired; observer credentials, KaaS, evidence and all PVCs/PVs preserved. No further cleanup is enabled.
 
-[Phase 3B proposal](docs/cleanup-phase3b-approval.md) is published with execution disabled: archive two namespace copies before any of the 47 proposed ConfigMap removals. [Remaining cleanup](docs/cleanup-remaining.md) separates this optional next step from intentionally retained service, credential and storage assets.
+[Phase 3B completed](docs/cleanup-phase3b-result.md):47unused run ConfigMaps consolidated into two verified immutable namespace archives;26 heldmaps/service/credentials/storage preserved. [Remaining cleanup](docs/cleanup-remaining.md) is optional housekeeping; no further cleanup is required to use KaaS.
