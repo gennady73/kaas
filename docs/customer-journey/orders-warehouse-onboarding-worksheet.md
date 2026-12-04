@@ -1,6 +1,6 @@
 # Orders to Warehouse onboarding and connection worksheet
 
-Working worksheet, version 0.6, December 4, 2026. Application owners, the platform owner and operations can use this together to complete the handoff for the existing sandbox. Companion: [customer conversation example](conversation-example.md).
+Working worksheet, version 0.7, December 4, 2026. Application owners, the platform owner and operations can use this together to complete the handoff for the existing sandbox. Companion: [customer conversation example](conversation-example.md).
 
 **Scope SET by user: bounded demonstration only.** Ongoing application workload requirements remain OPEN and deferred; they are not prerequisites for documenting this tested example. Future-use decisions below remain explicit discussion items rather than requirements to extend the demonstration.
 
@@ -34,7 +34,7 @@ Handoff: the service owner gives both application owners an agreed ownership and
 | Event time | `occurredAt` records when Orders successfully saved and accepted the order, in RFC3339 UTC. Preserve it across retries and replay; publication and consumption times are separate. | **SET by user — OrderCreated business-transition time.** |
 | Registry reference | Group `orders-warehouse-sandbox`, artifact `order-created`, version `1`. | SET and TESTED. |
 | Schema content pin | `f08db9122ec7daca094ec164403f1611af554a792779922f326ff43a36084c50` | TESTED. Go JSON decode/re-encode hash; not Avro parsing canonical form. |
-| Artifact rules | FULL validity; BACKWARD compatibility. | SET. Orders owns event meaning and semantic changes; Warehouse review is required for changes affecting consumption. **OPEN — coordinated rollout/replay procedure.** |
+| Artifact rules | FULL validity; BACKWARD compatibility. Retain the tested v1 schema and content hash for the bounded demonstration. | **SET by user for the bounded example.** Orders proposes future changes; Warehouse reviews consumption impact. Detailed rollout, compatibility validation and replay procedures remain OPEN as separate design work. |
 | Wire format | `kaas-avro-envelope-v1`: JSON containing schema group/artifact/version/hash plus base64 Avro payload. The entire envelope is the Kafka value. | **TESTED and SET by user — retain for the Orders/Warehouse example.** Standard serializer migration remains a separate design decision. |
 | Schema lookup | Each role independently retrieves and checks exact v1 content at startup. No auto-registration or `latest` lookup. | TESTED. Registry validates schema publication; application code validates event content. |
 | Warehouse effect | Exclusive per-event JSON receipt, file and directory sync, then explicit next-offset commit. | **TESTED and SET by user for the bounded demonstration.** Real Warehouse database, automated recovery and exactly-once business processing remain separate design decisions. |
@@ -122,7 +122,7 @@ Handoff: developers supply client configuration, processing/replay design and te
 |---|---|---|---|
 | Normal operation | Observe send failures, durable processing, lag and oldest unread age. | Observe broker/KRaft availability, ISR, offline partitions, resource/storage pressure, Registry/database health and certificate expiry. | Application evidence ownership is agreed above for the bounded demonstration. **OPEN — named custodians, dashboard/query and evidence access arrangements, longer-term telemetry design.** |
 | Lag or throttling grows | Bound buffering/retries; report topic/group, impact and remaining replay margin. | Review quotas, resource health and retention exposure; coordinate admission or reviewed changes. | **OPEN — thresholds and action owners based on the agreed workload.** |
-| Schema changes | Orders owns `OrderCreated`; Warehouse review is required for changes affecting consumption. Agree version and rollout/replay compatibility. | Authorized writer publishes reviewed artifact version/rules; platform operates Registry access and persistence. | Owner/reviewer roles SET by user. **OPEN — contacts and rollout procedure.** |
+| Schema changes | Keep the bounded demonstration pinned to tested v1 and its content hash. Orders proposes future changes; Warehouse reviews consumption impact. Application owners coordinate changes to schema references and code. | An authorized Registry writer publishes approved versions; Platform operates Registry access and persistence. | **SET by user for the bounded example. OPEN — contacts, detailed rollout, compatibility validation and replay procedures.** |
 | Topic/access/quota changes | Submit a reviewed Git request with impact and desired settings. | Authorized owner reviews diff, pins commit and manually syncs the existing owning Application. | **OPEN — named approver and maintenance/change route.** |
 | Incident | Supply time range, event IDs, sanitized errors, topic/group and ACK/receipt/commit context; preserve uncertain outcomes. | Diagnose service dependencies; coordinate supported recovery and record reconciliation with application owners. | **OPEN — responder/backup/escalation and application replay authority.** |
 
@@ -140,7 +140,7 @@ Complete these decisions in order; the roles above remain responsible for their 
 4. Credential responsibility split is agreed for the bounded demonstration; named custodians and rotation/revocation procedures remain open. Bounded-demonstration placement and network/trust ownership are agreed; defer ongoing placement, outside-cluster access and credential lifecycle design.
 5. Agree Warehouse persistence, retry/replay, telemetry and incident procedures.
 
-The next discussion decision is schema-change coordination for the bounded example. Remaining contacts and future-use implementation details can stay explicitly open. No rerun is required to accept the example as tested. This worksheet grants no deployment, sync, traffic or credential-refresh authority.
+The next discussion decision is whether to retain the tested run-ID/sequence event identifiers and synthetic order identifiers for the bounded example, while leaving the ongoing application ID format/generator open. Remaining contacts and future-use implementation details can stay explicitly open. No rerun is required to accept the example as tested. This worksheet grants no deployment, sync, traffic or credential-refresh authority.
 
 ## Source and validation record
 
