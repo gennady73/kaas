@@ -1,0 +1,56 @@
+{
+  "status": "PASS_PHASE3_APPROVED_ARGO_ONLY_RETIREMENT",
+  "approved_source_commit": "3b6240b7a0d8fc9f177ef05d0d0701e7ca8a97c0",
+  "executor": "C8",
+  "coordinator": "C0",
+  "removed_Argo_objects": [
+    {
+      "name": "kaas-r3-config-observer",
+      "uid": "e64408a5-bafa-4a9d-81bf-1415e293c231",
+      "orphan_propagation": true,
+      "absence_verified_utc": "2026-12-04T06:51:10.598825+00:00"
+    },
+    {
+      "name": "kaas-r3-security-observer",
+      "uid": "c5b0045e-8735-4ba7-a2c5-8dee0b2ecc10",
+      "orphan_propagation": true,
+      "absence_verified_utc": "2026-12-04T06:51:21.774136+00:00"
+    },
+    {
+      "name": "kaas-c5-realm",
+      "uid": "48e5ca00-210b-444d-a450-75e15736ea94",
+      "orphan_propagation": true,
+      "absence_verified_utc": "2026-12-04T06:51:33.341974+00:00"
+    }
+  ],
+  "held": [],
+  "protected_Applications_healthy": 10,
+  "protected_Application_specs_and_pins_unchanged": true,
+  "remaining_projects_config_and_Argo_specs_preserved": true,
+  "resource_fingerprints_unchanged": 221,
+  "PVCs_Bound_preserved": 10,
+  "PVs_preserved": 10,
+  "other_Pod_UID_container_restart_readiness_preserved": true,
+  "credential_Secret_metadata_preserved": 69,
+  "observer_KafkaUser_and_ACLs_preserved": true,
+  "observer_no_longer_Argo_managed": true,
+  "observer_credential_revocation": false,
+  "evidence_Deployments_replicas": 0,
+  "evidence_Services_restore_config_credentials_preserved": true,
+  "workspace_archive_sha256_verified": true,
+  "sandbox_archive_not_remounted_or_reread": true,
+  "archive_retention_until_at_least_utc": "2026-12-10T16:07:54.936601+00:00",
+  "kafka_ready": true,
+  "Jobs_found": 0,
+  "tests_run": false,
+  "Kafka_topic_data_sent": false,
+  "resource_stops_or_starts": 0,
+  "broker_restarts": 0,
+  "finalizer_removals": 0,
+  "sync_or_prune": false,
+  "external_notifications": false,
+  "later_cleanup": false,
+  "explicit_DELETE_requests": 3,
+  "local_readiness_collector_correction": "Explicit all-namespace listing; initial local KeyError stopped before mutation; no product/config fix or tests",
+  "observed_utc": "2026-12-04T06:52:44.749967+00:00"
+}

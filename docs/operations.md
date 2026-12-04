@@ -36,4 +36,4 @@ Retirement and cleanup require an explicit resource inventory, ownership/data-re
 
 [Phase 1 completed](cleanup-phase1-result.md): 56 inactive Jobs and 22 owned terminal Pods archived and removed. [Phase 2 completed](cleanup-phase2-result.md): both evidence Deployments at zero after archive verification; Services/configuration/credentials and all PVCs/PVs remain. Evidence APIs are unavailable while scaled down. The [remaining cleanup plan](cleanup-plan.md) and original inventory do not authorize further cleanup or data release.
 
-[Phase 3 approval package](cleanup-phase3-approval.md) is published for review only: one test Application without cascading and two AppProjects only if unused. All service/evidence/storage resources remain protected; no execution is enabled.
+[Phase 3 completed](cleanup-phase3-result.md): observer Application retired without cascading and both unused AppProjects removed. Observer credentials, all service/evidence dependencies and every PVC/PV retained. Other support/access/storage disposition remains outside this completed scope.

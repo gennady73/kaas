@@ -1,0 +1,7 @@
+{
+  "initial_check": "Namespaced CLI listing without -A returned empty default-namespace Application list; local KeyError stopped before mutation",
+  "correction": "Explicit all-namespace Application/ApplicationSet/ArgoCD listings",
+  "resource_changes": 0,
+  "workload_tests": 0,
+  "prior_preservation_snapshot_reused": true
+}

@@ -1,0 +1,7 @@
+{
+  "approved_package_commit": "3b6240b7a0d8fc9f177ef05d0d0701e7ca8a97c0",
+  "user_authorized_this_execution": true,
+  "scope": "One noncascading Application removal; two AppProjects only if unused; preserve all KaaS/credentials/evidence/storage; no tests or resource stops",
+  "maximum_DELETE_requests": 3,
+  "published_proposal_modified": false
+}

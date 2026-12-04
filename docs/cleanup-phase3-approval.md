@@ -1,4 +1,6 @@
-# Phase 3 — proposed Argo cleanup, execution disabled
+# Phase 3 — historical approval preparation, execution disabled
+
+**Execution update:** the owner subsequently approved this exact narrow scope. All three Argo objects were retired December 4; see the [completed result](cleanup-phase3-result.md). The original disabled package remains unchanged as preparation history. Text below describes the pre-approval proposal, not the current execution state or authority for another run.
 
 The [complete approval package](cleanup/phase3-2026-12-04/README.md) proposes removing only these objects in `openshift-gitops`, after separate owner approval and fresh ownership/dependency checks:
 

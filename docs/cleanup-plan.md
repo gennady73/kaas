@@ -2,7 +2,7 @@
 
 **Phase 1 completed under explicit owner approval:**56 inactive Jobs and22 owned terminal Pods removed after archiving; KaaS, evidence services and all PVCs preserved. See the [execution result and December 4 refresh](cleanup-phase1-result.md). **Phase 2 also completed December 4:** both archive copies verified, then only the two evidence Deployments scaled to zero; all storage preserved. See the [Phase 2 result](cleanup-phase2-result.md).
 
-The remaining phases are proposals only. The original planning inventory below used read-only API requests and executed no cleanup; the later Phase 1 authority/result is recorded separately. Publication does not authorize further stopping, deletion, testing or notifications.
+The remaining support/storage work is proposed only; the separately approved three-object Phase 3 Argo retirement is now complete as recorded below. The original planning inventory below used read-only API requests and executed no cleanup; the later Phase 1 authority/result is recorded separately. Publication does not authorize further stopping, deletion, testing or notifications.
 
 ## Original inventory before Phase 1
 
@@ -69,11 +69,11 @@ After confirming no producer/consumer/probe needs either endpoint and the export
 
 Derived reservation release if both are stopped: **0.35 CPU and 256 MiB RAM requests** (limits total 1.5 CPU / 768 MiB). This is scheduler reservation, not measured utilization or a cloud-cost saving. Keep the 3 GiB of evidence storage. Final Deployment/Service/config removal is later, after custody/access needs and owner approval; do not remove their ServiceAccounts, Secrets or network policies while a Pod still depends on them.
 
-### 3. Reduce test-specific support resources and Argo clutter
+### 3. Argo retirement completed; support-resource review deferred
 
 Only after dependencies are retired, review the listed run ConfigMaps, test ServiceAccounts, delivery Secrets/trust references, test network policies and narrow image-pull Role/RoleBinding. Preserve default namespace resources, shared credentials and any object referenced by a kept workload. Removing network policies can broaden access: do not remove a boundary while dependent workloads remain. No cluster-wide RBAC or image/registry pruning.
 
-`kaas-r3-config-observer` manages **one KafkaUser**, not a continuously running service. Archive its source/identity and retire the Application without cascading deletion, then make a separate explicit credential-revocation decision for that KafkaUser/generated or delivered Secrets. Its current finalizer list is empty; recheck at action time. Its project `kaas-r3-security-observer` is a candidate only after all references are gone. The currently unused `kaas-c5-realm` AppProject may also be reviewed; deleting a permission container must never turn into deleting the actual Keycloak realm. Keep the default project and all projects used by the 10 protected Apps.
+The separately approved Argo-only part is complete: `kaas-r3-config-observer` Application was retired without cascading, then unused `kaas-r3-security-observer` and `kaas-c5-realm` AppProjects were removed. Exact identities, dependency checks and preservation results are in the [Phase 3 result](cleanup-phase3-result.md). The observer KafkaUser and its credentials/ACLs remain; it is no longer Argo-managed. The actual Keycloak realm/users/clients were untouched. Keep the default project and every project used by the ten protected Applications. No further support-resource removal or credential revocation is authorized.
 
 The six previously retained legacy objects remain separate decisions: four smoke topics, smoke user, and `kaas-demo/kaas-dashboard-evidence-platform`. They are not a part of the 26 active service definitions. Do **not** delete Kafka topics/users while merely cleaning up Jobs. The evidence rule can be retired after its sink is retired; keep `kaas-dashboard-recordings` and its active broker rules. Only the obsolete writer grant in `kaas-demo` is then reviewable; the identically named grant in `kaas-kafka` remains required.
 
@@ -85,8 +85,8 @@ After the latest custody deadline, a complete live/exported index, any remaining
 
 Stop a later cleanup on new/active work, UID/owner mismatch, a protected dependency, incomplete unique evidence/export, an unexpired custody hold, unexpected cascade/finalizer behavior or a service health/source change. Use read-only health/ownership checks, not producer/consumer tests, to confirm preservation.
 
-**Phases 1 and 2 are complete.** Both evidence Deployments remain at zero. No later cleanup, test, source sync, data deletion, endpoint restart or external notification is enabled by this document. Keep retained Services/configuration/credentials and every PVC/PV; archive minimum custody remains December 10, 18:07:54 Israel time. [Phase 2 result and access-restoration boundary](cleanup-phase2-result.md). Further work needs its own explicit instruction.
+**Phases 1 and 2 are complete.** Both evidence Deployments remain at zero. No later cleanup, test, source sync, data deletion, endpoint restart or external notification is enabled by this document. Keep retained Services/configuration/credentials and every PVC/PV; archive minimum custody remains December 10, 18:07:54 Israel time. [Phase 2 result and access-restoration boundary](cleanup-phase2-result.md). The narrow Phase 3 Argo retirement is completed in the result below; all other further work needs its own explicit instruction.
 
-## Phase 3 approval preparation
+## Narrow Phase 3 completed; broader support cleanup deferred
 
-The [narrow Phase 3 package](cleanup-phase3-approval.md) proposes only the observer Application and two unused AppProjects, with exact UID guards, preservation/rollback procedures and execution disabled. The broader support inventory remains review-only; publication does not approve deletion or extend this scope.
+The separately approved [three-object Phase 3 result](cleanup-phase3-result.md) records observer Application retirement without cascading and removal of two unused AppProjects. All service/evidence resources, observer credentials and PVCs/PVs were retained. The [original disabled package](cleanup-phase3-approval.md) is preserved as preparation history. The broader support inventory remains review-only; no additional deletion or access/storage change is enabled.

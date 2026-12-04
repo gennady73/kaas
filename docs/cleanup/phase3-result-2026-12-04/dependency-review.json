@@ -1,0 +1,43 @@
+{
+  "targets": {
+    "kaas-r3-config-observer": {
+      "finalizers": [],
+      "ownerReferences": [],
+      "applications_using_project": [],
+      "parent_apps": [],
+      "ApplicationSet_matches": [],
+      "global_project_matches": [],
+      "config_RBAC_matches": [],
+      "managed_Argo_matches": [],
+      "scoped_secret_matches": []
+    },
+    "kaas-r3-security-observer": {
+      "finalizers": [],
+      "ownerReferences": [],
+      "applications_using_project": [
+        "kaas-r3-config-observer"
+      ],
+      "parent_apps": [],
+      "ApplicationSet_matches": [],
+      "global_project_matches": [],
+      "config_RBAC_matches": [],
+      "managed_Argo_matches": [],
+      "scoped_secret_matches": []
+    },
+    "kaas-c5-realm": {
+      "finalizers": [],
+      "ownerReferences": [],
+      "applications_using_project": [],
+      "parent_apps": [],
+      "ApplicationSet_matches": [],
+      "global_project_matches": [],
+      "config_RBAC_matches": [],
+      "managed_Argo_matches": [],
+      "scoped_secret_matches": []
+    }
+  },
+  "ApplicationSets_total": 0,
+  "scoped_repository_cluster_refs": [],
+  "secret_values_exported": false,
+  "readiness_utc": "2026-12-04T06:50:26.519828+00:00"
+}

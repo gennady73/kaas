@@ -1,0 +1,62 @@
+[
+  {
+    "utc": "2026-12-04T06:51:09.608342+00:00",
+    "method": "DELETE",
+    "path": "/apis/argoproj.io/v1alpha1/namespaces/openshift-gitops/applications/kaas-r3-config-observer",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "e64408a5-bafa-4a9d-81bf-1415e293c231",
+        "resourceVersion": "2390107"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "no_finalizers_or_owner_references": true,
+    "source_spec_sha256": "ba01ca85fcf62768668abec484ee9a341cd5c45262f718c1311c075b0fce8bae",
+    "http_status": 200,
+    "response_kind": "Application",
+    "response_uid": "e64408a5-bafa-4a9d-81bf-1415e293c231",
+    "absence_verified_utc": "2026-12-04T06:51:10.598825+00:00"
+  },
+  {
+    "utc": "2026-12-04T06:51:20.796789+00:00",
+    "method": "DELETE",
+    "path": "/apis/argoproj.io/v1alpha1/namespaces/openshift-gitops/appprojects/kaas-r3-security-observer",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "c5b0045e-8735-4ba7-a2c5-8dee0b2ecc10",
+        "resourceVersion": "1620519"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "no_finalizers_or_owner_references": true,
+    "source_spec_sha256": "3eb8beaaa9fdc09e3d6acdc502c06914d9e9a39e2c177821dd4e30796783202c",
+    "http_status": 200,
+    "response_kind": "AppProject",
+    "response_uid": "c5b0045e-8735-4ba7-a2c5-8dee0b2ecc10",
+    "absence_verified_utc": "2026-12-04T06:51:21.774136+00:00"
+  },
+  {
+    "utc": "2026-12-04T06:51:32.353253+00:00",
+    "method": "DELETE",
+    "path": "/apis/argoproj.io/v1alpha1/namespaces/openshift-gitops/appprojects/kaas-c5-realm",
+    "body": {
+      "apiVersion": "v1",
+      "kind": "DeleteOptions",
+      "preconditions": {
+        "uid": "48e5ca00-210b-444d-a450-75e15736ea94",
+        "resourceVersion": "1352526"
+      },
+      "propagationPolicy": "Orphan"
+    },
+    "no_finalizers_or_owner_references": true,
+    "source_spec_sha256": "2241b727def5184db4fae7d843dde4da1dc332fd8ae9fd5de02ec93d158d6922",
+    "http_status": 200,
+    "response_kind": "AppProject",
+    "response_uid": "48e5ca00-210b-444d-a450-75e15736ea94",
+    "absence_verified_utc": "2026-12-04T06:51:33.341974+00:00"
+  }
+]
