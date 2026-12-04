@@ -86,3 +86,7 @@ After the latest custody deadline, a complete live/exported index, any remaining
 Stop a later cleanup on new/active work, UID/owner mismatch, a protected dependency, incomplete unique evidence/export, an unexpired custody hold, unexpected cascade/finalizer behavior or a service health/source change. Use read-only health/ownership checks, not producer/consumer tests, to confirm preservation.
 
 **Phases 1 and 2 are complete.** Both evidence Deployments remain at zero. No later cleanup, test, source sync, data deletion, endpoint restart or external notification is enabled by this document. Keep retained Services/configuration/credentials and every PVC/PV; archive minimum custody remains December 10, 18:07:54 Israel time. [Phase 2 result and access-restoration boundary](cleanup-phase2-result.md). Further work needs its own explicit instruction.
+
+## Phase 3 approval preparation
+
+The [narrow Phase 3 package](cleanup-phase3-approval.md) proposes only the observer Application and two unused AppProjects, with exact UID guards, preservation/rollback procedures and execution disabled. The broader support inventory remains review-only; publication does not approve deletion or extend this scope.

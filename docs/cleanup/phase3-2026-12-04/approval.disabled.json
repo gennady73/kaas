@@ -1,0 +1,177 @@
+{
+  "status": "PREPARED_FOR_OWNER_REVIEW_NOT_APPROVED",
+  "executor": "C8",
+  "coordinator": "C0",
+  "execution_enabled": false,
+  "deletion_enabled": false,
+  "approval": null,
+  "live_readiness": "NOT_REFRESHED",
+  "maximum_objects_to_remove_if_approved": 3,
+  "targets": [
+    {
+      "kind": "Application",
+      "namespace": "openshift-gitops",
+      "name": "kaas-r3-config-observer",
+      "expected_uid": "e64408a5-bafa-4a9d-81bf-1415e293c231",
+      "operation_proposed": "NON_CASCADING_RETIREMENT_ONLY",
+      "preserve_managed_KafkaUser": true,
+      "source": {
+        "directory": {
+          "include": "user.yaml",
+          "recurse": false
+        },
+        "path": "candidates/r3-admin-observer",
+        "repoURL": "https://github.com/gennady73/kaas-demo.git",
+        "targetRevision": "a113d28508e967dfdf7d5cb15125f2fde370aeb3"
+      }
+    },
+    {
+      "kind": "AppProject",
+      "namespace": "openshift-gitops",
+      "name": "kaas-r3-security-observer",
+      "expected_uid": "c5b0045e-8735-4ba7-a2c5-8dee0b2ecc10",
+      "operation_proposed": "REMOVE_ONLY_IF_UNUSED_AFTER_FRESH_DEPENDENCY_REVIEW"
+    },
+    {
+      "kind": "AppProject",
+      "namespace": "openshift-gitops",
+      "name": "kaas-c5-realm",
+      "expected_uid": "48e5ca00-210b-444d-a450-75e15736ea94",
+      "operation_proposed": "REMOVE_ONLY_IF_UNUSED_AFTER_FRESH_DEPENDENCY_REVIEW"
+    }
+  ],
+  "protected_applications": [
+    {
+      "name": "kaas-c5-operator",
+      "uid": "a8b2c0e9-855b-45a5-a02c-a5341857bef2",
+      "project": "kaas-c5-registry",
+      "source": {
+        "repoURL": "https://github.com/gennady73/kaas-demo.git",
+        "path": "governance/c5-registry/rendered/operator",
+        "targetRevision": "d8dac192d30a98c1ad7c3a1e9c077b8dea85c248"
+      },
+      "purpose": "Existing service or operator/monitoring dependency; keep even if its name/path contains demo or qualification."
+    },
+    {
+      "name": "kaas-c5-postgres",
+      "uid": "714863d4-5fbb-4e50-af8c-409963524764",
+      "project": "kaas-c5-registry",
+      "source": {
+        "repoURL": "https://github.com/gennady73/kaas.git",
+        "path": "environments/sandbox/registry/postgres",
+        "targetRevision": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+      },
+      "purpose": "Existing service or operator/monitoring dependency; keep even if its name/path contains demo or qualification."
+    },
+    {
+      "name": "kaas-c5-registry",
+      "uid": "5fb6c6e7-9479-455a-9e9c-9dd43560b334",
+      "project": "kaas-c5-registry",
+      "source": {
+        "repoURL": "https://github.com/gennady73/kaas.git",
+        "path": "environments/sandbox/registry/application",
+        "targetRevision": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+      },
+      "purpose": "Existing service or operator/monitoring dependency; keep even if its name/path contains demo or qualification."
+    },
+    {
+      "name": "kaas-dashboard-recordings",
+      "uid": "542c6dac-4e5f-4a6c-9549-909a36e787eb",
+      "project": "kaas-dashboard-recordings",
+      "source": {
+        "repoURL": "https://github.com/gennady73/kaas.git",
+        "path": "environments/sandbox/monitoring/recording-rules",
+        "targetRevision": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+      },
+      "purpose": "Existing service or operator/monitoring dependency; keep even if its name/path contains demo or qualification."
+    },
+    {
+      "name": "kaas-demo-kafka",
+      "uid": "39a56327-62fd-4830-8e79-b4d8a1abc0fa",
+      "project": "kaas-demo-kafka",
+      "source": {
+        "repoURL": "https://github.com/gennady73/kaas.git",
+        "path": "environments/sandbox/kafka",
+        "targetRevision": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+      },
+      "purpose": "Existing service or operator/monitoring dependency; keep even if its name/path contains demo or qualification."
+    },
+    {
+      "name": "kaas-demo-monitoring-platform",
+      "uid": "e18685c2-3c4e-44f4-bce1-5b7791564d7d",
+      "project": "kaas-demo-monitoring-platform",
+      "source": {
+        "repoURL": "https://github.com/gennady73/kaas-demo.git",
+        "path": "qualification/r3/r3-03/activation-execution/candidate/platform",
+        "targetRevision": "5610bfa484b13599e3218b1bcdb366769deba13d"
+      },
+      "purpose": "Existing service or operator/monitoring dependency; keep even if its name/path contains demo or qualification."
+    },
+    {
+      "name": "kaas-demo-observability",
+      "uid": "c5f21950-e9db-493b-bf2a-4aede6fb53da",
+      "project": "kaas-demo-observability",
+      "source": {
+        "repoURL": "https://github.com/gennady73/kaas.git",
+        "path": "environments/sandbox/monitoring/collection",
+        "targetRevision": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+      },
+      "purpose": "Existing service or operator/monitoring dependency; keep even if its name/path contains demo or qualification."
+    },
+    {
+      "name": "kaas-demo-operator",
+      "uid": "067ec853-6bff-4c33-a854-2884b19f8045",
+      "project": "kaas-demo",
+      "source": {
+        "repoURL": "https://github.com/gennady73/kaas-demo.git",
+        "path": "environments/dev/operator",
+        "targetRevision": "7542a93c5aee9aad281c62ba074e1de7db7b7624"
+      },
+      "purpose": "Existing service or operator/monitoring dependency; keep even if its name/path contains demo or qualification."
+    },
+    {
+      "name": "kaas-sbx-tenants-a",
+      "uid": "f5a20367-b587-4071-90f0-b2b8d8f5fb20",
+      "project": "kaas-sbx-tenants-a",
+      "source": {
+        "repoURL": "https://github.com/gennady73/kaas.git",
+        "path": "environments/sandbox/tenants/a",
+        "targetRevision": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+      },
+      "purpose": "Existing service or operator/monitoring dependency; keep even if its name/path contains demo or qualification."
+    },
+    {
+      "name": "kaas-sbx-tenants-b",
+      "uid": "42bff491-c1a9-4076-a748-be7246bdf7b2",
+      "project": "kaas-sbx-tenants-b",
+      "source": {
+        "repoURL": "https://github.com/gennady73/kaas.git",
+        "path": "environments/sandbox/tenants/b",
+        "targetRevision": "328468f2ba7f7a41dfa61985d88e2362517a57f8"
+      },
+      "purpose": "Existing service or operator/monitoring dependency; keep even if its name/path contains demo or qualification."
+    }
+  ],
+  "protected_observer_user": {
+    "namespace": "kaas-kafka",
+    "name": "kaas-r3-config-observer",
+    "uid": "835441b6-3130-4907-a448-6b6325a7daa1",
+    "spec_sha256": "909452586a0d74b352c725a04c466ce899df5738ec66f1396e565a04825ba1cc"
+  },
+  "evidence_Deployments_required_replicas": 0,
+  "preserve_all_PVCs_and_PVs": true,
+  "resource_scale_changes_allowed": false,
+  "credential_revocation_allowed": false,
+  "sync_prune_allowed": false,
+  "tests_allowed": false,
+  "no_implicit_finalizer_removal": true,
+  "pending_conditions": [
+    "Fresh verified-TLS authorized read-only discovery",
+    "Exact UID/source/spec/ownership and no-operation checks",
+    "Full restorable target manifests archived locally before removal",
+    "Application finalizers and Kubernetes owner references absent; otherwise stop",
+    "No ApplicationSet/parent/Git owner recreates targets",
+    "No remaining project application/role/group/token/repository/cluster/globalProject/RBAC dependencies",
+    "User approval of this exact scope"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "status": "LOCAL_DOCUMENT_REVIEW_COMPLETE_NOT_RUNTIME_VALIDATED",
+  "source_phase2_seals_verified": 18,
+  "workspace_archive_sha256_verified": "7d70f8b4e4527edc383c49949f23b94c02a72a7f1e77838ee984f26064d47dba",
+  "workspace_archive_bytes": 15236120,
+  "sandbox_archive_reverified_now": false,
+  "proposed_exact_targets": 3,
+  "support_entries_held": 145,
+  "local_JSON_parsing_and_cross_references": "checked",
+  "tests_run": false,
+  "sandbox_requests": 0,
+  "resource_changes": 0,
+  "repository_writes": false,
+  "commit_push": false,
+  "execution_or_deletion_enabled": false,
+  "current_live_health_and_dependencies": "OPEN_FRESH_CHECK_REQUIRED",
+  "independent_reviewer": false
+}

@@ -1,0 +1,27 @@
+{
+  "prepared_utc": "2026-12-04T06:36:20.800658+00:00",
+  "clean_repository_HEAD": "d0d9ddc7ab80df3b230e3e4e5e9d237e615ac5bd",
+  "inputs": {
+    "kaas/docs/cleanup-plan.md": "356d82f8f8bcf4d197a7fcf3a9d558404dab9c904e0a25dfe611162481f48e89",
+    "kaas/docs/cleanup-inventory-2026-12-03.json": "114cd98c7b132c0221712088266460a69a8b256d8f075f477cbd937706a4ced1",
+    "kaas/docs/cleanup-phase2-result.md": "02d2d6b5fc6372629d0b0d4a61d28286412b240f9f33cca971eea93207d6d85e",
+    "shared-workspace/docs/current-project-status.md": "ec38e4fe1f88eb4adb89cecb0164a9c6dc673bbcd73dc450a55786475d4ef3c4",
+    "shared-workspace/docs/handoffs/C0-to-C8-cleanup-finalization-2026-12-04.md": "2d43f055f57f6fb0ff8fc536ba2927ec4aa987eac4d466a79c31db7c07f8a869",
+    "shared-workspace/docs/coordination/prompt-guidance.md": "5541adf555e3a6e67e989f5859b6d9f661d9691f9f990b9c81854dc934be89a5",
+    "shared-workspace/docs/reviews/c8-phase2-evidence-stop-2026-12-04/sha256.json": "de2bcb0417d0c524721971092fee649da163268e5b2027767dc3ec30d76b66a9",
+    "shared-workspace/docs/reviews/c8-phase2-evidence-stop-2026-12-04/result.json": "90021d04bee617d383061ecb6969e376b81916bc1d8a364a88f5a2fe879f6566",
+    "shared-workspace/docs/reviews/c8-phase2-evidence-stop-2026-12-04/preservation-after.json": "ad1cf18dc6fe75544ee14c26f33cbd1e0c46309e8f0c07c667644352c0b10ee8",
+    "shared-workspace/docs/reviews/kaas-cleanup-planning-2026-12-03/applications.json": "ffc1fe87c482375a627f71635e26e87ffadf2ed22e70ef8133dd42c2aff201f5",
+    "shared-workspace/docs/reviews/kaas-cleanup-planning-2026-12-03/appprojects.json": "55ef0677d71618775231879749d870fff8f030dbaceaaf0487fd24ce8366c576",
+    "shared-workspace/docs/reviews/kaas-cleanup-planning-2026-12-03/kafkausers.json": "9443d03a0080a07b484c163887f94434e378873eaa233162cf945d877835d34a",
+    "shared-workspace/kaas-demo/gitops/registration-candidates/r3-admin-observer/registration.yaml.disabled": "3908baa53d81e54c4ba6d076cf31dc2a3d3ba5682cbdf02940c4ee1aee8cc942",
+    "shared-workspace/docs/project-context.md": "e6a86b61c2dcc59c28e9a89657d18cf7fe39fa9877b0d5d845595cbf5cbc1ce5",
+    "shared-workspace/docs/validation-register.md": "8748fe516591a10d3cc56d43149a0247a77639dd95ab1160283b5fcadb491dfd",
+    "shared-workspace/docs/kaas-system-requirements-specification.md": "28f152fa2e72dc53806e49a9a50d516749f7c22a0608f88dcc367038253ecc55"
+  },
+  "prior_phase2_sealed_records_verified": 18,
+  "current_sandbox_access": false,
+  "observations_are_historical": true,
+  "source_path_convention": "kaas/ is this repository; shared-workspace/ is the separate coordinator workspace. Input hashes describe the original preparation snapshot, before its artifact-index append. No source evidence is replaced.",
+  "original_source_inputs_sha256": "1da1230272996be7a234d9b1eb4b1c67f403318c7bb5215f57521da4364e0fad"
+}
